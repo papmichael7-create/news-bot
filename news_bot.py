@@ -39,6 +39,7 @@ VK_GROUP_ID = os.environ.get("VK_GROUP_ID", "243786644")       # группа vk
 PMP_TOKEN = os.environ.get("POSTMYPOST_TOKEN", "")             # Postmypost: ВКонтакте с картинками
 PMP_PROJECT = int(os.environ.get("POSTMYPOST_PROJECT", "379281"))
 PMP_API = "https://api.postmypost.io/v4"
+PMP_UPLOAD_API = "https://api.postmypost.io/v4.1"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GEMINI_MODELS = [GEMINI_MODEL, GEMINI_FALLBACK_MODEL, "gemini-flash-latest"]
@@ -757,8 +758,8 @@ def vk_message(title, body, link=None, article=None):
     return message
 
 
-def pmp(method, path, **kw):
-    r = requests.request(method, PMP_API + path, timeout=60,
+def pmp(method, path, base=None, **kw):
+    r = requests.request(method, (base or PMP_API) + path, timeout=60,
                          headers={"Authorization": f"Bearer {PMP_TOKEN}", "Accept": "application/json"}, **kw)
     if r.status_code >= 300:
         raise RuntimeError(f"Postmypost {method} {path}: {r.status_code} {r.text[:300]}")
@@ -793,18 +794,17 @@ def pmp_vk_account():
 
 
 def pmp_upload(image):
-    """Загружает картинку по ссылке, возвращает id файла в Postmypost."""
-    init = pmp("POST", "/upload/init", json={"project_id": PMP_PROJECT, "url": image})
-    fid = init.get("id") or init.get("file_id") or (init.get("data") or {}).get("id")
-    if not fid:
-        raise RuntimeError(f"Postmypost не вернул id файла: {str(init)[:200]}")
-    for _ in range(20):  # ждём, пока Postmypost скачает картинку
-        st = pmp("GET", "/upload/status", params={"id": fid})
-        status = str(st.get("status", "")).lower()
-        file_id = st.get("file_id") or (st.get("file") or {}).get("id")
-        if file_id or status in ("2", "done", "completed", "success", "uploaded", "finished"):
-            return file_id or fid
-        if status in ("3", "error", "failed"):
+    """Загружает картинку по ссылке, возвращает file_id для публикации (API v4.1)."""
+    init = pmp("POST", "/upload/init", base=PMP_UPLOAD_API, json={"project_id": PMP_PROJECT, "url": image})
+    uid = init.get("id") or (init.get("data") or {}).get("id")
+    if not uid:
+        raise RuntimeError(f"Postmypost не вернул id загрузки: {str(init)[:200]}")
+    for _ in range(30):  # статусы: 5 ждёт, 4 грузит, 3 обрабатывает, 2 ошибка, 1 готово
+        st = pmp("GET", "/upload/status", base=PMP_UPLOAD_API, params={"id": uid})
+        status = str(st.get("status", ""))
+        if status == "1" and st.get("file_id"):
+            return st["file_id"]
+        if status == "2":
             raise RuntimeError(f"Postmypost не смог скачать картинку: {str(st)[:200]}")
         time.sleep(3)
     raise RuntimeError("Postmypost долго качает картинку")
