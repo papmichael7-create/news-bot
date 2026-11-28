@@ -21,6 +21,7 @@ import random
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, urlsplit, urlunsplit
@@ -40,6 +41,7 @@ PMP_TOKEN = os.environ.get("POSTMYPOST_TOKEN", "")             # Postmypost: В�
 PMP_PROJECT = int(os.environ.get("POSTMYPOST_PROJECT", "379281"))
 PMP_API = "https://api.postmypost.io/v4"
 PMP_UPLOAD_API = "https://api.postmypost.io/v4.1"
+VK_CLIPS = os.environ.get("VK_CLIPS", "0") == "1"  # ролик в Клипы ВК к каждой новости с фото
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GEMINI_MODELS = [GEMINI_MODEL, GEMINI_FALLBACK_MODEL, "gemini-flash-latest"]
@@ -793,21 +795,57 @@ def pmp_vk_account():
     return _PMP_ACCOUNT
 
 
+def _pmp_wait(uid, tries=30):
+    """Ждёт, пока Postmypost обработает файл. Статусы: 5 ждёт, 4 грузит, 3 обрабатывает, 2 ошибка, 1 готово."""
+    for _ in range(tries):
+        st = pmp("GET", "/upload/status", base=PMP_UPLOAD_API, params={"id": uid})
+        status = str(st.get("status", ""))
+        if status == "1" and st.get("file_id"):
+            return st["file_id"]
+        if status == "2":
+            raise RuntimeError(f"Postmypost не смог обработать файл: {str(st)[:200]}")
+        time.sleep(3)
+    raise RuntimeError("Postmypost слишком долго обрабатывает файл")
+
+
 def pmp_upload(image):
     """Загружает картинку по ссылке, возвращает file_id для публикации (API v4.1)."""
     init = pmp("POST", "/upload/init", base=PMP_UPLOAD_API, json={"project_id": PMP_PROJECT, "url": image})
     uid = init.get("id") or (init.get("data") or {}).get("id")
     if not uid:
         raise RuntimeError(f"Postmypost не вернул id загрузки: {str(init)[:200]}")
-    for _ in range(30):  # статусы: 5 ждёт, 4 грузит, 3 обрабатывает, 2 ошибка, 1 готово
-        st = pmp("GET", "/upload/status", base=PMP_UPLOAD_API, params={"id": uid})
-        status = str(st.get("status", ""))
-        if status == "1" and st.get("file_id"):
-            return st["file_id"]
-        if status == "2":
-            raise RuntimeError(f"Postmypost не смог скачать картинку: {str(st)[:200]}")
-        time.sleep(3)
-    raise RuntimeError("Postmypost долго качает картинку")
+    return _pmp_wait(uid)
+
+
+def pmp_upload_file(path):
+    """Загружает файл с диска (ролик): init → S3 → complete → file_id."""
+    name = os.path.basename(path)
+    init = pmp("POST", "/upload/init", base=PMP_UPLOAD_API,
+               json={"project_id": PMP_PROJECT, "name": name, "size": os.path.getsize(path)})
+    uid, action = init.get("id"), init.get("action")
+    if not uid or not action:
+        raise RuntimeError(f"Postmypost не дал адрес загрузки: {str(init)[:200]}")
+    fields = {f["key"]: f["value"] for f in init.get("fields") or []}
+    with open(path, "rb") as fh:
+        r = requests.post(action, data=fields, files={"file": (name, fh, "video/mp4")}, timeout=300)
+    if r.status_code not in (200, 201, 204, 302):
+        raise RuntimeError(f"загрузка ролика в хранилище: {r.status_code} {r.text[:200]}")
+    pmp("POST", "/upload/complete", base=PMP_UPLOAD_API, params={"id": uid})
+    return _pmp_wait(uid, tries=60)
+
+
+def publish_vk_clip(title, body, image, message):
+    """Собирает вертикальный ролик (фото + заголовок + подпись) и ставит его в Клипы ВК через Postmypost."""
+    import clipgen  # Pillow/ffmpeg нужны только здесь
+    path = os.path.join(tempfile.gettempdir(), "clip.mp4")
+    clipgen.make_clip(image, title, body, path)
+    fid = pmp_upload_file(path)
+    acc = pmp_vk_account()
+    post_at = (datetime.now(timezone.utc) + timedelta(minutes=2)).isoformat(timespec="seconds")
+    res = pmp("POST", "/publications", json={
+        "project_id": PMP_PROJECT, "post_at": post_at, "account_ids": [acc], "publication_status": 5,
+        "details": [{"account_id": acc, "publication_type": 4, "content": message[:2000], "file_ids": [fid]}]})
+    log(f"[+] Клип ВК через Postmypost: поставлен в публикацию (id {res.get('id', '?')})")
 
 
 def publish_vk_pmp(message, image):
@@ -835,6 +873,11 @@ def publish_vk(title, body, image, link=None, article=None):
     if PMP_TOKEN:
         try:
             publish_vk_pmp(message, image)
+            if VK_CLIPS and image:
+                try:
+                    publish_vk_clip(title, body, image, message)
+                except Exception as e:
+                    log(f"[~] Клип не получился: {e}")
             return
         except Exception as e:
             log(f"[!] Postmypost не сработал ({e}), публикую во ВКонтакте напрямую")
@@ -1199,8 +1242,30 @@ def vk_test():
     publish_vk(title, body, image, link, c["link"])
 
 
+def clip_test():
+    """Проверка клипов: собирает ролик к последнему посту и публикует его в Клипы ВК."""
+    state = load_state()
+    last = state["posted"][-1]
+    c = find_article(last.get("orig", ""))
+    if not c:
+        problem(f"клип-тест: статья не найдена в лентах: {last['title']}")
+        return
+    text, image, links = fetch_article(c)
+    title, body, link = make_post(c, text, links)
+    if not image:
+        problem("клип-тест: у статьи нет картинки")
+        return
+    log(f"Клип-тест: {title}")
+    try:
+        publish_vk_clip(title, body, image, vk_message(title, body, link, c["link"]))
+    except Exception as e:
+        problem(f"клип не получился: {e}")
+
+
 if __name__ == "__main__":
-    if "--vk-test" in sys.argv:
+    if "--clip-test" in sys.argv:
+        clip_test()
+    elif "--vk-test" in sys.argv:
         vk_test()
     elif "--site" in sys.argv:  # только пересобрать сайт
         st = load_state()
