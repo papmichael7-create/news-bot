@@ -41,6 +41,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          POSTMYPOST_TOKEN: ${{ secrets.POSTMYPOST_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_CHANNEL: "@newsfrom1AC"
         run: python news_bot.py ${{ inputs.vk_test && '--vk-test' || '' }} ${{ inputs.site_only && '--site' || '' }}
