@@ -112,22 +112,27 @@ def frame(photo, title, sub):
     return bg
 
 
-CHORDS = [  # мягкие аккорды (Гц): по два на ролик
-    [(130.81, 196.00, 261.63, 329.63), (110.00, 164.81, 220.00, 261.63)],   # C — Am
-    [(146.83, 220.00, 293.66, 369.99), (123.47, 185.00, 246.94, 293.66)],   # D — Bm
-    [(116.54, 174.61, 233.08, 293.66), (130.81, 196.00, 261.63, 311.13)],   # Bb — Cm
-    [(98.00, 146.83, 196.00, 246.94), (130.81, 196.00, 261.63, 329.63)],    # G — C
+CHORDS = [  # тёмный эмбиент: минорные аккорды в низком регистре (Гц), по два на ролик
+    [(55.00, 82.41, 110.00, 130.81), (43.65, 65.41, 87.31, 103.83)],    # Am — Fm
+    [(73.42, 110.00, 146.83, 174.61), (58.27, 87.31, 116.54, 138.59)],  # Dm — Bbm
+    [(41.20, 61.74, 82.41, 98.00), (65.41, 98.00, 130.81, 155.56)],     # Em — Cm
+    [(65.41, 98.00, 130.81, 155.56), (51.91, 77.78, 103.83, 123.47)],   # Cm — Abm
 ]
 
 
 def _pad_expr():
-    """Тихий синтезированный эмбиент: два аккорда с медленной «дышащей» громкостью."""
+    """Тихий синтезированный dark ambient: низкий гул с биениями и два минорных аккорда."""
     a, b = random.choice(CHORDS)
     half = SECONDS / 2
 
+    def tone(f):  # основной тон + слегка расстроенный двойник (биения) + обертоны, чтобы было слышно на телефоне
+        return (f"sin(2*PI*{f}*t)+0.6*sin(2*PI*{f + 0.35}*t)"
+                f"+0.35*sin(4*PI*{f}*t)+0.15*sin(6*PI*{f}*t)")
+
     def chord(fs):
-        return "+".join(f"sin(2*PI*{f}*t)+0.3*sin(4*PI*{f}*t)" for f in fs)
-    return (f"0.04*(0.75+0.25*sin(2*PI*0.2*t))*if(lt(t,{half}),{chord(a)},{chord(b)})")
+        return "+".join(tone(f) for f in fs)
+    drone = f"0.8*sin(2*PI*{a[0] / 2}*t)"  # гул на октаву ниже основы
+    return (f"0.035*(0.7+0.3*sin(2*PI*0.12*t))*({drone}+if(lt(t,{half}),{chord(a)},{chord(b)}))")
 
 
 def make_clip(image_url, title, body, out_path):
@@ -147,7 +152,7 @@ def make_clip(image_url, title, body, out_path):
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", png,
                "-f", "lavfi", "-i", f"aevalsrc='{_pad_expr()}':s=44100:d={SECONDS}",
                "-vf", vf,
-               "-af", f"lowpass=f=1800,aecho=0.8:0.7:120|240:0.3|0.2,afade=t=in:d=1.5,"
+               "-af", f"lowpass=f=900,aecho=0.8:0.8:300|600:0.4|0.25,afade=t=in:d=1.5,"
                       f"afade=t=out:st={SECONDS - 2}:d=2,volume=2.5,aformat=channel_layouts=stereo",
                "-t", str(SECONDS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
                "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out_path]
