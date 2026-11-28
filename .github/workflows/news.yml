@@ -51,5 +51,5 @@ jobs:
           POSTMYPOST_TOKEN: ${{ secrets.POSTMYPOST_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_CHANNEL: "@newsfrom1AC"
-          VK_CLIPS: "0"
+          VK_CLIPS: "1"            # ролик в Клипы ВК к каждой новости с фото
         run: python news_bot.py ${{ inputs.vk_test && '--vk-test' || '' }} ${{ inputs.site_only && '--site' || '' }} ${{ inputs.clip_test && '--clip-test' || '' }}
