@@ -36,6 +36,9 @@ CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@newsfrom1AC")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 VK_TOKEN = os.environ.get("VK_TOKEN", "")                      # ключ сообщества ВКонтакте
 VK_GROUP_ID = os.environ.get("VK_GROUP_ID", "243786644")       # группа vk.com/club243786644
+PMP_TOKEN = os.environ.get("POSTMYPOST_TOKEN", "")             # Postmypost: ВКонтакте с картинками
+PMP_PROJECT = int(os.environ.get("POSTMYPOST_PROJECT", "379281"))
+PMP_API = "https://api.postmypost.io/v4"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GEMINI_MODELS = [GEMINI_MODEL, GEMINI_FALLBACK_MODEL, "gemini-flash-latest"]
@@ -742,23 +745,104 @@ def vk_photo(image):
         return None
 
 
+def vk_message(title, body, link=None, article=None):
+    text, _, tag = body.rpartition("\n\n#")
+    message = f"{title}\n\n{text or body}"
+    if link:
+        message += f"\n\n{link[0]}: {link[1]}"
+    if article:
+        message += f"\n\nИсточник: {article}"
+    if text:
+        message += f"\n\n#{tag}"
+    return message
+
+
+def pmp(method, path, **kw):
+    r = requests.request(method, PMP_API + path, timeout=60,
+                         headers={"Authorization": f"Bearer {PMP_TOKEN}", "Accept": "application/json"}, **kw)
+    if r.status_code >= 300:
+        raise RuntimeError(f"Postmypost {method} {path}: {r.status_code} {r.text[:300]}")
+    return r.json() if r.text else {}
+
+
+def _items(data):
+    """Список из ответа API (бывает просто список или {"data": [...]})."""
+    if isinstance(data, list):
+        return data
+    for k in ("data", "items", "accounts", "result"):
+        if isinstance(data.get(k), list):
+            return data[k]
+    return []
+
+
+_PMP_ACCOUNT = None
+
+
+def pmp_vk_account():
+    """ID аккаунта группы ВКонтакте в проекте Postmypost (берём один, чтобы не было дублей)."""
+    global _PMP_ACCOUNT
+    if _PMP_ACCOUNT:
+        return _PMP_ACCOUNT
+    accs = _items(pmp("GET", "/accounts", params={"project_id": PMP_PROJECT}))
+    vk = [a for a in accs if "vk" in json.dumps(a, ensure_ascii=False).lower()] or accs
+    if not vk:
+        raise RuntimeError("в проекте Postmypost нет аккаунтов")
+    _PMP_ACCOUNT = vk[0]["id"]
+    log(f"[i] Postmypost: аккаунтов {len(accs)}, публикую в id={_PMP_ACCOUNT}")
+    return _PMP_ACCOUNT
+
+
+def pmp_upload(image):
+    """Загружает картинку по ссылке, возвращает id файла в Postmypost."""
+    init = pmp("POST", "/upload/init", json={"project_id": PMP_PROJECT, "url": image})
+    fid = init.get("id") or init.get("file_id") or (init.get("data") or {}).get("id")
+    if not fid:
+        raise RuntimeError(f"Postmypost не вернул id файла: {str(init)[:200]}")
+    for _ in range(20):  # ждём, пока Postmypost скачает картинку
+        st = pmp("GET", "/upload/status", params={"id": fid})
+        status = str(st.get("status", "")).lower()
+        file_id = st.get("file_id") or (st.get("file") or {}).get("id")
+        if file_id or status in ("2", "done", "completed", "success", "uploaded", "finished"):
+            return file_id or fid
+        if status in ("3", "error", "failed"):
+            raise RuntimeError(f"Postmypost не смог скачать картинку: {str(st)[:200]}")
+        time.sleep(3)
+    raise RuntimeError("Postmypost долго качает картинку")
+
+
+def publish_vk_pmp(message, image):
+    acc = pmp_vk_account()
+    files = []
+    if image:
+        try:
+            files = [pmp_upload(image)]
+        except Exception as e:
+            log(f"[~] Postmypost: картинка не загрузилась ({e}), публикую без неё")
+    post_at = (datetime.now(timezone.utc) + timedelta(minutes=1)).isoformat(timespec="seconds")
+    detail = {"account_id": acc, "publication_type": 1, "content": message}
+    if files:
+        detail["file_ids"] = files
+    res = pmp("POST", "/publications", json={"project_id": PMP_PROJECT, "post_at": post_at,
+                                             "account_ids": [acc], "publication_status": 5,
+                                             "details": [detail]})
+    log(f"[+] VK через Postmypost: поставлено в публикацию{' с картинкой' if files else ''} "
+        f"(id {res.get('id', '?')})")
+
+
 def publish_vk(title, body, image, link=None, article=None):
-    """Дублирует пост в группу ВКонтакте. Ошибки ВК не мешают Telegram."""
+    """Дублирует пост в группу ВКонтакте: через Postmypost (с картинкой), если не вышло — напрямую текстом."""
+    message = vk_message(title, body, link, article)
+    if PMP_TOKEN:
+        try:
+            publish_vk_pmp(message, image)
+            return
+        except Exception as e:
+            log(f"[!] Postmypost не сработал ({e}), публикую во ВКонтакте напрямую")
     if not VK_TOKEN:
         return
     try:
-        text, _, tag = body.rpartition("\n\n#")
-        message = f"{title}\n\n{text or body}"
-        # фото ключом сообщества не загрузить, а ссылку-вложение ВК без фото не принимает,
-        # поэтому ставим ссылку в текст — ВК сам делает из неё превью с картинкой
-        if link:
-            message += f"\n\n{link[0]}: {link[1]}"
-        if article:
-            message += f"\n\nИсточник: {article}"
-        if text:
-            message += f"\n\n#{tag}"
         vk_api("wall.post", owner_id=f"-{VK_GROUP_ID}", from_group=1, message=message)
-        log("[+] VK: опубликовано")
+        log("[+] VK: опубликовано напрямую (без картинки)")
     except Exception as e:
         problem(f"ВКонтакте не принял пост «{title}»: {e}")
 
