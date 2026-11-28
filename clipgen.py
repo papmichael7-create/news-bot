@@ -3,6 +3,7 @@ import glob
 import html
 import io
 import os
+import random
 import re
 import shutil
 import subprocess
@@ -111,6 +112,24 @@ def frame(photo, title, sub):
     return bg
 
 
+CHORDS = [  # мягкие аккорды (Гц): по два на ролик
+    [(130.81, 196.00, 261.63, 329.63), (110.00, 164.81, 220.00, 261.63)],   # C — Am
+    [(146.83, 220.00, 293.66, 369.99), (123.47, 185.00, 246.94, 293.66)],   # D — Bm
+    [(116.54, 174.61, 233.08, 293.66), (130.81, 196.00, 261.63, 311.13)],   # Bb — Cm
+    [(98.00, 146.83, 196.00, 246.94), (130.81, 196.00, 261.63, 329.63)],    # G — C
+]
+
+
+def _pad_expr():
+    """Тихий синтезированный эмбиент: два аккорда с медленной «дышащей» громкостью."""
+    a, b = random.choice(CHORDS)
+    half = SECONDS / 2
+
+    def chord(fs):
+        return "+".join(f"sin(2*PI*{f}*t)+0.3*sin(4*PI*{f}*t)" for f in fs)
+    return (f"0.04*(0.75+0.25*sin(2*PI*0.2*t))*if(lt(t,{half}),{chord(a)},{chord(b)})")
+
+
 def make_clip(image_url, title, body, out_path):
     """Скачивает фото, собирает кадр и делает из него ролик с плавным наездом. Возвращает путь к mp4."""
     if not shutil.which("ffmpeg"):
@@ -126,8 +145,11 @@ def make_clip(image_url, title, body, out_path):
         vf = (f"scale={W * 2}:{H * 2},zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
               f":d={n}:s={W}x{H}:fps={FPS},fade=t=in:st=0:d=0.4,format=yuv420p")
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", png,
-               "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-               "-vf", vf, "-t", str(SECONDS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+               "-f", "lavfi", "-i", f"aevalsrc='{_pad_expr()}':s=44100:d={SECONDS}",
+               "-vf", vf,
+               "-af", f"lowpass=f=1800,aecho=0.8:0.7:120|240:0.3|0.2,afade=t=in:d=1.5,"
+                      f"afade=t=out:st={SECONDS - 2}:d=2,volume=2.5,aformat=channel_layouts=stereo",
+               "-t", str(SECONDS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
                "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out_path]
         subprocess.run(cmd, check=True, timeout=300)
     return out_path
