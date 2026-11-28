@@ -8,6 +8,10 @@ on:
         description: "Только проверить ВКонтакте (повторить последний пост)"
         type: boolean
         default: false
+      clip_test:
+        description: "Только проверить клип ВК (ролик к последнему посту)"
+        type: boolean
+        default: false
       site_only:
         description: "Только пересобрать сайт"
         type: boolean
@@ -34,7 +38,10 @@ jobs:
           cache: pip
 
       - name: Install
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          ls /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf >/dev/null 2>&1 || sudo apt-get install -y -qq fonts-dejavu-core
 
       - name: Run bot   # бот сам сохраняет память после каждого поста
         env:
@@ -44,4 +51,5 @@ jobs:
           POSTMYPOST_TOKEN: ${{ secrets.POSTMYPOST_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_CHANNEL: "@newsfrom1AC"
-        run: python news_bot.py ${{ inputs.vk_test && '--vk-test' || '' }} ${{ inputs.site_only && '--site' || '' }}
+          VK_CLIPS: "0"
+        run: python news_bot.py ${{ inputs.vk_test && '--vk-test' || '' }} ${{ inputs.site_only && '--site' || '' }} ${{ inputs.clip_test && '--clip-test' || '' }}
