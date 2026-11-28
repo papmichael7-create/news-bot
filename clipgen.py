@@ -1,0 +1,133 @@
+"""Короткий вертикальный ролик к новости: фото + заголовок + краткая подпись (для Клипов ВК)."""
+import glob
+import html
+import io
+import os
+import re
+import shutil
+import subprocess
+import tempfile
+
+import requests
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+W, H = 1080, 1920
+SECONDS = 8
+FPS = 30
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+ACCENT = (255, 196, 0)
+
+
+def _font(bold, size):
+    names = ["DejaVuSans-Bold.ttf", "LiberationSans-Bold.ttf"] if bold else ["DejaVuSans.ttf", "LiberationSans-Regular.ttf"]
+    for n in names:
+        for p in glob.glob(f"/usr/share/fonts/**/{n}", recursive=True):
+            return ImageFont.truetype(p, size)
+    raise RuntimeError("нет шрифта с кириллицей (DejaVu/Liberation)")
+
+
+def _wrap(draw, text, font, width, max_lines):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if draw.textlength(t, font=font) <= width:
+            cur = t
+        else:
+            if cur:
+                lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    if len(lines) > max_lines:
+        lines = lines[:max_lines]
+        while lines[-1] and draw.textlength(lines[-1] + "…", font=font) > width:
+            lines[-1] = lines[-1].rsplit(" ", 1)[0] if " " in lines[-1] else lines[-1][:-1]
+        lines[-1] = lines[-1].rstrip(",.:;—- ") + "…"
+    return lines
+
+
+def summary(body, title="", limit=150):
+    """Первое предложение текста поста, без HTML и хэштегов."""
+    text = body.rpartition("\n\n#")[0] or body
+    text = html.unescape(re.sub(r"<[^>]+>", "", text))
+    text = re.sub(r"\s+", " ", text).strip()
+    sents = re.findall(r".+?(?:[.!?](?=\s|$)|$)", text) or [text]
+    sents = [x.strip() for x in sents if x.strip()]
+    s = sents[0]
+    if title and len(sents) > 1:  # первое предложение почти повторяет заголовок — берём следующее
+        tw = set(re.findall(r"\w+", title.lower()))
+        sw = set(re.findall(r"\w+", s.lower()))
+        if sw and len(tw & sw) / len(sw) > 0.6:
+            s = sents[1]
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0].rstrip(",.:;—- ") + "…"
+    return s
+
+
+def _rounded(img, r):
+    mask = Image.new("L", img.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, img.width - 1, img.height - 1], r, fill=255)
+    out = img.convert("RGBA")
+    out.putalpha(mask)
+    return out
+
+
+def frame(photo, title, sub):
+    """Один кадр 1080x1920: размытый фон, фото, заголовок, подпись, плашка 1AC."""
+    photo = photo.convert("RGB")
+    s = max(W / photo.width, H / photo.height)
+    bg = photo.resize((int(photo.width * s) + 1, int(photo.height * s) + 1), Image.LANCZOS)
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(45))).enhance(0.38)
+    d = ImageDraw.Draw(bg)
+
+    margin, tw = 80, W - 160
+    f_title, f_sub, f_tag = _font(True, 70), _font(False, 44), _font(True, 34)
+    t_lines = _wrap(d, title, f_title, tw, 5)
+    s_lines = _wrap(d, sub, f_sub, tw, 4) if sub and sub != title else []
+
+    k = min(tw / photo.width, 820 / photo.height)
+    pw, ph = int(photo.width * k), int(photo.height * k)
+    card = _rounded(photo.resize((pw, ph), Image.LANCZOS), 28)
+
+    tag_h, t_h, s_h = 50, len(t_lines) * 84, len(s_lines) * 58
+    total = tag_h + 40 + t_h + 50 + ph + (50 + s_h if s_lines else 0)
+    y = max(170, (H - 260 - total) // 2 + 60)  # снизу место под интерфейс клипов
+
+    label = "1AC · НОВОСТИ ТЕХНИКИ"
+    lw = d.textlength(label, font=f_tag)
+    d.rounded_rectangle([margin, y, margin + lw + 40, y + tag_h], 12, fill=ACCENT)
+    d.text((margin + 20, y + 7), label, font=f_tag, fill=(20, 20, 20))
+    y += tag_h + 40
+    for line in t_lines:
+        d.text((margin, y), line, font=f_title, fill="white")
+        y += 84
+    y += 40
+    bg.paste(card, ((W - pw) // 2, y), card)
+    y += ph + 50
+    for line in s_lines:
+        d.text((margin, y), line, font=f_sub, fill=(225, 225, 225))
+        y += 58
+    return bg
+
+
+def make_clip(image_url, title, body, out_path):
+    """Скачивает фото, собирает кадр и делает из него ролик с плавным наездом. Возвращает путь к mp4."""
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("нет ffmpeg")
+    r = requests.get(image_url, headers={"User-Agent": UA}, timeout=30)
+    r.raise_for_status()
+    photo = Image.open(io.BytesIO(r.content))
+    img = frame(photo, title, summary(body, title))
+    with tempfile.TemporaryDirectory() as tmp:
+        png = os.path.join(tmp, "frame.png")
+        img.save(png)
+        n = SECONDS * FPS
+        vf = (f"scale={W * 2}:{H * 2},zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+              f":d={n}:s={W}x{H}:fps={FPS},fade=t=in:st=0:d=0.4,format=yuv420p")
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", png,
+               "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+               "-vf", vf, "-t", str(SECONDS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+               "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out_path]
+        subprocess.run(cmd, check=True, timeout=300)
+    return out_path
