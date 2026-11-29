@@ -153,7 +153,8 @@
   "https://www.newsshooter.com/2026/11/29/zoom-f8n-pro-8-input-10-track-multitrack-field-recorder-on-sale-for-549-99-usd": "2026-11-29T12:01:29.510760+00:00",
   "https://www.newsshooter.com/2026/11/29/save-1250-usd-on-the-smallhd-ultra-7-uhd-4k-on-camera-touchscreen-monitor-b-stock": "2026-11-29T12:01:29.510760+00:00",
   "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits": "2026-11-29T12:01:29.510760+00:00",
-  "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot": "2026-11-29T12:01:29.510760+00:00"
+  "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot": "2026-11-29T12:01:29.510760+00:00",
+  "https://ymcinema.com/2026/11/29/canon-cyber-monday-full-frame-8k-cinema-camera-kits-start-at-3949": "2026-11-29T15:01:19.247592+00:00"
  },
  "posted": [
   {
@@ -450,9 +451,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "",
