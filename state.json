@@ -149,7 +149,9 @@
   "https://ymcinema.com/2026/11/28/canon-eos-r5-c-at-its-lowest-price-of-the-year-on-amazon-for-cyber-monday": "2026-11-28T15:00:59.559872+00:00",
   "https://ymcinema.com/2026/11/28/canon-8k-cinema-camera-is-on-amazon-cyber-monday": "2026-11-28T18:01:15.933791+00:00",
   "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play": "2026-11-28T18:01:15.933791+00:00",
-  "https://www.provideocoalition.com/canon-rf-200-800mm-wildlife-photography": "2026-11-28T18:01:15.933791+00:00"
+  "https://www.provideocoalition.com/canon-rf-200-800mm-wildlife-photography": "2026-11-28T18:01:15.933791+00:00",
+  "https://www.newsshooter.com/2026/11/29/zoom-f8n-pro-8-input-10-track-multitrack-field-recorder-on-sale-for-549-99-usd": "2026-11-29T12:01:29.510760+00:00",
+  "https://www.newsshooter.com/2026/11/29/save-1250-usd-on-the-smallhd-ultra-7-uhd-4k-on-camera-touchscreen-monitor-b-stock": "2026-11-29T12:01:29.510760+00:00"
  },
  "posted": [
   {
@@ -424,7 +426,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "",
