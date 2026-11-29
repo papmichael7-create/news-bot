@@ -151,7 +151,8 @@
   "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play": "2026-11-28T18:01:15.933791+00:00",
   "https://www.provideocoalition.com/canon-rf-200-800mm-wildlife-photography": "2026-11-28T18:01:15.933791+00:00",
   "https://www.newsshooter.com/2026/11/29/zoom-f8n-pro-8-input-10-track-multitrack-field-recorder-on-sale-for-549-99-usd": "2026-11-29T12:01:29.510760+00:00",
-  "https://www.newsshooter.com/2026/11/29/save-1250-usd-on-the-smallhd-ultra-7-uhd-4k-on-camera-touchscreen-monitor-b-stock": "2026-11-29T12:01:29.510760+00:00"
+  "https://www.newsshooter.com/2026/11/29/save-1250-usd-on-the-smallhd-ultra-7-uhd-4k-on-camera-touchscreen-monitor-b-stock": "2026-11-29T12:01:29.510760+00:00",
+  "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits": "2026-11-29T12:01:29.510760+00:00"
  },
  "posted": [
   {
@@ -422,6 +423,17 @@
    "orig": "Sekonic’s New Light Meter Aims to Bring Incredibly Precise Measurements of Ambient and Artificial Light",
    "source": "No Film School",
    "ts": "2026-11-27T21:01:42.051692+00:00"
+  },
+  {
+   "title": "SmallRig выпускает литиевые аккумуляторы AA и AAA с постоянным напряжением 1.5V",
+   "text": "Компания SmallRig представила новые комплекты перезаряжаемых литиевых аккумуляторов стандартов AA и AAA. Элементы питания обеспечивают стабильное напряжение 1.5V на протяжении всего цикла разряда и выдерживают до 1000 циклов перезарядки. Набор из восьми аккумуляторов с зарядным кейсом доступен за 34.99 USD, а комплект с зарядкой через USB-C оценивается в 29.99 USD.\n\n#аккумуляторы #SmallRig #съемка",
+   "orig": "SmallRig AA & AAA Rechargeable Lithium Battery Kits",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-18.26.34.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 54,
+   "url": "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits/",
+   "plink": null,
+   "ts": "2026-11-29T12:44:21.150077+00:00"
   }
  ],
  "fails": {},
@@ -434,6 +446,13 @@
  "digest_week": "",
  "last_poll_ts": 0,
  "discover_month": "2026-11",
- "link_domains": {},
- "last_post_ts": 1795813302.0516646
+ "link_domains": {
+  "smallrig.com": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
+  }
+ },
+ "last_post_ts": 1795956261.1500666
 }
