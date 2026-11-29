@@ -156,7 +156,8 @@
   "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot": "2026-11-29T12:01:29.510760+00:00",
   "https://ymcinema.com/2026/11/29/canon-cyber-monday-full-frame-8k-cinema-camera-kits-start-at-3949": "2026-11-29T15:01:19.247592+00:00",
   "https://www.provideocoalition.com/smallrig-aa-aaa-rechargeable-lithium-batteries": "2026-11-29T18:01:14.312448+00:00",
-  "https://www.provideocoalition.com/dji-products-ending-support-2026": "2026-11-29T18:01:14.312448+00:00"
+  "https://www.provideocoalition.com/dji-products-ending-support-2026": "2026-11-29T18:01:14.312448+00:00",
+  "https://www.provideocoalition.com/full-frame-primes-under-400": "2026-11-29T21:01:16.375149+00:00"
  },
  "posted": [
   {
@@ -449,6 +450,17 @@
    "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
    "plink": null,
    "ts": "2026-11-29T13:29:55.202884+00:00"
+  },
+  {
+   "title": "Обзор семи бюджетных полнокадровых объективов с автофокусом",
+   "text": "Опубликовано сравнение семи полнокадровых объективов с автофокусом стоимостью до 400 долларов с фокусными расстояниями от 14 до 85 мм. В обзоре рассмотрены модели с байонетами Sony E, Nikon Z, Canon RF и L-mount, включая Viltrox AF 14mm f/4 Air, Tamron 35mm f/2.8 Di III OSD M1:2 и Panasonic Lumix S 40mm f/2. Устройства оценивались по резкости, дисторсии, виньетированию, весу, минимальной дистанции фокусировки, типу мотора и защите от непогоды.\n\n#оптика #Viltrox #съемка",
+   "orig": "Seven full-frame autofocus primes under $400, compared",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a225ad.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 57,
+   "url": "https://www.provideocoalition.com/full-frame-primes-under-400/",
+   "plink": null,
+   "ts": "2026-11-29T21:20:53.378297+00:00"
   }
  ],
  "fails": {},
@@ -501,7 +513,13 @@
    "src": [
     "CineD"
    ]
+  },
+  "filmtools.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1795958995.2028747
+ "last_post_ts": 1795987253.3782866
 }
