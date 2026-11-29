@@ -152,7 +152,8 @@
   "https://www.provideocoalition.com/canon-rf-200-800mm-wildlife-photography": "2026-11-28T18:01:15.933791+00:00",
   "https://www.newsshooter.com/2026/11/29/zoom-f8n-pro-8-input-10-track-multitrack-field-recorder-on-sale-for-549-99-usd": "2026-11-29T12:01:29.510760+00:00",
   "https://www.newsshooter.com/2026/11/29/save-1250-usd-on-the-smallhd-ultra-7-uhd-4k-on-camera-touchscreen-monitor-b-stock": "2026-11-29T12:01:29.510760+00:00",
-  "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits": "2026-11-29T12:01:29.510760+00:00"
+  "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits": "2026-11-29T12:01:29.510760+00:00",
+  "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot": "2026-11-29T12:01:29.510760+00:00"
  },
  "posted": [
   {
@@ -434,6 +435,17 @@
    "url": "https://www.newsshooter.com/2026/11/29/smallrig-aa-aaa-rechargeable-lithium-battery-kits/",
    "plink": null,
    "ts": "2026-11-29T12:44:21.150077+00:00"
+  },
+  {
+   "title": "Дэвид Финчер рассказал об использовании искусственного интеллекта в новом фильме",
+   "text": "В постпроизводстве картины The Further Mis-Adventures of Cliff Booth режиссер применял технологии для переозвучки (в частности, очистки треков при помощи ИИ), коррекции движения губ по кадрам из разных дублей, исправления париков и направления взгляда. Инструменты также использовались для цифрового омоложения актеров (включая Скотта Каана), создания цифровых дублеров и работы с поверхностным сканированием. По словам Финчера, в будущем съемочный процесс может ограничиться созданием мастер-кадра, а все крупные планы и ракурсы будут генерироваться на основе материала, отснятого с актерами, сидящими в кресле после ухода съемочной группы.\n\n#индустрия #фильм #кино",
+   "orig": "David Fincher Explains AI Use in Cliff Booth – Re-Lipped Takes and a Future Where Only the Master Is Shot",
+   "image": "https://www.cined.com/content/uploads/2026/11/david-fincher-ai-cliff-booth-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 55,
+   "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
+   "plink": null,
+   "ts": "2026-11-29T13:29:55.202884+00:00"
   }
  ],
  "fails": {},
@@ -452,7 +464,43 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "theringer.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "telegraph.co.uk": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "sagaftra.org": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "nextbestpicture.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "variety.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "mzed.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1795956261.1500666
+ "last_post_ts": 1795958995.2028747
 }
