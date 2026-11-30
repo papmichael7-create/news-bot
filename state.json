@@ -163,7 +163,8 @@
   "https://www.newsshooter.com/2026/11/29/manfrotto-75mm-short-half-ball-adapter": "2026-11-30T03:01:17.123302+00:00",
   "https://britishcinematographer.co.uk/32nd-critics-choice-awards-best-cinematography-shortlist": "2026-11-30T12:01:20.880846+00:00",
   "https://ymcinema.com/2026/11/30/nikon-cyber-monday-full-frame-28-400mm-superzoom-lens-drops-below-1000": "2026-11-30T12:01:20.880846+00:00",
-  "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support": "2026-11-30T12:01:20.880846+00:00"
+  "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support": "2026-11-30T12:01:20.880846+00:00",
+  "https://britishcinematographer.co.uk/disauthority-expands-post-production-offering": "2026-11-30T12:01:20.880846+00:00"
  },
  "posted": [
   {
@@ -492,6 +493,17 @@
     "https://dedo.lighting/"
    ],
    "ts": "2026-11-30T12:26:02.825976+00:00"
+  },
+  {
+   "title": "Студия DISAUTHORITY расширяет возможности постобработки",
+   "text": "Лондонская студия DISAUTHORITY объявила о расширении спектра услуг постобработки, добавив новые возможности кинопроекции и работы со звуком. Обновленная инфраструктура объединяет цветокоррекцию, онлайн-монтаж, VFX, контроль качества и подготовку аудио в единую интегрированную экосистему. Особый фокус в рамках развития сделан на сотрудничестве с независимыми кинематографистами и производителями документального кино.\n\n#индустрия #DISAUTHORITY #видео",
+   "orig": "DISAUTHORITY expands post-production offering with new projection, audio and documentary pipeline",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/disauthority.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 61,
+   "url": "https://britishcinematographer.co.uk/disauthority-expands-post-production-offering/",
+   "plink": null,
+   "ts": "2026-11-30T13:02:49.093900+00:00"
   }
  ],
  "fails": {},
@@ -564,5 +576,5 @@
    ]
   }
  },
- "last_post_ts": 1796041562.8259637
+ "last_post_ts": 1796043769.0938907
 }
