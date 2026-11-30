@@ -180,7 +180,8 @@
   "https://nofilmschool.com/sigma-85mm-f-1-2-dg-art-lens-release": "2026-11-30T18:01:53.448979+00:00",
   "https://nofilmschool.com/keaton-nye-favorite-gear-2026": "2026-11-30T18:01:53.448979+00:00",
   "https://nofilmschool.com/how-the-testaments-reimagined-gilead-through-the-eyes-of-its-privileged-youth": "2026-11-30T18:01:53.448979+00:00",
-  "https://www.provideocoalition.com/finding-intimacy-in-the-cinematography-of-disc": "2026-11-30T18:01:53.448979+00:00"
+  "https://www.provideocoalition.com/finding-intimacy-in-the-cinematography-of-disc": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.provideocoalition.com/50-classes-15-hours-20-years-of-expertise-warrens-resolve-color-bootcamp": "2026-11-30T18:01:53.448979+00:00"
  },
  "posted": [
   {
@@ -551,6 +552,20 @@
     "https://pro.sony/ue_US/products/digital-cinema-cameras/venice"
    ],
    "ts": "2026-11-30T18:57:43.659378+00:00"
+  },
+  {
+   "title": "Вышел курс Warren Eagles’ new Resolve Color Bootcamp",
+   "text": "Колорист Уоррен Иглз выпустил обновленный учебный курс Warren Eagles’ new Resolve Color Bootcamp для работы в DaVinci Resolve. Комплекс материалов включает более 15 часов видеоуроков, разделенных на 50 занятий, а также 34GB исходного футажа для практики. Программа охватывает основы цветокоррекции, продвинутые техники грейдинга и развитие творческого подхода к работе с цветом.\n\n#ПО #DaVinci #видео",
+   "orig": "50 classes, 15 hours, 20 years of expertise: Warren’s Resolve Color Bootcamp",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/Warren-bundle.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 67,
+   "url": "https://www.provideocoalition.com/50-classes-15-hours-20-years-of-expertise-warrens-resolve-color-bootcamp/",
+   "plink": [
+    "Warren Eagles’ new Resolve Color Bootcamp",
+    "https://www.fxphd.com/resolve-bootcamp/"
+   ],
+   "ts": "2026-11-30T20:16:17.258360+00:00"
   }
  ],
  "fails": {},
@@ -605,7 +620,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "ProVideo Coalition"
    ]
@@ -663,7 +678,13 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "fxphd.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1796065063.659363
+ "last_post_ts": 1796069777.2583482
 }
