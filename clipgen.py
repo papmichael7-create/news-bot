@@ -120,10 +120,10 @@ CHORDS = [  # тёмный эмбиент: минорные аккорды в н
 ]
 
 
-def _pad_expr():
+def _pad_expr(seconds=SECONDS):
     """Тихий синтезированный dark ambient: низкий гул с биениями и два минорных аккорда."""
     a, b = random.choice(CHORDS)
-    half = SECONDS / 2
+    half = seconds / 2
 
     def tone(f):  # основной тон + слегка расстроенный двойник (биения) + обертоны, чтобы было слышно на телефоне
         return (f"sin(2*PI*{f}*t)+0.6*sin(2*PI*{f + 0.35}*t)"
@@ -135,26 +135,80 @@ def _pad_expr():
     return (f"0.035*(0.7+0.3*sin(2*PI*0.12*t))*({drone}+if(lt(t,{half}),{chord(a)},{chord(b)}))")
 
 
-def make_clip(image_url, title, body, out_path):
-    """Скачивает фото, собирает кадр и делает из него ролик с плавным наездом. Возвращает путь к mp4."""
+def _encode(img, out_path, seconds=SECONDS):
+    """Кадр → mp4 с плавным наездом и тихим dark ambient."""
     if not shutil.which("ffmpeg"):
         raise RuntimeError("нет ffmpeg")
-    r = requests.get(image_url, headers={"User-Agent": UA}, timeout=30)
-    r.raise_for_status()
-    photo = Image.open(io.BytesIO(r.content))
-    img = frame(photo, title, summary(body, title))
     with tempfile.TemporaryDirectory() as tmp:
         png = os.path.join(tmp, "frame.png")
         img.save(png)
-        n = SECONDS * FPS
-        vf = (f"scale={W * 2}:{H * 2},zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+        n = seconds * FPS
+        vf = (f"scale={W * 2}:{H * 2},zoompan=z='1+0.05*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
               f":d={n}:s={W}x{H}:fps={FPS},fade=t=in:st=0:d=0.4,format=yuv420p")
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", png,
-               "-f", "lavfi", "-i", f"aevalsrc='{_pad_expr()}':s=44100:d={SECONDS}",
+               "-f", "lavfi", "-i", f"aevalsrc='{_pad_expr(seconds)}':s=44100:d={seconds}",
                "-vf", vf,
                "-af", f"lowpass=f=900,aecho=0.8:0.8:300|600:0.4|0.25,afade=t=in:d=1.5,"
-                      f"afade=t=out:st={SECONDS - 2}:d=2,volume=2.5,aformat=channel_layouts=stereo",
-               "-t", str(SECONDS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+                      f"afade=t=out:st={seconds - 2}:d=2,volume=2.5,aformat=channel_layouts=stereo",
+               "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
                "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", out_path]
         subprocess.run(cmd, check=True, timeout=300)
     return out_path
+
+
+def _photo(image_url):
+    r = requests.get(image_url, headers={"User-Agent": UA}, timeout=30)
+    r.raise_for_status()
+    return Image.open(io.BytesIO(r.content))
+
+
+def make_clip(image_url, title, body, out_path):
+    """Ролик к новости: фото + заголовок + подпись. Возвращает путь к mp4."""
+    return _encode(frame(_photo(image_url), title, summary(body, title)), out_path)
+
+
+def _background(photo):
+    photo = photo.convert("RGB")
+    s = max(W / photo.width, H / photo.height)
+    bg = photo.resize((int(photo.width * s) + 1, int(photo.height * s) + 1), Image.LANCZOS)
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+    return ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(45))).enhance(0.3)
+
+
+def digest_frame(photo, titles):
+    """Кадр сводки: плашка, «Главное за неделю», список заголовков."""
+    bg = _background(photo) if photo else Image.new("RGB", (W, H), (18, 18, 22))
+    d = ImageDraw.Draw(bg)
+    margin, tw = 80, W - 160
+    f_head, f_item, f_tag = _font(True, 76), _font(False, 42), _font(True, 34)
+    blocks = [_wrap(d, t, f_item, tw - 50, 2) for t in titles]
+    items_h = sum(len(b) * 54 + 34 for b in blocks)
+    total = 50 + 40 + 2 * 90 + 50 + items_h
+    y = max(150, (H - 260 - total) // 2 + 60)
+    label = "1AC · НОВОСТИ ТЕХНИКИ"
+    lw = d.textlength(label, font=f_tag)
+    d.rounded_rectangle([margin, y, margin + lw + 40, y + 50], 12, fill=ACCENT)
+    d.text((margin + 20, y + 7), label, font=f_tag, fill=(20, 20, 20))
+    y += 90
+    for line in ("Главное", "за неделю"):
+        d.text((margin, y), line, font=f_head, fill="white")
+        y += 90
+    y += 50
+    for b in blocks:
+        d.ellipse([margin, y + 18, margin + 16, y + 34], fill=ACCENT)
+        for line in b:
+            d.text((margin + 50, y), line, font=f_item, fill=(230, 230, 230))
+            y += 54
+        y += 34
+    return bg
+
+
+def make_digest_clip(image_url, titles, out_path):
+    """Ролик-сводка недели (12 с). Фон — размытое фото главной новости, если оно есть."""
+    photo = None
+    if image_url:
+        try:
+            photo = _photo(image_url)
+        except Exception:
+            photo = None
+    return _encode(digest_frame(photo, titles[:7]), out_path, seconds=12)
