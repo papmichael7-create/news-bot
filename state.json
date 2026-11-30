@@ -157,7 +157,9 @@
   "https://ymcinema.com/2026/11/29/canon-cyber-monday-full-frame-8k-cinema-camera-kits-start-at-3949": "2026-11-29T15:01:19.247592+00:00",
   "https://www.provideocoalition.com/smallrig-aa-aaa-rechargeable-lithium-batteries": "2026-11-29T18:01:14.312448+00:00",
   "https://www.provideocoalition.com/dji-products-ending-support-2026": "2026-11-29T18:01:14.312448+00:00",
-  "https://www.provideocoalition.com/full-frame-primes-under-400": "2026-11-29T21:01:16.375149+00:00"
+  "https://www.provideocoalition.com/full-frame-primes-under-400": "2026-11-29T21:01:16.375149+00:00",
+  "https://www.newsshooter.com/2026/11/29/save-330-usd-on-the-sandisk-2tb-extreme-portable-ssd-v3": "2026-11-30T03:01:17.123302+00:00",
+  "https://www.newsshooter.com/2026/11/29/save-900-usd-on-the-canon-eos-r5": "2026-11-30T03:01:17.123302+00:00"
  },
  "posted": [
   {
@@ -465,7 +467,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://tilta.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W48",
