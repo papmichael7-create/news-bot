@@ -165,27 +165,12 @@
   "https://ymcinema.com/2026/11/30/nikon-cyber-monday-full-frame-28-400mm-superzoom-lens-drops-below-1000": "2026-11-30T12:01:20.880846+00:00",
   "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support": "2026-11-30T12:01:20.880846+00:00",
   "https://britishcinematographer.co.uk/disauthority-expands-post-production-offering": "2026-11-30T12:01:20.880846+00:00",
-  "https://britishcinematographer.co.uk/british-cinematographer-presents-dune-part-three-preview": "2026-11-30T12:01:20.880846+00:00"
+  "https://britishcinematographer.co.uk/british-cinematographer-presents-dune-part-three-preview": "2026-11-30T12:01:20.880846+00:00",
+  "https://www.tvtechnology.com/events/nab-show-registration-opens-tomorrow": "2026-11-30T15:01:51.843175+00:00",
+  "https://britishcinematographer.co.uk/focus-2026": "2026-11-30T15:01:51.843175+00:00",
+  "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00"
  },
  "posted": [
-  {
-   "title": "Tamron показала прототип системы HEAD Link и SLIDER Link",
-   "text": "На выставке Inter BEE 2026 компания Tamron продемонстрировала прототип системы HEAD Link и SLIDER Link для настройки пресетов фокуса с автофокусными объективами бренда. Решение работает через мобильное приложение и специальный блок с подключением по USB-C, автоматически перетягивая фокус на заданные точки при панорамировании камеры со штатива или слайдера. Система ориентирована на стационарную съемку событий с фиксированных позиций без необходимости касаться камеры.",
-   "source": "Newsshooter",
-   "ts": "2026-11-23T12:46:36.654798+00:00"
-  },
-  {
-   "title": "SIRUI анонсировала комплект PC03 ScopeGrip с 3x телеобъективом для iPhone",
-   "text": "Компания SIRUI представила комплект PC03 ScopeGrip, состоящий из оптического 3x телеобъектива, эргономичного х, а также беспроводного Bluetooth-пульта. Набор разработан для использования с моделями iPhone Pro, включая линейки 16 Pro, 17 Pro и 18 Pro. Информация о стоимости и точной дате поступления в продажу будет объявлена позднее через официальные каналы производителя.",
-   "source": "CineD",
-   "ts": "2026-11-23T12:58:20.088143+00:00"
-  },
-  {
-   "title": "Panasonic AU-SHX1 добавлена в базу данных CineD",
-   "text": "Камера Panasonic AU-SHX1 прошла лабораторные тесты CineD и теперь доступна в сравнительной базе данных. В режиме Pixel by Pixel при 25 кадрах в секунду в разрешении 5760x3040 с использованием ProRes RAW, ISO 1000 и V-Log аппарат демонстрирует динамический диапазон 13.2 стопа при соотношении сигнал/шум SNR=2. Показатель роллинг-шаттера в том же режиме составляет 12.2 миллисекунды.",
-   "source": "CineD",
-   "ts": "2026-11-23T12:58:20.088143+00:00"
-  },
   {
    "title": "Kino Flo представила гибкую светодиодную панель LiteTile Spectrum 4",
    "text": "Компания Kino Flo анонсировала складной осветительный прибор LiteTile Spectrum 4 на базе технологии Spectrum Ultra с цветовой наукой RGBACL. Новинка оснащена 32 индивидуально управляемыми пикселями, обеспечивает цветовую температуру от 1700K до 20000K и имеет степень защиты IP65. Устройство совместимо с диммерами LiteDimmer Spectrum и обладает номинальной мощностью 200 Вт при весе 3,6 кг.",
@@ -520,7 +505,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W48",
