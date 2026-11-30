@@ -162,7 +162,8 @@
   "https://www.newsshooter.com/2026/11/29/save-900-usd-on-the-canon-eos-r5": "2026-11-30T03:01:17.123302+00:00",
   "https://www.newsshooter.com/2026/11/29/manfrotto-75mm-short-half-ball-adapter": "2026-11-30T03:01:17.123302+00:00",
   "https://britishcinematographer.co.uk/32nd-critics-choice-awards-best-cinematography-shortlist": "2026-11-30T12:01:20.880846+00:00",
-  "https://ymcinema.com/2026/11/30/nikon-cyber-monday-full-frame-28-400mm-superzoom-lens-drops-below-1000": "2026-11-30T12:01:20.880846+00:00"
+  "https://ymcinema.com/2026/11/30/nikon-cyber-monday-full-frame-28-400mm-superzoom-lens-drops-below-1000": "2026-11-30T12:01:20.880846+00:00",
+  "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support": "2026-11-30T12:01:20.880846+00:00"
  },
  "posted": [
   {
@@ -477,6 +478,20 @@
    "url": "https://www.newsshooter.com/2026/11/29/manfrotto-75mm-short-half-ball-adapter/",
    "plink": null,
    "ts": "2026-11-30T04:27:01.460795+00:00"
+  },
+  {
+   "title": "Бренд Dedolight возобновил работу под управлением Dedolight GmbH",
+   "text": "После банкротства компании Dedo Weigert Film бренд Dedolight вернулся на рынок под управлением новой компании Dedolight GmbH в Мюнхене. Команда во главе с Биргит Штеффан получила юридические права на наследие основателя и пообещала мировую поддержку владельцам существующего оборудования. В текущий каталог вошли классические приборы серии DLH4, светодиодные головки серии NEO и зеркальные системы Eflect.\n\n#свет #Dedolight #кино",
+   "orig": "Dedolight Brand Relaunched by New Munich Company After Dedo Weigert Film Insolvency",
+   "image": "https://www.cined.com/content/uploads/2026/11/dedolight-gmbh-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 60,
+   "url": "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support/",
+   "plink": [
+    "Dedolight GmbH",
+    "https://dedo.lighting/"
+   ],
+   "ts": "2026-11-30T12:26:02.825976+00:00"
   }
  ],
  "fails": {},
@@ -525,7 +540,7 @@
    ]
   },
   "mzed.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -535,7 +550,19 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "bvfk.tv": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "dedo.lighting": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796012821.4607825
+ "last_post_ts": 1796041562.8259637
 }
