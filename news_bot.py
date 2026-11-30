@@ -850,6 +850,11 @@ def publish_vk_clip(title, body, image, message):
     import clipgen  # Pillow/ffmpeg нужны только здесь
     path = os.path.join(tempfile.gettempdir(), "clip.mp4")
     clipgen.make_clip(image, title, body, path)
+    pmp_clip(path, message)
+
+
+def pmp_clip(path, message):
+    """Загружает готовый ролик в Postmypost и ставит его в Клипы ВК."""
     fid = pmp_upload_file(path)
     acc = pmp_vk_account()
     post_at = (datetime.now(timezone.utc) + timedelta(minutes=2)).isoformat(timespec="seconds")
@@ -1025,16 +1030,12 @@ def channel_link(msg_id):
     return f"https://t.me/{CHANNEL.lstrip('@')}/{msg_id}" if msg_id else None
 
 
-def maybe_digest(state):
-    """По воскресеньям вечером — «Главное за неделю» в Telegram и ВКонтакте."""
-    now = datetime.now(MSK)
-    week = f"{now.isocalendar()[0]}-W{now.isocalendar()[1]:02d}"
-    if now.weekday() != 6 or now.hour < 18 or state.get("digest_week") == week:
-        return
+def pick_digest(state):
+    """До 7 главных новостей за 7 дней (выбирает Gemini) или None, если новостей мало."""
     since = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     posts = [p for p in state["posted"] if p["ts"] >= since]
     if len(posts) < 3:
-        return
+        return None
     items = "\n".join(f"{i}. {p['title']}" for i, p in enumerate(posts))
     try:
         ids = [int(i) for i in gemini_json(DIGEST_PROMPT.format(items=items)).get("ids", [])]
@@ -1042,24 +1043,63 @@ def maybe_digest(state):
     except Exception as e:
         log(f"[~] Дайджест: Gemini не ответил ({e}), беру последние новости")
         chosen = []
-    chosen = chosen or posts[-7:]
-    lines_tg, lines_vk = [], []
+    return chosen or posts[-7:]
+
+
+def vk_digest(chosen):
+    """Сводка недели во ВКонтакте: пост с фото главной новости и ролик в Клипы."""
+    message = "Главное за неделю\n\n" + "\n".join(f"• {p['title']}" for p in chosen) + "\n\n#дайджест"
+    image = next((p.get("image") for p in chosen if p.get("image")), None)
+    if PMP_TOKEN:
+        try:
+            publish_vk_pmp(message, image)
+        except Exception as e:
+            problem(f"Postmypost не принял дайджест: {e}")
+        if VK_CLIPS:
+            try:
+                import clipgen
+                path = os.path.join(tempfile.gettempdir(), "digest.mp4")
+                clipgen.make_digest_clip(image, [p["title"] for p in chosen], path)
+                pmp_clip(path, message)
+            except Exception as e:
+                problem(f"клип-сводка не получился: {e}")
+    elif VK_TOKEN:
+        try:
+            vk_api("wall.post", owner_id=f"-{VK_GROUP_ID}", from_group=1, message=message)
+        except Exception as e:
+            problem(f"ВКонтакте не принял дайджест: {e}")
+
+
+def maybe_digest(state):
+    """По воскресеньям вечером — «Главное за неделю» в Telegram и ВКонтакте (пост + клип)."""
+    now = datetime.now(MSK)
+    week = f"{now.isocalendar()[0]}-W{now.isocalendar()[1]:02d}"
+    if now.weekday() != 6 or now.hour < 18 or state.get("digest_week") == week:
+        return
+    chosen = pick_digest(state)
+    if not chosen:
+        return
+    lines_tg = []
     for p in chosen:
         url = channel_link(p.get("tg_id"))
         t = html.escape(p["title"])
         lines_tg.append(f"• <a href=\"{url}\">{t}</a>" if url else f"• {t}")
-        lines_vk.append(f"• {p['title']}")
     tg("sendMessage", {"chat_id": CHANNEL, "parse_mode": "HTML",
                        "text": "<b>Главное за неделю</b>\n\n" + "\n".join(lines_tg) + "\n\n#дайджест",
                        "link_preview_options": {"is_disabled": True}})
-    if VK_TOKEN:
-        try:
-            vk_api("wall.post", owner_id=f"-{VK_GROUP_ID}", from_group=1,
-                   message="Главное за неделю\n\n" + "\n".join(lines_vk) + "\n\n#дайджест")
-        except Exception as e:
-            problem(f"ВКонтакте не принял дайджест: {e}")
+    vk_digest(chosen)
     state["digest_week"] = week
     log(f"[+] Дайджест недели опубликован ({len(chosen)} новостей)")
+
+
+def digest_vk_only():
+    """Ручной запуск: сводка недели только во ВКонтакте (пост + клип), Telegram не трогаем."""
+    chosen = pick_digest(load_state())
+    if not chosen:
+        problem("сводка ВК: за неделю меньше 3 новостей")
+        return
+    vk_digest(chosen)
+    log(f"[+] Сводка недели во ВКонтакте ({len(chosen)} новостей)")
 
 
 def maybe_poll(state):
@@ -1278,6 +1318,8 @@ def clip_test():
 if __name__ == "__main__":
     if "--clip-test" in sys.argv:
         clip_test()
+    elif "--digest-vk" in sys.argv:
+        digest_vk_only()
     elif "--vk-test" in sys.argv:
         vk_test()
     elif "--site" in sys.argv:  # только пересобрать сайт
