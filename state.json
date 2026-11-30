@@ -170,21 +170,17 @@
   "https://britishcinematographer.co.uk/focus-2026": "2026-11-30T15:01:51.843175+00:00",
   "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00",
   "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown": "2026-11-30T15:01:51.843175+00:00"
+  "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown": "2026-11-30T15:01:51.843175+00:00",
+  "https://ymcinema.com/2026/11/30/one-of-best-nikon-superzoom-full-frame-lens-is-on-amazon-cyber-monday": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.provideocoalition.com/zoom-h6essential-firmware-4-0-multitrack-mode": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.provideocoalition.com/sigma-85mm-f1-2-dg-art-now-on-sale": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.provideocoalition.com/ai-assisted-editing-tools": "2026-11-30T18:01:53.448979+00:00",
+  "https://nofilmschool.com/adobe-cyber-monday-2026": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.cined.com/mzed-pro-black-friday-sale-extended-through-cyber-week-a-number-of-new-courses-are-on-the-way": "2026-11-30T18:01:53.448979+00:00",
+  "https://nofilmschool.com/sigma-85mm-f-1-2-dg-art-lens-release": "2026-11-30T18:01:53.448979+00:00",
+  "https://nofilmschool.com/keaton-nye-favorite-gear-2026": "2026-11-30T18:01:53.448979+00:00"
  },
  "posted": [
-  {
-   "title": "Kino Flo представила гибкую светодиодную панель LiteTile Spectrum 4",
-   "text": "Компания Kino Flo анонсировала складной осветительный прибор LiteTile Spectrum 4 на базе технологии Spectrum Ultra с цветовой наукой RGBACL. Новинка оснащена 32 индивидуально управляемыми пикселями, обеспечивает цветовую температуру от 1700K до 20000K и имеет степень защиты IP65. Устройство совместимо с диммерами LiteDimmer Spectrum и обладает номинальной мощностью 200 Вт при весе 3,6 кг.",
-   "source": "Products - Kino Flo",
-   "ts": "2026-11-23T15:48:47.348124+00:00"
-  },
-  {
-   "title": "Kino Flo представила гибкий светодиодный прибор LiteTile Spectrum 8",
-   "text": "Компания Kino Flo анонсировала складной осветительный прибор LiteTile Spectrum 8 с технологией Spectrum Ultra и погодозащитой IP65. Устройство мощностью 400 Вт оснащено восемью световыми движками, шестьюдесятью четырьмя пикселями и использует RGBACL-технологию для работы в диапазоне цветовой температуры от 1,700K до 20,000K. Модель совместима с диммерами LiteDimmer Spectrum и весит 7,1 кг при размерах 610 на 2337 мм.",
-   "source": "Products - Kino Flo",
-   "ts": "2026-11-23T16:01:04.992704+00:00"
-  },
   {
    "title": "Ovide представила монитор Koko и систему видеоассиста Smart M400 LT",
    "text": "Компания Ovide анонсировала два новых устройства для оптимизации съемочных процессов: 10-дюймовый многокамерный монитор-рекордер Ovide Koko и доступную систему видеоассиста Ovide Smart M400 LT. Модель Koko поддерживает запись до четырех входов 1080p в Apple ProRes, а Smart M400 LT оснащена 21.5-дюймовым DCI-P3 экраном и полной интеграцией с QTAKE Pro. Новинки ориентированы на операторские команды и DIT-специалистов для ускорения работы на площадке.",
@@ -532,9 +528,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W48",
