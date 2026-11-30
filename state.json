@@ -479,9 +479,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://tilta.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W48",
