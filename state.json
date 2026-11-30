@@ -169,7 +169,8 @@
   "https://www.tvtechnology.com/events/nab-show-registration-opens-tomorrow": "2026-11-30T15:01:51.843175+00:00",
   "https://britishcinematographer.co.uk/focus-2026": "2026-11-30T15:01:51.843175+00:00",
   "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing": "2026-11-30T15:01:51.843175+00:00"
+  "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing": "2026-11-30T15:01:51.843175+00:00",
+  "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown": "2026-11-30T15:01:51.843175+00:00"
  },
  "posted": [
   {
@@ -516,6 +517,17 @@
     "https://www.sigma-global.com/en/lenses/a026_85_12/"
    ],
    "ts": "2026-11-30T15:18:42.123497+00:00"
+  },
+  {
+   "title": "Вышло обновление прошивки 4.0 для Zoom H6essential",
+   "text": "Компания Zoom выпустила бесплатное обновление прошивки 4.0 для рекордера Zoom H6essential. Новая версия добавляет многодорожечный режим записи с функциями овердаббинга, панча, импорта файлов и сведения стереомикса. Обновление уже доступно для скачивания на официальном сайте производителя.\n\n#звук #Zoom",
+   "orig": "Zoom H6essential Firmware 4.0 Released – Multitrack Mode With Overdub, Punch-In and 32-Bit Float Mixdown",
+   "image": "https://www.cined.com/content/uploads/2026/11/zoom-h6essential-firmware-4-0-studio-featured-16x9-1-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 64,
+   "url": "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown/",
+   "plink": null,
+   "ts": "2026-11-30T16:48:14.468330+00:00"
   }
  ],
  "fails": {},
@@ -596,11 +608,17 @@
    ]
   },
   "cvp.com": {
-   "n": 1,
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
+  },
+  "zoomcorp.com": {
+   "n": 4,
    "src": [
     "CineD"
    ]
   }
  },
- "last_post_ts": 1796051922.1234853
+ "last_post_ts": 1796057294.4683173
 }
