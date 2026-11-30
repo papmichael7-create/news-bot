@@ -168,7 +168,8 @@
   "https://britishcinematographer.co.uk/british-cinematographer-presents-dune-part-three-preview": "2026-11-30T12:01:20.880846+00:00",
   "https://www.tvtechnology.com/events/nab-show-registration-opens-tomorrow": "2026-11-30T15:01:51.843175+00:00",
   "https://britishcinematographer.co.uk/focus-2026": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00"
+  "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00",
+  "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing": "2026-11-30T15:01:51.843175+00:00"
  },
  "posted": [
   {
@@ -501,6 +502,20 @@
    "url": "https://britishcinematographer.co.uk/british-cinematographer-presents-dune-part-three-preview/",
    "plink": null,
    "ts": "2026-11-30T13:55:08.955430+00:00"
+  },
+  {
+   "title": "Объектив Sigma 85mm F1.2 DG Art поступил в продажу",
+   "text": "Компания Sigma выпустила светосильный объектив Sigma 85mm F1.2 DG | Art для полнокадровых беззеркальных камер с байонетами L-Mount и Sony E-mount. Новинка оснащена двойным автофокусом HLA, диафрагмой с 13 лепестками и конструкцией, минимизирующей «дыхание фокуса» при видеосъемке. Розничная цена устройства составляет 1599 долларов.\n\n#оптика #Sigma #кино",
+   "orig": "Sigma 85mm F1.2 DG Art Now Available – Dual HLA AF, 13 Blades, Minimal Focus Breathing",
+   "image": "https://www.cined.com/content/uploads/2026/11/sigma-85mm-f1-2-dg-art-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 63,
+   "url": "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing/",
+   "plink": [
+    "Sigma 85mm F1.2 DG | Art",
+    "https://www.sigma-global.com/en/lenses/a026_85_12/"
+   ],
+   "ts": "2026-11-30T15:18:42.123497+00:00"
   }
  ],
  "fails": {},
@@ -573,7 +588,19 @@
    "src": [
     "CineD"
    ]
+  },
+  "sigma-global.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "cvp.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796046908.9554212
+ "last_post_ts": 1796051922.1234853
 }
