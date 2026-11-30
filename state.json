@@ -179,7 +179,8 @@
   "https://www.cined.com/mzed-pro-black-friday-sale-extended-through-cyber-week-a-number-of-new-courses-are-on-the-way": "2026-11-30T18:01:53.448979+00:00",
   "https://nofilmschool.com/sigma-85mm-f-1-2-dg-art-lens-release": "2026-11-30T18:01:53.448979+00:00",
   "https://nofilmschool.com/keaton-nye-favorite-gear-2026": "2026-11-30T18:01:53.448979+00:00",
-  "https://nofilmschool.com/how-the-testaments-reimagined-gilead-through-the-eyes-of-its-privileged-youth": "2026-11-30T18:01:53.448979+00:00"
+  "https://nofilmschool.com/how-the-testaments-reimagined-gilead-through-the-eyes-of-its-privileged-youth": "2026-11-30T18:01:53.448979+00:00",
+  "https://www.provideocoalition.com/finding-intimacy-in-the-cinematography-of-disc": "2026-11-30T18:01:53.448979+00:00"
  },
  "posted": [
   {
@@ -536,6 +537,20 @@
    "url": "https://nofilmschool.com/how-the-testaments-reimagined-gilead-through-the-eyes-of-its-privileged-youth",
    "plink": null,
    "ts": "2026-11-30T18:18:10.966481+00:00"
+  },
+  {
+   "title": "Оператор Нык Аллен о съемках фильма DISC на Sony VENICE",
+   "text": "В сети опубликован материал о работе оператора Ныка Аллена над независимой картиной DISC в тесных локациях гостиничного номера. Съемочная группа использовала камеру Sony VENICE в паре с объективами Cooke Speed Panchros для создания интимной атмосферы и работы с геометрией кадра. Световое оформление строилось на светодиодных приборах Nanlux 2400s и Aputure 1200s, размещенных снаружи здания.\n\n#опыт #фильм #кино",
+   "orig": "Finding Intimacy in Tight Spaces: The Cinematography of DISC",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/JIM-2-1024x553.png",
+   "source": "ProVideo Coalition",
+   "tg_id": 66,
+   "url": "https://www.provideocoalition.com/finding-intimacy-in-the-cinematography-of-disc/",
+   "plink": [
+    "Sony VENICE",
+    "https://pro.sony/ue_US/products/digital-cinema-cameras/venice"
+   ],
+   "ts": "2026-11-30T18:57:43.659378+00:00"
   }
  ],
  "fails": {},
@@ -590,7 +605,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 1,
+   "n": 6,
    "src": [
     "ProVideo Coalition"
    ]
@@ -624,7 +639,31 @@
    "src": [
     "CineD"
    ]
+  },
+  "nykallen.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "blakewinstonrice.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "pro.sony": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "cookeoptics.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1796062690.9664707
+ "last_post_ts": 1796065063.659363
 }
