@@ -28,6 +28,10 @@ https://www.tvtechnology.com/feeds/tag/nab-show
 https://www.tvtechnology.com/feeds/tag/ibc-show
 https://britishcinematographer.co.uk/feed/
 
+# Пробно (декабрь 2026): B&H Explora — сайт под защитой от ботов, проверяем, доходит ли бот
+https://www.bhphotovideo.com/explora/video.xml
+https://www.bhphotovideo.com/explora/rss.xml
+
 # Российские выставки (CPS, CSTB.PRO.MEDIA, ProIntegration Tech)
 https://www.sostav.ru/blogsWebServices/blog/272399.xml
 https://www.sostav.ru/blogsWebServices/blog/271142.xml
