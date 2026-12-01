@@ -189,7 +189,8 @@
   "https://nofilmschool.com/the-further-misadventures-of-cliff-booth-ending-explained": "2026-12-01T00:01:25.966295+00:00",
   "https://nofilmschool.com/million-dollar-baby": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/thypoch-voyager-24-50mm-f-2-8-is-now-available-in-nikon-z-mount": "2026-12-01T00:01:25.966295+00:00",
-  "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android": "2026-12-01T00:01:25.966295+00:00"
+  "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android": "2026-12-01T00:01:25.966295+00:00",
+  "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set": "2026-12-01T00:01:25.966295+00:00"
  },
  "posted": [
   {
@@ -584,6 +585,20 @@
    "url": "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android/",
    "plink": null,
    "ts": "2026-12-01T01:23:41.592842+00:00"
+  },
+  {
+   "title": "Новые ручки и аксессуары для ригов от Alvin’s Cables",
+   "text": "Компания Alvin’s Cables расширила ассортимент аксессуаров, выпустив верхнюю ручку Alvin’s Creativity Camera Top Handle по цене 35 долларов и комплект Camera Handle Extension Set за 199 долларов. Первая модель оснащена креплением NATO, резьбовыми отверстиями и тремя холодными башмаками. Набор удлинителей позволяет собирать конфигурации различной формы и длины с использованием интерфейсов стандарта ARRI.\n\n#аксессуары #AlvinsCables #съемка",
+   "orig": "Alvin’s Cables Creativity Camera Top Handle & Camera Handle Extension Set",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Alvins-Cables.jpg",
+   "source": "Newsshooter",
+   "tg_id": 70,
+   "url": "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set/",
+   "plink": [
+    "Alvin’s Creativity Camera Top Handle",
+    "https://alvinscable.com/products/alvins-creativity-camera-top-handle-with-3-8-16-arri-style-locating-pins-nato-clamp-mount-1-4-20-3-8-16-threads-and-3-cold-shoes-for-camera-cages-and-rigs-red?_pos=1&_psq=handles&_psid=c607ff323&_ss=e"
+   ],
+   "ts": "2026-12-01T02:10:01.842549+00:00"
   }
  ],
  "fails": {},
@@ -702,7 +717,13 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "alvinscable.com": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796088221.592829
+ "last_post_ts": 1796091001.8425374
 }
