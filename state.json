@@ -239,7 +239,8 @@
   "https://www.provideocoalition.com/sony-burano-firmware-4-0-roadmap": "2026-12-01T18:01:19.890044+00:00",
   "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio": "2026-12-01T18:01:19.890044+00:00",
   "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers": "2026-12-01T18:01:19.890044+00:00",
-  "https://petapixel.com/2026/12/01/insta360-ace-pro-3-is-a-three-in-one-action-vlogging-and-mirrorless-style-camera": "2026-12-01T18:01:19.890044+00:00"
+  "https://petapixel.com/2026/12/01/insta360-ace-pro-3-is-a-three-in-one-action-vlogging-and-mirrorless-style-camera": "2026-12-01T18:01:19.890044+00:00",
+  "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera": "2026-12-01T18:01:19.890044+00:00"
  },
  "posted": [
   {
@@ -686,6 +687,20 @@
     "https://store.insta360.com/cn/product/ace-pro-3"
    ],
    "ts": "2026-12-01T19:21:14.171155+00:00"
+  },
+  {
+   "title": "Intrepid Camera анонсировала аналоговую камеру 4x5 Pro",
+   "text": "Компания Intrepid Camera представила флагманскую широкоформатную аналоговую камеру 4x5 Pro, выполненную из алюминия. Корпус устройства весит 1,6 кг и поддерживает объективы с фокусным расстоянием от 65 до 340 мм. Модель 4x5 Pro собирается под заказ по цене 1395 долларов, а срок доставки составляет около восьми недель.\n\n#камеры #Intrepid #фото",
+   "orig": "Intrepid Unveils the 4×5 Pro, Its New Flagship Large-Format Analog Camera",
+   "image": "https://petapixel.com/assets/uploads/2026/12/intrepid-4x5-pro-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 79,
+   "url": "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera/",
+   "plink": [
+    "4x5 Pro",
+    "https://intrepidcamera.co.uk/products/intrepid-4x5-pro"
+   ],
+   "ts": "2026-12-01T19:38:41.178853+00:00"
   }
  ],
  "fails": {},
@@ -841,7 +856,13 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "intrepidcamera.co.uk": {
+   "n": 3,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796152874.1711452
+ "last_post_ts": 1796153921.1788428
 }
