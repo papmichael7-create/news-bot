@@ -236,7 +236,8 @@
   "https://www.dpreview.com/articles/readers-hardest-won-photos-from-a-giza-eclipse-to-a-47-foot-print": "2026-12-01T18:01:19.890044+00:00",
   "https://nofilmschool.com/travis-barker-documentary": "2026-12-01T18:01:19.890044+00:00",
   "https://nofilmschool.com/michael-russell-gunn-on-sorkin-brink-of-war": "2026-12-01T18:01:19.890044+00:00",
-  "https://www.provideocoalition.com/sony-burano-firmware-4-0-roadmap": "2026-12-01T18:01:19.890044+00:00"
+  "https://www.provideocoalition.com/sony-burano-firmware-4-0-roadmap": "2026-12-01T18:01:19.890044+00:00",
+  "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio": "2026-12-01T18:01:19.890044+00:00"
  },
  "posted": [
   {
@@ -647,6 +648,17 @@
    "url": "https://www.provideocoalition.com/after-effects-portal-november-2026/",
    "plink": null,
    "ts": "2026-12-01T10:47:52.012762+00:00"
+  },
+  {
+   "title": "Sony анонсировала прошивку версии 4.0 для камеры BURANO",
+   "text": "Компания Sony добавила прошивку версии 4.0 в план обновлений цифровой кинокамеры BURANO, релиз которой ожидается в мае 2027 года или позже. Новое ПО принесет поддержку записи в кодеке X-OCN ST, интеграцию с системой Multi Camera System через блоки MSU и CNA-2, а также поддержку протокола трекинга OpenTrackIO для виртуального продакшна.\n\n#ПО #Sony #кино",
+   "orig": "Sony BURANO Firmware 4.0 Coming in 2027 – X-OCN ST, Multi Camera System Control, and OpenTrackIO",
+   "image": "https://www.cined.com/content/uploads/2026/05/Sony-BURANO-5-300x169.jpeg",
+   "source": "CineD",
+   "tg_id": 76,
+   "url": "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio/",
+   "plink": null,
+   "ts": "2026-12-01T18:11:13.419381+00:00"
   }
  ],
  "fails": {},
@@ -725,7 +737,7 @@
    ]
   },
   "cvp.com": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
@@ -749,9 +761,10 @@
    ]
   },
   "pro.sony": {
-   "n": 1,
+   "n": 5,
    "src": [
-    "ProVideo Coalition"
+    "ProVideo Coalition",
+    "CineD"
    ]
   },
   "cookeoptics.com": {
@@ -791,5 +804,5 @@
    ]
   }
  },
- "last_post_ts": 1796122072.012748
+ "last_post_ts": 1796148673.419369
 }
