@@ -192,7 +192,8 @@
   "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set": "2026-12-01T00:01:25.966295+00:00",
   "https://www.blackmagicdesign.com/support/family/capture-and-playback": "2026-12-01T03:01:29.793443+00:00",
-  "https://www.newsshooter.com/2026/11/30/alvins-cables-bottom-dovetail-plates-for-arri-style-camera-rigs": "2026-12-01T03:01:29.793443+00:00"
+  "https://www.newsshooter.com/2026/11/30/alvins-cables-bottom-dovetail-plates-for-arri-style-camera-rigs": "2026-12-01T03:01:29.793443+00:00",
+  "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-standard-nato-clamp-with-quick-release-lock-45mm-nato-quick-release-rail": "2026-12-01T03:01:29.793443+00:00"
  },
  "posted": [
   {
@@ -626,6 +627,20 @@
     "https://alvinscable.com/products/alvins-cables-300mm-12-bottom-dovetail-plate-for-arri-style-camera-rigs?_pos=3&_sid=73fdb36d1&_ss=r"
    ],
    "ts": "2026-12-01T04:02:26.440726+00:00"
+  },
+  {
+   "title": "Новые NATO-аксессуары от Alvin’s Cables",
+   "text": "Компания Alvin’s Cables представила новые крепежные элементы для съемочного оборудования, включая зажим Creativity Standard NATO Clamp with Quick-Release Lock и рельс 45mm NATO Quick Release Rail. Зажим стоимостью 19,99 доллара оснащен резьбой 1/4-20 и 3/8-16 с посадочными отверстиями ARRI, а компактный рельс ценой 15,99 доллара комплектуется двумя регулируемыми винтами. Также в линейку вошли удлиненные версии рельсов длиной 65 мм (стоимостью 17,99 доллара) и 85 мм (стоимостью 19,99 доллара).\n\n#аксессуары #Alvins #съемка",
+   "orig": "Alvin’s Cables Creativity Standard NATO Clamp with Quick-Release Lock & 45mm NATO Quick Release Rail",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Alvins-Cables-NATO.jpg",
+   "source": "Newsshooter",
+   "tg_id": 73,
+   "url": "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-standard-nato-clamp-with-quick-release-lock-45mm-nato-quick-release-rail/",
+   "plink": [
+    "Creativity Standard NATO Clamp with Quick-Release Lock",
+    "https://alvinscable.com/products/alvins-creativity-standard-nato-clamp-with-quick-release-lock-1-4-20-3-8-16-arri-style-threads-for-camera-cages-nato-rails-friction-arms-and-accessory-mounting-black?_pos=5&_sid=58677e0bc&_ss=r"
+   ],
+   "ts": "2026-12-01T04:57:42.231149+00:00"
   }
  ],
  "fails": {},
@@ -746,11 +761,11 @@
    ]
   },
   "alvinscable.com": {
-   "n": 5,
+   "n": 9,
    "src": [
     "Newsshooter"
    ]
   }
  },
- "last_post_ts": 1796097746.4407153
+ "last_post_ts": 1796101062.231141
 }
