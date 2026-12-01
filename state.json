@@ -197,7 +197,8 @@
   "https://www.newsshooter.com/2026/11/30/save-530-usd-on-the-smallhd-indie-5-touchscreen-on-camera-monitor": "2026-12-01T09:01:19.078340+00:00",
   "https://www.newsshooter.com/2026/11/30/save-250-usd-on-the-think-tank-photo-venturing-observer-l2-photo-traveler-48l-2": "2026-12-01T09:01:19.078340+00:00",
   "https://ymcinema.com/2026/12/01/two-classic-zeiss-lenses-drop-to-their-lowest-prices-of-2026-on-amazon": "2026-12-01T09:01:19.078340+00:00",
-  "https://www.newsshooter.com/2026/11/30/nisi-jetmag-pro-matte-box-kit-82mag": "2026-12-01T09:01:19.078340+00:00"
+  "https://www.newsshooter.com/2026/11/30/nisi-jetmag-pro-matte-box-kit-82mag": "2026-12-01T09:01:19.078340+00:00",
+  "https://www.provideocoalition.com/after-effects-portal-november-2026": "2026-12-01T09:01:19.078340+00:00"
  },
  "posted": [
   {
@@ -638,6 +639,17 @@
    "url": "https://www.newsshooter.com/2026/11/30/nisi-jetmag-pro-matte-box-kit-82mag/",
    "plink": null,
    "ts": "2026-12-01T09:56:17.342683+00:00"
+  },
+  {
+   "title": "Вышел релиз Adobe After Effects версии 27.0",
+   "text": "Компания Adobe выпустила ноябрьское обновление ПО под номером 27.0. В свежий релиз вошли инструменты на базе искусственного интеллекта, улучшенные функции работы с 3D-материалами и текстом, а также оптимизированная система автосохранения. Полный список нововведений и исправлений доступен на официальном сайте разработчика.\n\n#ПО #Adobe #видео",
+   "orig": "After Effects Portal November 2026",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/PVC_AutoLevels_FeatureImage.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 75,
+   "url": "https://www.provideocoalition.com/after-effects-portal-november-2026/",
+   "plink": null,
+   "ts": "2026-12-01T10:47:52.012762+00:00"
   }
  ],
  "fails": {},
@@ -692,7 +704,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 7,
+   "n": 8,
    "src": [
     "ProVideo Coalition"
    ]
@@ -762,7 +774,25 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "helpx.adobe.com": {
+   "n": 9,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "community.adobe.com": {
+   "n": 8,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "poynter.org": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1796118977.3426716
+ "last_post_ts": 1796122072.012748
 }
