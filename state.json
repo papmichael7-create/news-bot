@@ -190,7 +190,8 @@
   "https://nofilmschool.com/million-dollar-baby": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/thypoch-voyager-24-50mm-f-2-8-is-now-available-in-nikon-z-mount": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android": "2026-12-01T00:01:25.966295+00:00",
-  "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set": "2026-12-01T00:01:25.966295+00:00"
+  "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set": "2026-12-01T00:01:25.966295+00:00",
+  "https://www.blackmagicdesign.com/support/family/capture-and-playback": "2026-12-01T03:01:29.793443+00:00"
  },
  "posted": [
   {
@@ -599,6 +600,17 @@
     "https://alvinscable.com/products/alvins-creativity-camera-top-handle-with-3-8-16-arri-style-locating-pins-nato-clamp-mount-1-4-20-3-8-16-threads-and-3-cold-shoes-for-camera-cages-and-rigs-red?_pos=1&_psq=handles&_psid=c607ff323&_ss=e"
    ],
    "ts": "2026-12-01T02:10:01.842549+00:00"
+  },
+  {
+   "title": "Вышло обновление Desktop Video 16.6 от Blackmagic Design",
+   "text": "Компания Blackmagic Design выпустила обновление Desktop Video 16.6. Новая версия ПО доступна для загрузки в официальном центре поддержки производителя.\n\n#ПО #Blackmagic #видео",
+   "orig": "Desktop Video 16.6 Update!",
+   "image": null,
+   "source": "Blackmagic Design",
+   "tg_id": 71,
+   "url": "https://www.blackmagicdesign.com/support/family/capture-and-playback",
+   "plink": null,
+   "ts": "2026-12-01T03:06:29.692672+00:00"
   }
  ],
  "fails": {},
@@ -725,5 +737,5 @@
    ]
   }
  },
- "last_post_ts": 1796091001.8425374
+ "last_post_ts": 1796094389.6926641
 }
