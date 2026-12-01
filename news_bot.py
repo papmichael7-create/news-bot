@@ -42,6 +42,7 @@ PMP_PROJECT = int(os.environ.get("POSTMYPOST_PROJECT", "379281"))
 PMP_API = "https://api.postmypost.io/v4"
 PMP_UPLOAD_API = "https://api.postmypost.io/v4.1"
 VK_CLIPS = os.environ.get("VK_CLIPS", "0") == "1"  # ролик в Клипы ВК к каждой новости с фото
+VK_STORIES = os.environ.get("VK_STORIES", "1") == "1"  # тот же ролик и в истории сообщества ВК
 QUIET_HOSTS = ("bhphotovideo.com",)  # пробные источники: их сбои пишем в лог, но не шлём письмом
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
@@ -884,6 +885,14 @@ def pmp_clip(path, message):
         "project_id": PMP_PROJECT, "post_at": post_at, "account_ids": [acc], "publication_status": 5,
         "details": [{"account_id": acc, "publication_type": 4, "content": message[:2000], "file_ids": [fid]}]})
     log(f"[+] Клип ВК через Postmypost: поставлен в публикацию (id {res.get('id', '?')})")
+    if VK_STORIES:  # тот же ролик — ещё и в истории сообщества
+        try:
+            res = pmp("POST", "/publications", json={
+                "project_id": PMP_PROJECT, "post_at": post_at, "account_ids": [acc], "publication_status": 5,
+                "details": [{"account_id": acc, "publication_type": 2, "file_ids": [fid]}]})
+            log(f"[+] История ВК через Postmypost: поставлена в публикацию (id {res.get('id', '?')})")
+        except Exception as e:
+            log(f"[~] История ВК не получилась: {e}")
 
 
 def publish_vk_pmp(message, image):
