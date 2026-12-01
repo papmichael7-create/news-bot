@@ -191,7 +191,8 @@
   "https://www.newsshooter.com/2026/11/30/thypoch-voyager-24-50mm-f-2-8-is-now-available-in-nikon-z-mount": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android": "2026-12-01T00:01:25.966295+00:00",
   "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set": "2026-12-01T00:01:25.966295+00:00",
-  "https://www.blackmagicdesign.com/support/family/capture-and-playback": "2026-12-01T03:01:29.793443+00:00"
+  "https://www.blackmagicdesign.com/support/family/capture-and-playback": "2026-12-01T03:01:29.793443+00:00",
+  "https://www.newsshooter.com/2026/11/30/alvins-cables-bottom-dovetail-plates-for-arri-style-camera-rigs": "2026-12-01T03:01:29.793443+00:00"
  },
  "posted": [
   {
@@ -611,6 +612,20 @@
    "url": "https://www.blackmagicdesign.com/support/family/capture-and-playback",
    "plink": null,
    "ts": "2026-12-01T03:06:29.692672+00:00"
+  },
+  {
+   "title": "Новые опорные пластины ласточкин хвост от Alvin's Cables",
+   "text": "Компания Alvin's Cables выпустила линейку нижних пластин стандарта ARRI с длиной 300mm / 12″, 450mm / 18″ и 600mm / 24″ Bottom Dovetail Plate for ARRI-Style Camera Rigs. Изделия из алюминиевого сплава оснащены защитными фиксаторами, резьбовыми отверстиями 3/8″-16 и 1/4″-20 и предназначены для балансировки кинокамер на штативных головках. Стоимость младшей модели 300mm / 12″ составляет 89 долларов США, версия 450mm / 18″ обойдется в 134 доллара, а длинная 600mm / 24″ Bottom Dovetail Plate for ARRI-Style Camera Rigs стоит 179 долларов.\n\n#аксессуары #AlvinsCables #кино",
+   "orig": "Alvin’s Cables Bottom Dovetail Plates for ARRI-Style Camera Rigs",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Alvins-Cables-Dovetail.jpg",
+   "source": "Newsshooter",
+   "tg_id": 72,
+   "url": "https://www.newsshooter.com/2026/11/30/alvins-cables-bottom-dovetail-plates-for-arri-style-camera-rigs/",
+   "plink": [
+    "600mm / 24″ Bottom Dovetail Plate for ARRI-Style Camera Rigs",
+    "https://alvinscable.com/products/alvins-cables-300mm-12-bottom-dovetail-plate-for-arri-style-camera-rigs?_pos=3&_sid=73fdb36d1&_ss=r"
+   ],
+   "ts": "2026-12-01T04:02:26.440726+00:00"
   }
  ],
  "fails": {},
@@ -731,11 +746,11 @@
    ]
   },
   "alvinscable.com": {
-   "n": 2,
+   "n": 5,
    "src": [
     "Newsshooter"
    ]
   }
  },
- "last_post_ts": 1796094389.6926641
+ "last_post_ts": 1796097746.4407153
 }
