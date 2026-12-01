@@ -42,6 +42,7 @@ PMP_PROJECT = int(os.environ.get("POSTMYPOST_PROJECT", "379281"))
 PMP_API = "https://api.postmypost.io/v4"
 PMP_UPLOAD_API = "https://api.postmypost.io/v4.1"
 VK_CLIPS = os.environ.get("VK_CLIPS", "0") == "1"  # ролик в Клипы ВК к каждой новости с фото
+QUIET_HOSTS = ("bhphotovideo.com",)  # пробные источники: их сбои пишем в лог, но не шлём письмом
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "gemini-3.5-flash-lite")
 GEMINI_MODELS = [GEMINI_MODEL, GEMINI_FALLBACK_MODEL, "gemini-flash-latest"]
@@ -291,7 +292,7 @@ def collect_candidates(state):
             log(f"[!] Лента недоступна: {feed_url} — {e}")
             n = state["health"]["feeds"].get(feed_url, 0) + 1
             state["health"]["feeds"][feed_url] = n
-            if n == 3 or n % 16 == 0:  # 3 запуска подряд, дальше раз в сутки
+            if (n == 3 or n % 16 == 0) and not any(h in feed_url for h in QUIET_HOSTS):  # 3 запуска подряд, дальше раз в сутки
                 problem(f"источник не отвечает {n} запусков подряд: {feed_url} ({e})")
             continue
         state["health"]["feeds"].pop(feed_url, None)
@@ -1030,7 +1031,8 @@ def main():
             log(f"[!] Ошибка со статьёй {c['link']} (попытка {fails} из {MAX_FAILS}): {e}")
             if fails >= MAX_FAILS:
                 state["seen"][c["url"]] = NOW.isoformat()  # больше не пробуем
-                problem(f"не удалось опубликовать статью после {MAX_FAILS} попыток: {c['title']} ({e})")
+                if not any(h in c["link"] for h in QUIET_HOSTS):
+                    problem(f"не удалось опубликовать статью после {MAX_FAILS} попыток: {c['title']} ({e})")
         push_state(state)
 
 
