@@ -7,7 +7,12 @@ https://www.cined.com/feed/
 https://www.newsshooter.com/feed/
 https://nofilmschool.com/feed/
 https://www.provideocoalition.com/feed/
+
+# Фототехника и импульсный свет
+https://petapixel.com/topic/equipment/feed/
 https://petapixel.com/topic/lighting/feed/
+https://www.dpreview.com/feed/
+https://www.diyphotography.net/feed/
 
 # Производители
 https://sony-cinematography.com/feeds/article-feed.xml
