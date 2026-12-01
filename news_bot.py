@@ -909,16 +909,25 @@ def publish_vk(title, body, image, link=None, article=None):
     """Дублирует пост в группу ВКонтакте: через Postmypost (с картинкой), если не вышло — напрямую текстом."""
     message = vk_message(title, body, link, article)
     if PMP_TOKEN:
-        try:
-            publish_vk_pmp(message, image)
+        ok = False
+        for attempt in range(3):  # Postmypost иногда ненадолго недоступен — ждём и пробуем снова
+            try:
+                publish_vk_pmp(message, image)
+                ok = True
+                break
+            except Exception as e:
+                if attempt < 2:
+                    log(f"[~] Postmypost не ответил ({e}), повтор через 2 мин")
+                    time.sleep(120)
+                else:
+                    log(f"[!] Postmypost не сработал ({e}), публикую во ВКонтакте напрямую")
+        if ok:
             if VK_CLIPS and image:
                 try:
                     publish_vk_clip(title, body, image, message)
                 except Exception as e:
                     log(f"[~] Клип не получился: {e}")
             return
-        except Exception as e:
-            log(f"[!] Postmypost не сработал ({e}), публикую во ВКонтакте напрямую")
     if not VK_TOKEN:
         return
     try:
