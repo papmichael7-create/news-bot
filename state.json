@@ -240,7 +240,8 @@
   "https://www.cined.com/sony-burano-firmware-4-0-coming-2027-x-ocn-st-multi-camera-system-opentrackio": "2026-12-01T18:01:19.890044+00:00",
   "https://www.cined.com/equity-and-pact-agree-first-uk-wide-ai-protections-for-film-and-tv-performers": "2026-12-01T18:01:19.890044+00:00",
   "https://petapixel.com/2026/12/01/insta360-ace-pro-3-is-a-three-in-one-action-vlogging-and-mirrorless-style-camera": "2026-12-01T18:01:19.890044+00:00",
-  "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera": "2026-12-01T18:01:19.890044+00:00"
+  "https://petapixel.com/2026/12/01/intrepid-unveils-the-4x5-pro-its-new-flagship-large-format-analog-camera": "2026-12-01T18:01:19.890044+00:00",
+  "https://www.diyphotography.net/nikon-d850-end-of-life": "2026-12-01T18:01:19.890044+00:00"
  },
  "posted": [
   {
@@ -701,6 +702,17 @@
     "https://intrepidcamera.co.uk/products/intrepid-4x5-pro"
    ],
    "ts": "2026-12-01T19:38:41.178853+00:00"
+  },
+  {
+   "title": "Nikon прекращает производство зеркальной камеры D850",
+   "text": "Компания Nikon официально завершила жизненный цикл полнокадровой цифровой зеркальной камеры D850, выпущенной в 2017 году. Новые заказы от дилеров больше не принимаются, а поставки прекращаются по мере исчерпания складских запасов. Модель была оснащена 45,7-мегапиксельным сенсором FX-формата, системой автофокуса на 153 точки и поддержкой видеосъемки в разрешении 4K.\n\n#камеры #Nikon #фото",
+   "orig": "Nikon D850 DSLR Reportedly Reaches End of Life",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/11/FrontLeft-1585_D850_-3ocJTpAq-large.jpg",
+   "source": "DIY Photography",
+   "tg_id": 80,
+   "url": "https://www.diyphotography.net/nikon-d850-end-of-life/",
+   "plink": null,
+   "ts": "2026-12-01T20:26:50.573597+00:00"
   }
  ],
  "fails": {},
@@ -862,7 +874,13 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "nikonrumors.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1796153921.1788428
+ "last_post_ts": 1796156810.573587
 }
