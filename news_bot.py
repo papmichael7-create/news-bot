@@ -828,8 +828,8 @@ def pmp_upload(image):
     return _pmp_wait(uid)
 
 
-def pmp_upload_file(path):
-    """Загружает файл с диска (ролик): init → S3 → complete → file_id."""
+def pmp_upload_file(path, mime="video/mp4"):
+    """Загружает файл с диска (ролик или фото): init → S3 → complete → file_id."""
     name = os.path.basename(path)
     init = pmp("POST", "/upload/init", base=PMP_UPLOAD_API,
                json={"project_id": PMP_PROJECT, "name": name, "size": os.path.getsize(path)})
@@ -838,11 +838,29 @@ def pmp_upload_file(path):
         raise RuntimeError(f"Postmypost не дал адрес загрузки: {str(init)[:200]}")
     fields = {f["key"]: f["value"] for f in init.get("fields") or []}
     with open(path, "rb") as fh:
-        r = requests.post(action, data=fields, files={"file": (name, fh, "video/mp4")}, timeout=300)
+        r = requests.post(action, data=fields, files={"file": (name, fh, mime)}, timeout=300)
     if r.status_code not in (200, 201, 204, 302):
-        raise RuntimeError(f"загрузка ролика в хранилище: {r.status_code} {r.text[:200]}")
+        raise RuntimeError(f"загрузка файла в хранилище: {r.status_code} {r.text[:200]}")
     pmp("POST", "/upload/complete", base=PMP_UPLOAD_API, params={"id": uid})
     return _pmp_wait(uid, tries=60)
+
+
+def pmp_upload_image_file(image):
+    """Запасной путь: бот сам скачивает фото из первоисточника и загружает его в Postmypost файлом."""
+    r = requests.get(image, headers={"User-Agent": UA}, timeout=30)
+    r.raise_for_status()
+    ctype = r.headers.get("content-type", "").split(";")[0].strip().lower()
+    path = os.path.join(tempfile.gettempdir(), "vk_photo.jpg")
+    if ctype in ("image/jpeg", "image/jpg", "image/png"):
+        ext = "png" if ctype == "image/png" else "jpg"
+        path = path[:-3] + ext
+        with open(path, "wb") as fh:
+            fh.write(r.content)
+        return pmp_upload_file(path, ctype.replace("jpg", "jpeg"))
+    from PIL import Image  # webp/avif и прочее — переводим в JPEG
+    import io
+    Image.open(io.BytesIO(r.content)).convert("RGB").save(path, "JPEG", quality=92)
+    return pmp_upload_file(path, "image/jpeg")
 
 
 def publish_vk_clip(title, body, image, message):
@@ -871,7 +889,11 @@ def publish_vk_pmp(message, image):
         try:
             files = [pmp_upload(image)]
         except Exception as e:
-            log(f"[~] Postmypost: картинка не загрузилась ({e}), публикую без неё")
+            log(f"[~] Postmypost не скачал картинку по ссылке ({e}), загружаю файлом")
+            try:
+                files = [pmp_upload_image_file(image)]
+            except Exception as e2:
+                log(f"[~] Postmypost: картинка не загрузилась и файлом ({e2}), публикую без неё")
     post_at = (datetime.now(timezone.utc) + timedelta(minutes=1)).isoformat(timespec="seconds")
     detail = {"account_id": acc, "publication_type": 1, "content": message}
     if files:
