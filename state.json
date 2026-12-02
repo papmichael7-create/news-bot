@@ -276,7 +276,8 @@
   "https://www.dpreview.com/news/2026-dpreview-awards-the-eos-r6-v-wins-best-video-camera": "2026-12-02T15:08:50.911911+00:00",
   "https://www.diyphotography.net/zwos-holiday-sale-begins-10-astrophotography-products-worth-checking-out": "2026-12-02T15:08:50.911911+00:00",
   "https://www.provideocoalition.com/davinci-resolve-21-2-1-update": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains": "2026-12-02T15:08:50.911911+00:00"
+  "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains": "2026-12-02T15:08:50.911911+00:00",
+  "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2": "2026-12-02T15:08:50.911911+00:00"
  },
  "posted": [
   {
@@ -811,6 +812,17 @@
    "url": "https://britishcinematographer.co.uk/mark-milsome-foundation-launches-anonymous-reporting-form/",
    "plink": null,
    "ts": "2026-12-02T14:32:32.892793+00:00"
+  },
+  {
+   "title": "Вышло обновление DaVinci Resolve 21.2.1 с поддержкой иммерсивного звука",
+   "text": "Компания Blackmagic Design выпустила обновление DaVinci Resolve 21.2.1, которое добавляет поддержку микрофона Blackmagic Ambisonic Microphone и расширяет возможности работы с аудио до 2,048 каналов. В обеих версиях программы появилась поддержка цветовых пространств Panasonic V-Log и V-Gamut для файлов RW2, а редактор DaVinci Resolve Studio получил улучшенную интеграцию с ИИ-ассистентами через MCP. Бесплатное обновление уже доступно для скачивания на сайте разработчика.\n\n#ПО #Blackmagic #видео",
+   "orig": "DaVinci Resolve 21.2.1 Released – Blackmagic Ambisonic Microphone Support, 2,048 Audio Buses and Panasonic V-Log for RW2",
+   "image": "https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 91,
+   "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
+   "plink": null,
+   "ts": "2026-12-02T15:27:20.749152+00:00"
   }
  ],
  "fails": {},
@@ -859,7 +871,7 @@
    ]
   },
   "mzed.com": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
@@ -889,7 +901,7 @@
    ]
   },
   "cvp.com": {
-   "n": 3,
+   "n": 4,
    "src": [
     "CineD"
    ]
@@ -980,9 +992,10 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 1,
+   "n": 5,
    "src": [
-    "Newsshooter"
+    "Newsshooter",
+    "CineD"
    ]
   },
   "c-tape.de": {
@@ -998,5 +1011,5 @@
    ]
   }
  },
- "last_post_ts": 1796221952.8927786
+ "last_post_ts": 1796225240.7491438
 }
