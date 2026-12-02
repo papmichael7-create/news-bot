@@ -291,7 +291,8 @@
   "https://www.dpreview.com/articles/fujifilm-x-t6-review-ama-with-richard-butler-on-reddit": "2026-12-02T18:01:12.540530+00:00",
   "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6": "2026-12-02T18:01:12.540530+00:00",
   "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves": "2026-12-02T18:01:12.540530+00:00"
+  "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves": "2026-12-02T18:01:12.540530+00:00",
+  "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd": "2026-12-02T18:01:12.540530+00:00"
  },
  "posted": [
   {
@@ -852,6 +853,17 @@
    "url": "https://ymcinema.com/2026/12/02/these-are-the-four-cameras-sony-recommends-for-hybrid-shooting/",
    "plink": null,
    "ts": "2026-12-02T17:03:14.482240+00:00"
+  },
+  {
+   "title": "Zhong Yi Optics анонсировала объектив Mitakon Speedmaster 45mm f/1.4",
+   "text": "Компания Zhong Yi Optics представила светосильный мануальный объектив Mitakon Speedmaster MF 45mm f/1.4 для среднеформатных камер Fujifilm GFX и Hasselblad XCD. Новинка получила оптическую схему из 13 элементов в 11 группах и 11-лепестковую диафрагму при минимальной дистанции фокусировки 0.45 метра. Стоимость объектива составляет $599, а поступление в продажу ожидается в ближайшее время.\n\n#оптика #Mitakon #фото",
+   "orig": "Mitakon Speedmaster 45mm f/1.4 Is a $599 Fast Prime for Fujifilm GFX and Hasselblad XCD",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Speed-Master-45mm-f14_01_Key-Visual_Social-Media_Homepage-Banner1080-x1350.jpg",
+   "source": "DIY Photography",
+   "tg_id": 94,
+   "url": "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd/",
+   "plink": null,
+   "ts": "2026-12-02T18:34:15.328260+00:00"
   }
  ],
  "fails": {},
@@ -1044,7 +1056,13 @@
    "src": [
     "Y.M.Cinema Magazine"
    ]
+  },
+  "bhpho.to": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1796230994.4822326
+ "last_post_ts": 1796236455.3282506
 }
