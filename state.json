@@ -252,7 +252,8 @@
   "https://nofilmschool.com/sony-fx5-netflix-approved": "2026-12-02T00:01:16.460862+00:00",
   "https://www.newsshooter.com/2026/12/01/blackmagic-design-desktop-video-16-6-update": "2026-12-02T00:01:16.460862+00:00",
   "https://www.diyphotography.net/nasa-astronaut-uses-an-iphone-to-photograph-the-himalayas-from-the-iss": "2026-12-02T03:01:20.083288+00:00",
-  "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery": "2026-12-02T03:01:20.083288+00:00"
+  "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery": "2026-12-02T03:01:20.083288+00:00",
+  "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion": "2026-12-02T06:06:17.588562+00:00"
  },
  "posted": [
   {
@@ -714,6 +715,17 @@
    "url": "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery/",
    "plink": null,
    "ts": "2026-12-02T03:52:48.150898+00:00"
+  },
+  {
+   "title": "Вышло обновление DaVinci Resolve 21.2.1",
+   "text": "Компания Blackmagic Design выпустила обновление DaVinci Resolve 21.2.1. Новая версия программного обеспечения доступна для загрузки в центре поддержки разработчика.\n\n#ПО #Blackmagic #видео",
+   "orig": "DaVinci Resolve 21.2.1 Update!",
+   "image": null,
+   "source": "Blackmagic Design",
+   "tg_id": 83,
+   "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion",
+   "plink": null,
+   "ts": "2026-12-02T07:10:11.101570+00:00"
   }
  ],
  "fails": {},
@@ -883,5 +895,5 @@
    ]
   }
  },
- "last_post_ts": 1796183568.1508858
+ "last_post_ts": 1796195411.101563
 }
