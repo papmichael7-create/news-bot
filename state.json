@@ -292,7 +292,8 @@
   "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6": "2026-12-02T18:01:12.540530+00:00",
   "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price": "2026-12-02T18:01:12.540530+00:00",
   "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd": "2026-12-02T18:01:12.540530+00:00"
+  "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd": "2026-12-02T18:01:12.540530+00:00",
+  "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera": "2026-12-02T18:01:12.540530+00:00"
  },
  "posted": [
   {
@@ -864,6 +865,17 @@
    "url": "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd/",
    "plink": null,
    "ts": "2026-12-02T18:34:15.328260+00:00"
+  },
+  {
+   "title": "Fujifilm разрабатывает новую камеру серии GFX с разрешением 180 мегапикселей",
+   "text": "Компания Fujifilm анонсировала разработку новой камеры серии GFX, оснащенной сенсором с разрешением 180 мегапикселей. На презентации показали лишь силуэт будущего устройства и подтвердили сам факт работы над проектом. Дата выхода и технические характеристики новинки пока не раскрываются.\n\n#камеры #Fujifilm #фото",
+   "orig": "Fujifilm Is Developing a 180-Megapixel GFX Camera",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Screenshot-2026-12-02-at-10.11.39-2.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 95,
+   "url": "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera/",
+   "plink": null,
+   "ts": "2026-12-02T19:06:58.519423+00:00"
   }
  ],
  "fails": {},
@@ -1062,7 +1074,13 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "lensrentals.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796236455.3282506
+ "last_post_ts": 1796238418.5194159
 }
