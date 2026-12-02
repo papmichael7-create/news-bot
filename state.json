@@ -269,7 +269,8 @@
   "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00",
   "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00",
   "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00"
+  "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00",
+  "https://www.newsshooter.com/2026/12/02/c-tape-mini": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -775,6 +776,20 @@
    "url": "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas/",
    "plink": null,
    "ts": "2026-12-02T13:12:22.704873+00:00"
+  },
+  {
+   "title": "Представлен рулон ткани для маркировки носителей C-TAPE Mini",
+   "text": "Компания C-TAPE выпустила миниатюрный рулон текстильной ленты C-TAPE Mini с предварительно напечатанными полями для быстрой маркировки карт памяти и накопителей на съемочной площадке. В одном рулоне длиной 5 метров содержится 80 стикеров размером 25 на 60 миллиметров с хлопковой основой, не оставляющей следов клея. Новинка доступна в семи различных цветах по цене 15 евро.\n\n#аксессуары #CTAPE #съемка",
+   "orig": "C-TAPE Mini",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-20.10.03.png",
+   "source": "Newsshooter",
+   "tg_id": 88,
+   "url": "https://www.newsshooter.com/2026/12/02/c-tape-mini/",
+   "plink": [
+    "C-TAPE Mini",
+    "https://www.c-tape.de/"
+   ],
+   "ts": "2026-12-02T13:45:06.456458+00:00"
   }
  ],
  "fails": {},
@@ -948,7 +963,19 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "c-tape.de": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "shop.c-tape.de": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796217142.7048614
+ "last_post_ts": 1796219106.4564438
 }
