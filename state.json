@@ -293,7 +293,8 @@
   "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price": "2026-12-02T18:01:12.540530+00:00",
   "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves": "2026-12-02T18:01:12.540530+00:00",
   "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera": "2026-12-02T18:01:12.540530+00:00"
+  "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera": "2026-12-02T18:01:12.540530+00:00",
+  "https://www.dpreview.com/news/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription": "2026-12-02T18:01:12.540530+00:00"
  },
  "posted": [
   {
@@ -876,6 +877,17 @@
    "url": "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera/",
    "plink": null,
    "ts": "2026-12-02T19:06:58.519423+00:00"
+  },
+  {
+   "title": "Sony открыла доступ к сервису подтверждения подлинности снимков Camera Verify",
+   "text": "Компания Sony расширила доступ к сервису Camera Verify для независимых фотографов, позволяя подтверждать подлинность снимков, созданных на совместимые камеры. Система генерирует отчеты с данными о съемке и редактировании, а также использует информацию о глубине сцены для доказательства съемки реального объекта. Использование сервиса требует платной лицензии на цифровую подпись стоимостью 25 долларов в год и планов на выдачу отчетов. Функция уже доступна для ряда моделей камер Sony, включая a1 II, a1, a9 III, a7R VI, a7R V, a7S III, a7 V, a7 IV, FX3 и FX30.\n\n#ПО #Sony #фото",
+   "orig": "Sony expands Camera Verify beyond newsrooms, with a subscription",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/M-GN-Sony-Camera-Verify_photo.jpg",
+   "source": "DPReview",
+   "tg_id": 96,
+   "url": "https://www.dpreview.com/news/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription/",
+   "plink": null,
+   "ts": "2026-12-02T20:04:04.583276+00:00"
   }
  ],
  "fails": {},
@@ -1080,7 +1092,13 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "go.skimresources.com": {
+   "n": 5,
+   "src": [
+    "DPReview"
+   ]
   }
  },
- "last_post_ts": 1796238418.5194159
+ "last_post_ts": 1796241844.5832667
 }
