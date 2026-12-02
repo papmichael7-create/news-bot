@@ -266,7 +266,8 @@
   "https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage": "2026-12-02T12:02:37.438425+00:00",
   "https://www.diyphotography.net/fujifilm-x-t6-8k-video-camera": "2026-12-02T12:02:37.438425+00:00",
   "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00"
+  "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00",
+  "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -736,6 +737,17 @@
    "url": "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/",
    "plink": null,
    "ts": "2026-12-02T12:05:29.545453+00:00"
+  },
+  {
+   "title": "Анонс объектива FUJINON XF50-140mm F2.8 R LM OIS WR II",
+   "text": "Компания FUJIFILM анонсировала зум-объектив FUJINON XF50-140mm F2.8 R LM OIS WR II для камер X Series. Новинка стала на 38% легче предшественника, получила внутренний зум, плавающую систему фокусировки и переключатель кликов диафрагмы для видеосъемки. Объектив поступит в продажу в феврале 2027 года по цене 1799.95 долларов.\n\n#оптика #FUJIFILM #кино",
+   "orig": "FUJINON XF50-140mm F2.8 R LM OIS WR II Announced – 38% Lighter, Internal Zoom, 0.5m Close Focus",
+   "image": "https://www.cined.com/content/uploads/2026/12/FUJINON-XF50-140mm-F2.8-R-LM-OIS-WR-II-4-300x169.jpeg",
+   "source": "CineD",
+   "tg_id": 85,
+   "url": "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus/",
+   "plink": null,
+   "ts": "2026-12-02T12:41:11.675455+00:00"
   }
  ],
  "fails": {},
@@ -905,5 +917,5 @@
    ]
   }
  },
- "last_post_ts": 1796213129.545439
+ "last_post_ts": 1796215271.6754425
 }
