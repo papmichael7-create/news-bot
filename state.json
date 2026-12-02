@@ -278,7 +278,8 @@
   "https://www.provideocoalition.com/davinci-resolve-21-2-1-update": "2026-12-02T15:08:50.911911+00:00",
   "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains": "2026-12-02T15:08:50.911911+00:00",
   "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev": "2026-12-02T15:08:50.911911+00:00"
+  "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev": "2026-12-02T15:08:50.911911+00:00",
+  "https://ymcinema.com/2026/12/02/these-are-the-four-cameras-sony-recommends-for-hybrid-shooting": "2026-12-02T15:08:50.911911+00:00"
  },
  "posted": [
   {
@@ -835,6 +836,17 @@
    "url": "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev/",
    "plink": null,
    "ts": "2026-12-02T16:17:43.736654+00:00"
+  },
+  {
+   "title": "Sony выделила четыре камеры для гибридной съемки фото и видео",
+   "text": "Компания Sony назвала четыре модели со сменными объективами, которые рекомендует для гибридной съемки фото и видео. В список вошли две APS-C камеры Sony Alpha 6700 и Sony ZV-E10 II, а также полнокадровые Sony Alpha 7C II и Sony Alpha 7 IV. Данная линейка охватывает различные рыночные сегменты без использования специализированных моделей Cinema Line.\n\n#камеры #Sony #съемка",
+   "orig": "These Are the Four Cameras Sony Recommends for Hybrid Shooting",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/These-Are-the-Four-Cameras-Sony-Recommends-for-Hybrid-Shooting.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 93,
+   "url": "https://ymcinema.com/2026/12/02/these-are-the-four-cameras-sony-recommends-for-hybrid-shooting/",
+   "plink": null,
+   "ts": "2026-12-02T17:03:14.482240+00:00"
   }
  ],
  "fails": {},
@@ -1021,7 +1033,13 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "sony.co.uk": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
   }
  },
- "last_post_ts": 1796228263.7366455
+ "last_post_ts": 1796230994.4822326
 }
