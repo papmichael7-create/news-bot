@@ -277,7 +277,8 @@
   "https://www.diyphotography.net/zwos-holiday-sale-begins-10-astrophotography-products-worth-checking-out": "2026-12-02T15:08:50.911911+00:00",
   "https://www.provideocoalition.com/davinci-resolve-21-2-1-update": "2026-12-02T15:08:50.911911+00:00",
   "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2": "2026-12-02T15:08:50.911911+00:00"
+  "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2": "2026-12-02T15:08:50.911911+00:00",
+  "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev": "2026-12-02T15:08:50.911911+00:00"
  },
  "posted": [
   {
@@ -823,6 +824,17 @@
    "url": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
    "plink": null,
    "ts": "2026-12-02T15:27:20.749152+00:00"
+  },
+  {
+   "title": "Анонс камеры FUJIFILM X-T6 с сенсором X-Trans CMOS 6 HR",
+   "text": "Компания FUJIFILM анонсировала беззеркальную камеру FUJIFILM X-T6, оснащенную новым сенсором X-Trans CMOS 6 HR с разрешением 40.2MP. В новинке используются белые пиксели для фазовой автофокусировки, что позволяет системе наводиться на резкость при освещенности до -8EV. Камера также получила процессор X-Processor 6 и новую пленочную симуляцию FORTE CHROME.\n\n#камеры #Fujifilm #съемка",
+   "orig": "FUJIFILM X-T6 gets white pixels to focus in light as low as -8EV",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/fujifilmxt6_001.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 92,
+   "url": "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev/",
+   "plink": null,
+   "ts": "2026-12-02T16:17:43.736654+00:00"
   }
  ],
  "fails": {},
@@ -877,7 +889,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 8,
+   "n": 9,
    "src": [
     "ProVideo Coalition"
    ]
@@ -1011,5 +1023,5 @@
    ]
   }
  },
- "last_post_ts": 1796225240.7491438
+ "last_post_ts": 1796228263.7366455
 }
