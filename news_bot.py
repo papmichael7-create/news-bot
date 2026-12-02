@@ -229,6 +229,26 @@ def is_duplicate(tokens, others):
     return False
 
 
+UNIT_TOKEN = re.compile(r"\d+(\.\d+)?-\d+(\.\d+)?(mm)?|\d+(\.\d+)?(k|p|fps|mm|cm|m|w|kw|mp|bit|-bit|gb|tb|ev|hz|khz|v|ah|wh|x|in|g|g-sdi|nits)$"
+                        r"|[ft]\d+(\.\d+)?|h\.?26[45]|x26[45]|s35|usb-?\d.*|wi-?fi\d*|5g|4g|ip\d+")
+
+
+def model_tokens(text):
+    """Названия моделей из заголовка: в слове есть и буквы, и цифры (X-T6, FX3, C400, A7SIV)."""
+    return {w for w in key_tokens(text)
+            if re.search(r"[a-z]", w) and re.search(r"\d", w) and not UNIT_TOKEN.fullmatch(w)}
+
+
+def recent_models(state, days=3):
+    """Модели из постов за последние дни: вторая статья про ту же модель — дубль (разбор той же новости)."""
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
+    out = set()
+    for p in state["posted"]:
+        if p.get("ts", "") >= since:
+            out |= model_tokens(p.get("orig", "")) | model_tokens(p.get("title", ""))
+    return out
+
+
 def posted_tokens(state):
     return [key_tokens(p.get("orig", "")) | key_tokens(p.get("title", ""))
             for p in state["posted"]]
@@ -404,6 +424,10 @@ SELECT_PROMPT = """Ты редактор Telegram-канала новостей 
    анонсе (один продукт, одно обновление, одна новость). Из каждой такой группы
    оставь только ОДНУ статью — самую информативную.
 2. Убери статьи, чья новость уже есть среди опубликованных тем (даже если другими словами).
+   Статья о том же продукте (та же модель), что уже опубликован, — тоже дубль, даже если она
+   про другую деталь того же анонса (сенсор, автофокус, видео, характеристики, цена).
+   Исключение — по-настоящему новое событие: вышла прошивка, начались продажи, полноценный
+   тест или обзор уже после выхода.
 3. Убери чистую рекламу, скидки и распродажи, подборки «лучших сделок»,
    анонсы эпизодов подкастов и материалы, не связанные с кино/видео.
 4. Оставляй только то, что связано со съёмкой: камеры, объективы и оптика для
@@ -777,8 +801,22 @@ def vk_message(title, body, link=None, article=None):
 
 
 def pmp(method, path, base=None, **kw):
-    r = requests.request(method, (base or PMP_API) + path, timeout=60,
-                         headers={"Authorization": f"Bearer {PMP_TOKEN}", "Accept": "application/json"}, **kw)
+    """Запрос к Postmypost. Если сервер временно недоступен (502/503/504, нет соединения) — до 4 попыток."""
+    for attempt in range(4):
+        try:
+            r = requests.request(method, (base or PMP_API) + path, timeout=60,
+                                 headers={"Authorization": f"Bearer {PMP_TOKEN}", "Accept": "application/json"}, **kw)
+        except (requests.exceptions.ConnectionError, requests.exceptions.ConnectTimeout) as e:
+            if attempt == 3:
+                raise
+            log(f"[~] Postmypost {path}: нет соединения ({type(e).__name__}), повтор через 30 с")
+            time.sleep(30)
+            continue
+        if r.status_code in (502, 503, 504) and attempt < 3:
+            log(f"[~] Postmypost {path}: {r.status_code}, повтор через 30 с")
+            time.sleep(30)
+            continue
+        break
     if r.status_code >= 300:
         raise RuntimeError(f"Postmypost {method} {path}: {r.status_code} {r.text[:300]}")
     return r.json() if r.text else {}
@@ -977,14 +1015,17 @@ def main():
 
     # вторая проверка дублей — в коде, по ключевым названиям
     known = posted_tokens(state)
+    models = recent_models(state)
     unique = []
     for i in selected:
         t = key_tokens(candidates[i]["title"])
-        if is_duplicate(t, known):
-            log(f"[=] Дубль, пропускаю: {candidates[i]['title']}")
+        same = model_tokens(candidates[i]["title"]) & models
+        if is_duplicate(t, known) or same:
+            log(f"[=] Дубль{' (та же модель: ' + ', '.join(sorted(same)) + ')' if same else ''}, пропускаю: {candidates[i]['title']}")
             continue
         unique.append(i)
         known.append(t)
+        models |= model_tokens(candidates[i]["title"])
     selected = unique
     log(f"Новых статей: {len(candidates)}, после отбора и удаления дублей: {len(selected)}")
 
@@ -1019,7 +1060,8 @@ def main():
             # перед публикацией сверяемся со свежей памятью
             sync_state(state)
             t = key_tokens(c["title"])
-            if c["url"] in state["seen"] or is_duplicate(t, posted_tokens(state)):
+            if (c["url"] in state["seen"] or is_duplicate(t, posted_tokens(state))
+                    or model_tokens(c["title"]) & recent_models(state)):
                 log(f"[=] Уже опубликовано, пропускаю: {c['title']}")
                 state["seen"][c["url"]] = NOW.isoformat()
                 push_state(state)
