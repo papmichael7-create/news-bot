@@ -268,7 +268,8 @@
   "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00",
   "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00",
   "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00"
+  "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00",
+  "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -763,6 +764,17 @@
     "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
    ],
    "ts": "2026-12-02T12:52:22.696347+00:00"
+  },
+  {
+   "title": "Joyce Bente назначена новым президентом и генеральным директором ARRI Americas",
+   "text": "Компания ARRI объявила о назначении Joyce Bente на должность президента и генерального директора ARRI Americas Inc. с 1 января 2027 года. На этом посту она сменит Stefan Kramper и будет руководить бизнесом компании в Северной и Южной Америке из офиса в Лос-Анджелесе. Ранее Bente много лет возглавляла американское подразделение Riedel Communications.\n\n#индустрия #ARRI #кино",
+   "orig": "Joyce Bente appointed president & CEO of ARRI Americas",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/ARRI.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 87,
+   "url": "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas/",
+   "plink": null,
+   "ts": "2026-12-02T13:12:22.704873+00:00"
   }
  ],
  "fails": {},
@@ -938,5 +950,5 @@
    ]
   }
  },
- "last_post_ts": 1796215942.6963313
+ "last_post_ts": 1796217142.7048614
 }
