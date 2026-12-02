@@ -271,7 +271,8 @@
   "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00",
   "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00",
   "https://www.newsshooter.com/2026/12/02/c-tape-mini": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/yinka-edward-daylight-rules": "2026-12-02T12:02:37.438425+00:00"
+  "https://britishcinematographer.co.uk/yinka-edward-daylight-rules": "2026-12-02T12:02:37.438425+00:00",
+  "https://britishcinematographer.co.uk/mark-milsome-foundation-launches-anonymous-reporting-form": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -802,6 +803,17 @@
    "url": "https://britishcinematographer.co.uk/yinka-edward-daylight-rules/",
    "plink": null,
    "ts": "2026-12-02T14:11:28.302570+00:00"
+  },
+  {
+   "title": "Mark Milsome Foundation запустил форму анонимных жалоб для съемочных групп",
+   "text": "Фонд Mark Milsome Foundation представил инструмент для сбора данных о случаях сексуальных домогательств, буллинга, расизма, дискриминации, запугивания и нарушениях техники безопасности в британской киноиндустрии. Собранная информация будет передана в Independent Standards Authority. Организация также продвигает инициативу Take 5 Campaign, направленную на соблюдение базовых принципов безопасности и благополучия на съемочной площадке.\n\n#индустрия #MMF #кино",
+   "orig": "Mark Milsome Foundation launches anonymous reporting form for UK film and TV crews",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/milsome.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 90,
+   "url": "https://britishcinematographer.co.uk/mark-milsome-foundation-launches-anonymous-reporting-form/",
+   "plink": null,
+   "ts": "2026-12-02T14:32:32.892793+00:00"
   }
  ],
  "fails": {},
@@ -989,5 +1001,5 @@
    ]
   }
  },
- "last_post_ts": 1796220688.3025548
+ "last_post_ts": 1796221952.8927786
 }
