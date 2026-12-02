@@ -270,7 +270,8 @@
   "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00",
   "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00",
   "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/c-tape-mini": "2026-12-02T12:02:37.438425+00:00"
+  "https://www.newsshooter.com/2026/12/02/c-tape-mini": "2026-12-02T12:02:37.438425+00:00",
+  "https://britishcinematographer.co.uk/yinka-edward-daylight-rules": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -790,6 +791,17 @@
     "https://www.c-tape.de/"
    ],
    "ts": "2026-12-02T13:45:06.456458+00:00"
+  },
+  {
+   "title": "Оператор Yinka Edward о съемках фильма Daylight Rules",
+   "text": "Кинооператор Yinka Edward рассказал об особенностях работы над научно-фантастической драмой Daylight Rules в лесах Юго-Западной Англии. Для съемок использовались две камеры Panavision DXL2 и светосильная оптика Panaspeed при естественном освещении и минимальном сетапе. Команда также задействовала отражатели для создания атмосферы солнечного дня в условиях переменчивой британской погоды.\n\n#опыт #фильм #кино",
+   "orig": "Yinka Edward / Daylight Rules",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/daylight-rules.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 89,
+   "url": "https://britishcinematographer.co.uk/yinka-edward-daylight-rules/",
+   "plink": null,
+   "ts": "2026-12-02T14:11:28.302570+00:00"
   }
  ],
  "fails": {},
@@ -977,5 +989,5 @@
    ]
   }
  },
- "last_post_ts": 1796219106.4564438
+ "last_post_ts": 1796220688.3025548
 }
