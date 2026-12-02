@@ -265,7 +265,8 @@
   "https://britishcinematographer.co.uk/fujifilm-announces-x-t6-mirrorless-digital-camera": "2026-12-02T12:02:37.438425+00:00",
   "https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage": "2026-12-02T12:02:37.438425+00:00",
   "https://www.diyphotography.net/fujifilm-x-t6-8k-video-camera": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00"
+  "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00",
+  "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -724,6 +725,17 @@
    "url": "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion",
    "plink": null,
    "ts": "2026-12-02T07:10:11.101570+00:00"
+  },
+  {
+   "title": "Анонсирована беззеркальная камера FUJIFILM X-T6",
+   "text": "Компания FUJIFILM представила камеру X-T6 с матрицей 40.2MP X-Trans CMOS 6 HR и процессором X-Processor 6. Новинка поддерживает съемку видео в разрешении 8K/30p с профилями F-Log и F-Log2, а также оснащена внутрикамерной стабилизацией до 8 стопов. Старт продаж намечен на конец декабря 2026 года по цене от 2099.95 долларов за версию без объектива.\n\n#камеры #FUJIFILM #кино",
+   "orig": "FUJIFILM X-T6 Announced – 40.2MP X-Trans CMOS 6 HR, 8K/30p, 8-Stop IBIS, and New FORTE CHROME Film Simulation",
+   "image": "https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4-300x169.jpeg",
+   "source": "CineD",
+   "tg_id": 84,
+   "url": "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/",
+   "plink": null,
+   "ts": "2026-12-02T12:05:29.545453+00:00"
   }
  ],
  "fails": {},
@@ -893,5 +905,5 @@
    ]
   }
  },
- "last_post_ts": 1796195411.101563
+ "last_post_ts": 1796213129.545439
 }
