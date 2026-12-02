@@ -251,7 +251,8 @@
   "https://nofilmschool.com/ruko-f11pro-2-plus-rc4": "2026-12-02T00:01:16.460862+00:00",
   "https://nofilmschool.com/sony-fx5-netflix-approved": "2026-12-02T00:01:16.460862+00:00",
   "https://www.newsshooter.com/2026/12/01/blackmagic-design-desktop-video-16-6-update": "2026-12-02T00:01:16.460862+00:00",
-  "https://www.diyphotography.net/nasa-astronaut-uses-an-iphone-to-photograph-the-himalayas-from-the-iss": "2026-12-02T03:01:20.083288+00:00"
+  "https://www.diyphotography.net/nasa-astronaut-uses-an-iphone-to-photograph-the-himalayas-from-the-iss": "2026-12-02T03:01:20.083288+00:00",
+  "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery": "2026-12-02T03:01:20.083288+00:00"
  },
  "posted": [
   {
@@ -709,6 +710,17 @@
    "url": "https://www.diyphotography.net/nikon-d850-end-of-life/",
    "plink": null,
    "ts": "2026-12-01T20:26:50.573597+00:00"
+  },
+  {
+   "title": "Анонс накамерного монитора FEELWORLD P7XL со встроенной батареей",
+   "text": "Компания анонсировала накамерный монитор FEELWORLD P7XL с диагональю 7 дюймов, яркостью 1500 кд/м² и поддержкой 3D-LUT. Устройство оснащено встроенным аккумулятором емкостью 4300 мАч, обеспечивающим до 3,6 часа работы при максимальной яркости. Новинка доступна для предзаказа по цене 299,99 доллара США.\n\n#мониторы #FEELWORLD #видео",
+   "orig": "FEELWORLD P7XL 7″ On-Camera Monitor with built-in battery",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/FEELWORLD.jpg",
+   "source": "Newsshooter",
+   "tg_id": 82,
+   "url": "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery/",
+   "plink": null,
+   "ts": "2026-12-02T03:52:48.150898+00:00"
   }
  ],
  "fails": {},
@@ -878,5 +890,5 @@
    ]
   }
  },
- "last_post_ts": 1796156810.573587
+ "last_post_ts": 1796183568.1508858
 }
