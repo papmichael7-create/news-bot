@@ -267,7 +267,8 @@
   "https://www.diyphotography.net/fujifilm-x-t6-8k-video-camera": "2026-12-02T12:02:37.438425+00:00",
   "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00",
   "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00"
+  "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00",
+  "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00"
  },
  "posted": [
   {
@@ -748,6 +749,20 @@
    "url": "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus/",
    "plink": null,
    "ts": "2026-12-02T12:41:11.675455+00:00"
+  },
+  {
+   "title": "Вышло обновление DaVinci Resolve 21.2.1 с расширенными функциями звука и ИИ",
+   "text": "Компания Blackmagic Design выпустила обновление DaVinci Resolve 21.2.1, которое добавляет поддержку до 2048 каналов аудиошин и улучшает синхронизацию звука. Версия DaVinci Resolve Studio получила поддержку микрофона Blackmagic Ambisonic Microphone, многоканального звука Ambisonics 6-го и 7-го порядков, а также расширенные возможности интеграции с ассистентами на базе искусственного интеллекта.\n\n#ПО #Blackmagic #видео",
+   "orig": "Blackmagic Design DaVinci Resolve 21.2.1",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-19.53.44.png",
+   "source": "Newsshooter",
+   "tg_id": 86,
+   "url": "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1/",
+   "plink": [
+    "DaVinci Resolve 21.2.1",
+    "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
+   ],
+   "ts": "2026-12-02T12:52:22.696347+00:00"
   }
  ],
  "fails": {},
@@ -915,7 +930,13 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "blackmagicdesign.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796215271.6754425
+ "last_post_ts": 1796215942.6963313
 }
