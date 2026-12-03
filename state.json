@@ -316,7 +316,8 @@
   "https://www.dpreview.com/reviews/nikon-z70-review-the-aps-c-flagship-dx-fans-have-waited-for": "2026-12-03T06:01:36.722113+00:00",
   "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera": "2026-12-03T06:01:36.722113+00:00",
   "https://www.newsshooter.com/2026/12/02/smallrig-accessories-for-the-nikon-z70": "2026-12-03T06:01:36.722113+00:00",
-  "https://www.newsshooter.com/2026/12/02/nikon-z70-aps-c-mirrorless-hybrid-41mp-dx-format-bsi-cmos-sensor-8k-60p-n-raw-4k-120p-video-recording": "2026-12-03T06:01:36.722113+00:00"
+  "https://www.newsshooter.com/2026/12/02/nikon-z70-aps-c-mirrorless-hybrid-41mp-dx-format-bsi-cmos-sensor-8k-60p-n-raw-4k-120p-video-recording": "2026-12-03T06:01:36.722113+00:00",
+  "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom": "2026-12-03T06:01:36.722113+00:00"
  },
  "posted": [
   {
@@ -981,6 +982,17 @@
     "https://www.bhphotovideo.com/c/product/2017434-REG/nikon_2029_z70_mirrorless_camera.html/BI/7759/KBID/8285/SID/DFF/DFF/d50"
    ],
    "ts": "2026-12-03T06:15:52.216485+00:00"
+  },
+  {
+   "title": "Nikon разрабатывает сверхширокоугольный объектив Nikkor Z DX 8-16mm f/2.8 VR",
+   "text": "Компания Nikon анонсировала разработку нового зум-объектива Nikkor Z DX 8-16mm f/2.8 VR для беззеркальных камер формата APS-C. Новинка станет самым широкоугольным объективом компании для системы DX и получит постоянную светосилу f/2.8, а также резьбу под светофильтр диаметром 77 мм. Сроки выхода и стоимость производитель пообещал раскрыть позднее.\n\n#оптика #Nikon #съемка",
+   "orig": "Nikon Is Developing a Nikkor Z DX 8-16mm f/2.8 Lens, Its Widest-Ever APS-C Zoom",
+   "image": "https://petapixel.com/assets/uploads/2026/12/nikkor-z-dx-8-16mm-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 104,
+   "url": "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom/",
+   "plink": null,
+   "ts": "2026-12-03T07:54:39.920427+00:00"
   }
  ],
  "fails": {},
@@ -1223,5 +1235,5 @@
    ]
   }
  },
- "last_post_ts": 1796278552.216476
+ "last_post_ts": 1796284479.920419
 }
