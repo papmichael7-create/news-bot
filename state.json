@@ -350,7 +350,8 @@
   "https://nofilmschool.com/the-grinch-christmas-monster": "2026-12-03T21:01:37.919070+00:00",
   "https://nofilmschool.com/actors-in-most-1980s-slashers": "2026-12-03T21:01:37.919070+00:00",
   "https://nofilmschool.com/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett": "2026-12-03T21:01:37.919070+00:00",
-  "https://petapixel.com/2026/12/03/yongnuos-300-18mm-f-2-8-lens-brings-new-ultra-wide-choices-to-e-mount": "2026-12-03T21:01:37.919070+00:00"
+  "https://petapixel.com/2026/12/03/yongnuos-300-18mm-f-2-8-lens-brings-new-ultra-wide-choices-to-e-mount": "2026-12-03T21:01:37.919070+00:00",
+  "https://petapixel.com/2026/12/03/the-leica-q3-43-monochrom-has-a-black-and-white-60mp-sensor-and-43mm-f-2-lens": "2026-12-03T21:01:37.919070+00:00"
  },
  "posted": [
   {
@@ -1074,6 +1075,17 @@
     "https://th.hkyongnuo.com/products/18f28s-df-vcm"
    ],
    "ts": "2026-12-03T21:55:46.160140+00:00"
+  },
+  {
+   "title": "Анонсирована компактная камера Leica Q3 43 Monochrom с ч/б сензором",
+   "text": "Компания Leica представила полнокадровую камеру Leica Q3 43 Monochrom, созданную исключительно для черно-белой съемки. Новинка оснащена сенсором на 60.3 мегапикселя без цветного фильтра и объективом APO-Summicron 43mm f/2 ASPH. Устройство доступно по цене 8500 долларов.\n\n#камеры #Leica #фото",
+   "orig": "The Leica Q3 43 Monochrom Has a Black and White 60MP Sensor and 43mm f/2 Lens",
+   "image": "https://petapixel.com/assets/uploads/2026/12/leica-q3-43-monochrom-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 115,
+   "url": "https://petapixel.com/2026/12/03/the-leica-q3-43-monochrom-has-a-black-and-white-60mp-sensor-and-43mm-f-2-lens/",
+   "plink": null,
+   "ts": "2026-12-03T22:16:32.138322+00:00"
   }
  ],
  "fails": {},
@@ -1346,7 +1358,7 @@
    ]
   }
  },
- "last_post_ts": 1796334946.1601298,
+ "last_post_ts": 1796336192.138312,
  "nav_tg": 106,
  "nav_vk": 97
 }
