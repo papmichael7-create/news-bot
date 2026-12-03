@@ -322,7 +322,8 @@
   "https://www.newsshooter.com/2026/12/02/save-400-usd-on-the-smallrig-md5991-36-video-production-camera-cart-lite-2": "2026-12-03T09:01:27.504645+00:00",
   "https://www.diyphotography.net/nikon-z70-aps-c-camera": "2026-12-03T09:01:27.504645+00:00",
   "https://deitymic.com/blog/powering-the-set-without-the-wait": "2026-12-03T09:01:27.504645+00:00",
-  "https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis": "2026-12-03T12:01:23.665871+00:00"
+  "https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis": "2026-12-03T12:01:23.665871+00:00",
+  "https://www.cined.com/cipa-october-2026-camera-shipments-77-percent-mirrorless-china-half": "2026-12-03T12:01:23.665871+00:00"
  },
  "posted": [
   {
@@ -995,6 +996,17 @@
    "url": "https://deitymic.com/blog/powering-the-set-without-the-wait/",
    "plink": null,
    "ts": "2026-12-03T10:37:53.495237+00:00"
+  },
+  {
+   "title": "CIPA опубликовала статистику поставок камер за октябрь 2026 года",
+   "text": "Организация CIPA опубликовала отчет по поставкам цифровых камер за октябрь 2026 года, составивший 780 863 единицы, что равняется 77% от показателей прошлого года. Сильнее всего снизился объем поставок на рынок Китая, упав до 51% по сравнению с аналогичным периодом 2025 года. При этом общая стоимость отгрузок достигла 78,3 миллиарда иен.\n\n#индустрия #CIPA #фото",
+   "orig": "CIPA October 2026 Data: Camera Shipments Fall to 77% of Last Year, Shipments to China Drop by Half",
+   "image": "https://www.cined.com/content/uploads/2026/12/cipa-october-2026-camera-shipments-canon-nikon-featured-16x9-1-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 108,
+   "url": "https://www.cined.com/cipa-october-2026-camera-shipments-77-percent-mirrorless-china-half/",
+   "plink": null,
+   "ts": "2026-12-03T13:19:03.401567+00:00"
   }
  ],
  "fails": {},
@@ -1235,9 +1247,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "cipa.jp": {
+   "n": 3,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796294273.495228,
+ "last_post_ts": 1796303943.4015598,
  "nav_tg": 106,
  "nav_vk": 97
 }
