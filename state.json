@@ -335,7 +335,8 @@
   "https://www.dpreview.com/news/2026-dpreview-awards-sigma-20-60mm-f2-8-4-dc-earns-honorable-mention-for-best-zoom-lens": "2026-12-03T15:01:20.869662+00:00",
   "https://www.cined.com/fujifilm-x-t6-upgrade-or-wait-and-david-finchers-ai-close-ups-focus-check-ep145": "2026-12-03T15:01:20.869662+00:00",
   "https://deitymic.com/blog/away-days-adds-deity-to-their-kit": "2026-12-03T15:01:20.869662+00:00",
-  "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution": "2026-12-03T15:01:20.869662+00:00"
+  "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution": "2026-12-03T15:01:20.869662+00:00",
+  "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2": "2026-12-03T15:01:20.869662+00:00"
  },
  "posted": [
   {
@@ -1023,6 +1024,20 @@
    "url": "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution/",
    "plink": null,
    "ts": "2026-12-03T15:23:30.421772+00:00"
+  },
+  {
+   "title": "Анонс беспроводной гарнизонной связи Hollyland Solidcom SE 2",
+   "text": "Компания Hollyland представила новую беспроводную гарнизоновую систему Solidcom SE 2, работающую в спектре 1.9 GHz DECT. Гарнитура весит 123 грамма и поддерживает до 11 пользователей одновременно в полнодуплексном режиме на расстоянии до 280 метров. Система оснащена функцией шумоподавления Dual-Mic ENC и аккумуляторами с автономностью до 10 часов для удаленных гарнитур.\n\n#звук #Hollyland #видео",
+   "orig": "Hollyland Solidcom SE 2",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/1200x628-01.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 110,
+   "url": "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2/",
+   "plink": [
+    "Solidcom SE 2",
+    "https://www.hollyland.com/product/solidcom-se-2"
+   ],
+   "ts": "2026-12-03T16:04:32.988300+00:00"
   }
  ],
  "fails": {},
@@ -1281,9 +1296,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "hollyland.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796311410.4217637,
+ "last_post_ts": 1796313872.9882903,
  "nav_tg": 106,
  "nav_vk": 97
 }
