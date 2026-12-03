@@ -308,7 +308,8 @@
   "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/smallrig-multifunctional-instant-transfer-card-case": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -934,6 +935,20 @@
     "https://www.portkeys.com/download-category/lh7c-firmware/"
    ],
    "ts": "2026-12-03T04:27:16.794111+00:00"
+  },
+  {
+   "title": "Анонс картридера-кейса SmallRig Multifunctional Instant Transfer Card Case",
+   "text": "Компания SmallRig выпустила кейс-картридер Multifunctional Instant Transfer Card Case для четырех SD и шести MicroSD карт с поддержкой стандарта UHS-II. Устройство позволяет одновременно считывать данные с двух носителей со скоростью до 312 МБ/с и передавать материалы на устройства с поддержкой OTG. Новинка уже поступила в продажу по цене 34,99 доллара.\n\n#накопители #SmallRig #съемка",
+   "orig": "SmallRig Multifunctional Instant Transfer Card Case",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-11.15.16-AM.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 101,
+   "url": "https://www.newsshooter.com/2026/12/02/smallrig-multifunctional-instant-transfer-card-case/",
+   "plink": [
+    "Multifunctional Instant Transfer Card Case",
+    "https://www.smallrig.com/multifunctional-instant-transfer-card-case-black.html"
+   ],
+   "ts": "2026-12-03T05:04:26.337904+00:00"
   }
  ],
  "fails": {},
@@ -949,7 +964,7 @@
  "discover_month": "2026-12",
  "link_domains": {
   "smallrig.com": {
-   "n": 2,
+   "n": 3,
    "src": [
     "Newsshooter"
    ]
@@ -1173,5 +1188,5 @@
    ]
   }
  },
- "last_post_ts": 1796272036.7941008
+ "last_post_ts": 1796274266.3378952
 }
