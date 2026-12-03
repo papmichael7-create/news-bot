@@ -309,7 +309,8 @@
   "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/smallrig-multifunctional-instant-transfer-card-case": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/smallrig-multifunctional-instant-transfer-card-case": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/grip-film-headrest-car-clamp": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -949,6 +950,17 @@
     "https://www.smallrig.com/multifunctional-instant-transfer-card-case-black.html"
    ],
    "ts": "2026-12-03T05:04:26.337904+00:00"
+  },
+  {
+   "title": "Анонс крепления GRIP FILM Headrest Car Clamp для съемок в автомобиле",
+   "text": "Компания GRIP FILM представила автомобильное крепление Headrest Car Clamp, предназначенное для установки оборудования в стесненных условиях салона машины. Устройство оснащено основной пластиной длиной 273 мм с зажимами и резьбовыми отверстиями стандарта 1/4-20 и 3/8-16 с защитой от прокручивания ARRI. Новинка выполнена из алюминиевого сплава и нержавеющей стали, ее стоимость составляет 154.72 доллара.\n\n#грип #GRIPFILM #кино",
+   "orig": "GRIP FILM Headrest Car Clamp",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-10.53.59-AM.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 102,
+   "url": "https://www.newsshooter.com/2026/12/02/grip-film-headrest-car-clamp/",
+   "plink": null,
+   "ts": "2026-12-03T05:28:38.612942+00:00"
   }
  ],
  "fails": {},
@@ -1186,7 +1198,13 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "gripfilm.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796274266.3378952
+ "last_post_ts": 1796275718.6129332
 }
