@@ -788,6 +788,13 @@ def vk_photo(image):
         return None
 
 
+VK_SCREEN = "newsfrom1ac"  # адрес группы: теги вида #свет@newsfrom1ac ищут только по нашей группе
+
+
+def vk_tags(text):
+    return re.sub(r"#(\w+)(?![\w@])", rf"#\1@{VK_SCREEN}", text)
+
+
 def vk_message(title, body, link=None, article=None):
     text, _, tag = body.rpartition("\n\n#")
     message = f"{title}\n\n{text or body}"
@@ -796,7 +803,7 @@ def vk_message(title, body, link=None, article=None):
     if article:
         message += f"\n\nИсточник: {article}"
     if text:
-        message += f"\n\n#{tag}"
+        message += "\n\n" + vk_tags(f"#{tag}")
     return message
 
 
@@ -1135,7 +1142,7 @@ def pick_digest(state):
 
 def vk_digest(chosen):
     """Сводка недели во ВКонтакте: пост с фото главной новости и ролик в Клипы."""
-    message = "Главное за неделю\n\n" + "\n".join(f"• {p['title']}" for p in chosen) + "\n\n#дайджест"
+    message = "Главное за неделю\n\n" + "\n".join(f"• {p['title']}" for p in chosen) + "\n\n" + vk_tags("#дайджест")
     image = next((p.get("image") for p in chosen if p.get("image")), None)
     if PMP_TOKEN:
         try:
@@ -1177,6 +1184,55 @@ def maybe_digest(state):
     vk_digest(chosen)
     state["digest_week"] = week
     log(f"[+] Дайджест недели опубликован ({len(chosen)} новостей)")
+
+
+NAV_GROUPS = [
+    ("🎥", "Операторам и механикам", "#камеры #оптика #мониторы #стабилизаторы #дроны #роботы #аккумуляторы #накопители"),
+    ("💡", "Гаферам и осветителям", "#свет #грип"),
+    ("🎙", "Звукорежиссёрам", "#звук"),
+    ("🖥", "Монтажёрам и колористам", "#ПО #мониторы #накопители"),
+    ("📡", "Трансляции и эфир", "#трансляции"),
+    ("📸", "По сферам", "#кино #видео #фото #съемка"),
+    ("📰", "Разное", "#выставки #опыт #индустрия #аксессуары #сумки #дайджест"),
+]
+NAV_INTRO = ("Для вашего удобства все новости размечены хэштегами. Нажмите на нужный, и откроются "
+             "все посты по этой теме. Так проще найти именно то, что важно в вашей работе.")
+NAV_OUTRO = "Сохраните этот пост, чтобы быстро возвращаться к навигации 🙌"
+
+
+def nav_post():
+    """Пост «Навигация по каналу» в Telegram и ВКонтакте, с закреплением."""
+    tg_text = "📌 <b>Навигация по каналу</b>\n" + NAV_INTRO + "\n\n" + "\n\n".join(
+        f"{e} <b>{t}</b>\n{tags}" for e, t, tags in NAV_GROUPS) + "\n\n" + NAV_OUTRO
+    try:
+        msg = tg("sendMessage", {"chat_id": CHANNEL, "parse_mode": "HTML", "text": tg_text,
+                                 "link_preview_options": {"is_disabled": True}})
+        mid = msg["result"]["message_id"]
+        log(f"[+] Навигация в Telegram опубликована (сообщение {mid})")
+        try:
+            tg("pinChatMessage", {"chat_id": CHANNEL, "message_id": mid, "disable_notification": True})
+            log("[+] Навигация в Telegram закреплена")
+        except Exception as e:
+            log(f"[~] Не удалось закрепить в Telegram: {e}")
+    except Exception as e:
+        problem(f"навигация в Telegram не опубликована: {e}")
+    vk_text = "📌 Навигация по группе\n" + NAV_INTRO + "\n\n" + "\n\n".join(
+        f"{e} {t}\n{vk_tags(tags)}" for e, t, tags in NAV_GROUPS) + "\n\n" + NAV_OUTRO
+    if not VK_TOKEN:
+        problem("навигация в ВК: нет VK_TOKEN")
+        return
+    try:
+        res = vk_api("wall.post", owner_id=f"-{VK_GROUP_ID}", from_group=1, message=vk_text)
+        pid = res.get("post_id") if isinstance(res, dict) else None
+        log(f"[+] Навигация во ВКонтакте опубликована (пост {pid})")
+        if pid:
+            try:
+                vk_api("wall.pin", owner_id=f"-{VK_GROUP_ID}", post_id=pid)
+                log("[+] Навигация во ВКонтакте закреплена")
+            except Exception as e:
+                log(f"[~] Не удалось закрепить во ВКонтакте (закрепи вручную): {e}")
+    except Exception as e:
+        problem(f"навигация во ВКонтакте не опубликована: {e}")
 
 
 def digest_vk_only():
@@ -1406,6 +1462,8 @@ def clip_test():
 if __name__ == "__main__":
     if "--clip-test" in sys.argv:
         clip_test()
+    elif "--nav" in sys.argv:
+        nav_post()
     elif "--digest-vk" in sys.argv:
         digest_vk_only()
     elif "--vk-test" in sys.argv:
