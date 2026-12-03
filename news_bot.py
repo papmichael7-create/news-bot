@@ -133,7 +133,9 @@ def merge_state(a, b):
             "last_poll_ts": max(a.get("last_poll_ts", 0), b.get("last_poll_ts", 0)),
             "discover_month": max(a.get("discover_month", ""), b.get("discover_month", "")),
             "link_domains": a.get("link_domains") or b.get("link_domains") or {},
-            "last_post_ts": max(a.get("last_post_ts", 0), b.get("last_post_ts", 0))}
+            "last_post_ts": max(a.get("last_post_ts", 0), b.get("last_post_ts", 0)),
+            "nav_tg": a.get("nav_tg") or b.get("nav_tg"),
+            "nav_vk": a.get("nav_vk") or b.get("nav_vk")}
 
 
 def remote_state():
@@ -1204,26 +1206,39 @@ def nav_post():
     """Пост «Навигация по каналу» в Telegram и ВКонтакте, с закреплением."""
     tg_text = "📌 <b>Навигация по каналу</b>\n" + NAV_INTRO + "\n\n" + "\n\n".join(
         f"{e} <b>{t}</b>\n{tags}" for e, t, tags in NAV_GROUPS) + "\n\n" + NAV_OUTRO
-    try:
-        msg = tg("sendMessage", {"chat_id": CHANNEL, "parse_mode": "HTML", "text": tg_text,
-                                 "link_preview_options": {"is_disabled": True}})
-        mid = msg["result"]["message_id"]
-        log(f"[+] Навигация в Telegram опубликована (сообщение {mid})")
+    state = load_state()
+    state["nav_vk"] = state.get("nav_vk") or 97  # во ВКонтакте навигация уже вышла 03.12 (пост 97)
+    for attempt in range(3):
+        if state.get("nav_tg"):
+            log("[=] Навигация в Telegram уже опубликована")
+            break
         try:
-            tg("pinChatMessage", {"chat_id": CHANNEL, "message_id": mid, "disable_notification": True})
-            log("[+] Навигация в Telegram закреплена")
+            msg = tg("sendMessage", {"chat_id": CHANNEL, "parse_mode": "HTML", "text": tg_text,
+                                     "link_preview_options": {"is_disabled": True}})
+            mid = msg["result"]["message_id"]
+            state["nav_tg"] = mid
+            log(f"[+] Навигация в Telegram опубликована (сообщение {mid})")
+            try:
+                tg("pinChatMessage", {"chat_id": CHANNEL, "message_id": mid, "disable_notification": True})
+                log("[+] Навигация в Telegram закреплена")
+            except Exception as e:
+                log(f"[~] Не удалось закрепить в Telegram: {e}")
+            break
         except Exception as e:
-            log(f"[~] Не удалось закрепить в Telegram: {e}")
-    except Exception as e:
-        problem(f"навигация в Telegram не опубликована: {e}")
+            if attempt == 2:
+                problem(f"навигация в Telegram не опубликована: {e}")
+            else:
+                time.sleep(20)
     vk_text = "📌 Навигация по группе\n" + NAV_INTRO + "\n\n" + "\n\n".join(
         f"{e} {t}\n{vk_tags(tags)}" for e, t, tags in NAV_GROUPS) + "\n\n" + NAV_OUTRO
-    if not VK_TOKEN:
-        problem("навигация в ВК: нет VK_TOKEN")
+    if state.get("nav_vk") or not VK_TOKEN:
+        log("[=] Навигация во ВКонтакте уже опубликована" if state.get("nav_vk") else "[~] Нет VK_TOKEN")
+        push_state(state)
         return
     try:
         res = vk_api("wall.post", owner_id=f"-{VK_GROUP_ID}", from_group=1, message=vk_text)
         pid = res.get("post_id") if isinstance(res, dict) else None
+        state["nav_vk"] = pid or True
         log(f"[+] Навигация во ВКонтакте опубликована (пост {pid})")
         if pid:
             try:
@@ -1233,6 +1248,7 @@ def nav_post():
                 log(f"[~] Не удалось закрепить во ВКонтакте (закрепи вручную): {e}")
     except Exception as e:
         problem(f"навигация во ВКонтакте не опубликована: {e}")
+    push_state(state)
 
 
 def digest_vk_only():
