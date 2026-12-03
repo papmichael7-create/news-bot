@@ -334,7 +334,8 @@
   "https://www.dpreview.com/news/2026-dpreview-awards-om-system-pen-wins-best-entry-level-camera": "2026-12-03T15:01:20.869662+00:00",
   "https://www.dpreview.com/news/2026-dpreview-awards-sigma-20-60mm-f2-8-4-dc-earns-honorable-mention-for-best-zoom-lens": "2026-12-03T15:01:20.869662+00:00",
   "https://www.cined.com/fujifilm-x-t6-upgrade-or-wait-and-david-finchers-ai-close-ups-focus-check-ep145": "2026-12-03T15:01:20.869662+00:00",
-  "https://deitymic.com/blog/away-days-adds-deity-to-their-kit": "2026-12-03T15:01:20.869662+00:00"
+  "https://deitymic.com/blog/away-days-adds-deity-to-their-kit": "2026-12-03T15:01:20.869662+00:00",
+  "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution": "2026-12-03T15:01:20.869662+00:00"
  },
  "posted": [
   {
@@ -1011,6 +1012,17 @@
    "url": "https://www.cined.com/cipa-october-2026-camera-shipments-77-percent-mirrorless-china-half/",
    "plink": null,
    "ts": "2026-12-03T13:19:03.401567+00:00"
+  },
+  {
+   "title": "Анонс хранилища OWC ThunderBay Dual с интерфейсом Thunderbolt 5",
+   "text": "Компания OWC представила двухдисковое хранилище с функциями док-станции OWC ThunderBay Dual. Устройство поддерживает установку накопителей общей емкостью до 64TB и скорость передачи данных до 7049MB/s. Новинка оснащена интерфейсом Thunderbolt 5, портами HDMI 2.1, 2.5Gb Ethernet и USB-A. Стоимость базовой версии без накопителей составляет 349.99 долларов США.\n\n#накопители #OWC #видео",
+   "orig": "OWC ThunderBay Dual – Two-Bay Thunderbolt 5 RAID Storage & Docking Solution",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-23.10.48.png",
+   "source": "Newsshooter",
+   "tg_id": 109,
+   "url": "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution/",
+   "plink": null,
+   "ts": "2026-12-03T15:23:30.421772+00:00"
   }
  ],
  "fails": {},
@@ -1257,9 +1269,21 @@
    "src": [
     "CineD"
    ]
+  },
+  "owc.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "viczzmoab.cc.rs6.net": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796303943.4015598,
+ "last_post_ts": 1796311410.4217637,
  "nav_tg": 106,
  "nav_vk": 97
 }
