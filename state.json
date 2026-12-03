@@ -303,30 +303,10 @@
   "https://petapixel.com/2026/12/02/why-the-fujifilm-x-t6s-autofocus-improvements-couldnt-have-been-a-firmware-update": "2026-12-02T21:01:19.379808+00:00",
   "https://petapixel.com/2026/12/02/this-mysterious-98-camera-channels-nintendos-game-boy-printer": "2026-12-02T21:01:19.379808+00:00",
   "https://nofilmschool.com/rian-johnson-movie-budgets": "2026-12-03T00:01:21.145751+00:00",
-  "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships": "2026-12-03T00:01:21.145751+00:00"
+  "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships": "2026-12-03T00:01:21.145751+00:00",
+  "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
-  {
-   "title": "Новый объектив 50 для проекционной насадки NANLITE Bowens Mount",
-   "text": "Компания NANLITE выпустила сменный объектив с углом луча 50 градусов для проекционной насадки PJ-BM. Новинка в корпусе из алюминиевого сплава весит 2,9 кг и разработана для покрытия больших площадей в ограниченном пространстве. Устройство уже поступило в продажу по цене 299 долларов США.\n\n#свет",
-   "orig": "NANLITE PJ-BM-LENS-50: a new 50° Lens for Bowens Mount Projection Attachment",
-   "source": "Newsshooter",
-   "ts": "2026-11-26T00:01:38.349985+00:00"
-  },
-  {
-   "title": "Вышло приложение Director Mode 2.0 для контроля камерой",
-   "text": "Разработчики выпустили обновление приложения Director Mode 2.0, которое добавляет новые инструменты автофокуса и мониторинга для камер Canon и Sony, улучшенный интерфейс для iPad и поддержку iPhone Duo. Базовая версия приложения доступна бесплатно, а версия Pro стоит 39.99 долларов США с пожизненным доступом ко всем функциям.\n\n#ПО",
-   "orig": "Director Mode 2.0",
-   "source": "Newsshooter",
-   "ts": "2026-11-26T00:41:38.930493+00:00"
-  },
-  {
-   "title": "Начало поставок цифровой кинокамеры Panasonic SHX1",
-   "text": "Поставки новой полнокадровой камеры Panasonic SHX1 начнутся в январе 2027 года. Устройство оснащено 6K-сенсором с частичной обратной засветкой, поддерживает внутреннюю запись ProRes RAW на карты CFexpress Type B и впервые для линейки LUMIX включает предустановленный ARRI LogC3. Компактный корпус в форм-факторе бокса весит 984 грамма и поддерживает работу с аккумуляторами стандарта Micro V mount.\n\n#камеры",
-   "orig": "Panasonic SHX1 to start shipping in late January",
-   "source": "Newsshooter",
-   "ts": "2026-11-26T01:31:21.793921+00:00"
-  },
   {
    "title": "Оператор Стефан Душо о съемках биографической драмы Tenzing",
    "text": "Apple TV выпустила фильм о создании картины Tenzing, рассказывающей о покорении Эвереста. Оператор Стефан Душо снимал фильм на Panavised ARRI Alexa Mini LFs в паре с анаморфотными объективами Panavision Ultra Vista 1.6x, а также использовал 16-мм пленку Kodak Vision3. Съемочная группа отказалась от компактных камер в пользу полнокадровых устройств для сохранения максимального качества изображения в суровых природных условиях.\n\n#опыт",
@@ -901,7 +881,10 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1,
+   "https://www.litepanels.com/en/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W48",
