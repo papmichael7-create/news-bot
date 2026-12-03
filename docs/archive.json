@@ -1,5 +1,20 @@
 [
  {
+  "title": "Вышло обновление firmware v12.00 для аудиорекордеров Sound Devices 8-Series",
+  "text": "Компания Sound Devices выпустила обновление firmware v12.00 для линейки микшеров-рекордеров 8-Series. Новая версия добавляет функцию Mix Automation с поддержкой Wave Agent X v1.01, интеграцию с Viviana Cloud VC2, а также возможности автоматического копирования на USB, кастомные имена для Dante и USB-выходов и синхронизацию таймкода по USB с передатчиком Astral Mini Plus. Обновление уже доступно для моделей 833, 888 и Scorpio.\n\n#ПО #SoundDevices #звук",
+  "orig": "Sound Devices 8-Series v12.00 Firmware Update",
+  "source": "Newsshooter",
+  "ts": "2026-12-03T03:11:14.603649+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Sound-DEvices.jpg",
+  "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/",
+  "plink": [
+   "firmware v12.00",
+   "https://www.sounddevices.com/8-series-v12-00/"
+  ],
+  "tg_id": 97,
+  "slug": "2026-12-03-vyshlo-obnovlenie-firmware-v12-00-dlya-audiorekorderov-sound-devices-8-e647d"
+ },
+ {
   "title": "Sony открыла доступ к сервису подтверждения подлинности снимков Camera Verify",
   "text": "Компания Sony расширила доступ к сервису Camera Verify для независимых фотографов, позволяя подтверждать подлинность снимков, созданных на совместимые камеры. Система генерирует отчеты с данными о съемке и редактировании, а также использует информацию о глубине сцены для доказательства съемки реального объекта. Использование сервиса требует платной лицензии на цифровую подпись стоимостью 25 долларов в год и планов на выдачу отчетов. Функция уже доступна для ряда моделей камер Sony, включая a1 II, a1, a9 III, a7R VI, a7R V, a7S III, a7 V, a7 IV, FX3 и FX30.\n\n#ПО #Sony #фото",
   "orig": "Sony expands Camera Verify beyond newsrooms, with a subscription",

@@ -304,7 +304,8 @@
   "https://petapixel.com/2026/12/02/this-mysterious-98-camera-channels-nintendos-game-boy-printer": "2026-12-02T21:01:19.379808+00:00",
   "https://nofilmschool.com/rian-johnson-movie-budgets": "2026-12-03T00:01:21.145751+00:00",
   "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships": "2026-12-03T00:01:21.145751+00:00",
-  "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -877,6 +878,20 @@
    "url": "https://www.dpreview.com/news/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription/",
    "plink": null,
    "ts": "2026-12-02T20:04:04.583276+00:00"
+  },
+  {
+   "title": "Вышло обновление firmware v12.00 для аудиорекордеров Sound Devices 8-Series",
+   "text": "Компания Sound Devices выпустила обновление firmware v12.00 для линейки микшеров-рекордеров 8-Series. Новая версия добавляет функцию Mix Automation с поддержкой Wave Agent X v1.01, интеграцию с Viviana Cloud VC2, а также возможности автоматического копирования на USB, кастомные имена для Dante и USB-выходов и синхронизацию таймкода по USB с передатчиком Astral Mini Plus. Обновление уже доступно для моделей 833, 888 и Scorpio.\n\n#ПО #SoundDevices #звук",
+   "orig": "Sound Devices 8-Series v12.00 Firmware Update",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Sound-DEvices.jpg",
+   "source": "Newsshooter",
+   "tg_id": 97,
+   "url": "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update/",
+   "plink": [
+    "firmware v12.00",
+    "https://www.sounddevices.com/8-series-v12-00/"
+   ],
+   "ts": "2026-12-03T03:11:14.603649+00:00"
   }
  ],
  "fails": {},
@@ -1090,7 +1105,13 @@
    "src": [
     "DPReview"
    ]
+  },
+  "sounddevices.com": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796241844.5832667
+ "last_post_ts": 1796267474.6036396
 }
