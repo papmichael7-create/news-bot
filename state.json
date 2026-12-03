@@ -348,7 +348,8 @@
   "https://nofilmschool.com/leica-q3-43-monochrom-camera": "2026-12-03T21:01:37.919070+00:00",
   "https://nofilmschool.com/western-movie-quotes": "2026-12-03T21:01:37.919070+00:00",
   "https://nofilmschool.com/the-grinch-christmas-monster": "2026-12-03T21:01:37.919070+00:00",
-  "https://nofilmschool.com/actors-in-most-1980s-slashers": "2026-12-03T21:01:37.919070+00:00"
+  "https://nofilmschool.com/actors-in-most-1980s-slashers": "2026-12-03T21:01:37.919070+00:00",
+  "https://nofilmschool.com/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett": "2026-12-03T21:01:37.919070+00:00"
  },
  "posted": [
   {
@@ -1047,6 +1048,17 @@
    "url": "https://www.provideocoalition.com/nyc-open-for-production-filmmaker-fund/",
    "plink": null,
    "ts": "2026-12-03T17:11:54.049538+00:00"
+  },
+  {
+   "title": "Оператор Doug Emmett об операторской работе в сериале Furious",
+   "text": "Оператор Doug Emmett рассказал об особенностях визуального решения сериала Furious, созданного в жанре нео-нуар. Для съемок использовались камеры Sony Venice в паре с анаморфотной оптикой Panavision T- и G-серий с модифицированным вертикальным размытием. Цветовое решение строилось на контрасте между выверенным теплым светом в сценах с состоятельными персонажами и несовершенными флуоресцентными источниками в других локациях.\n\n#опыт #сериал #кино",
+   "orig": "Inside the Gritty, Neo-Noir Cinematography of 'Furious' with DP Doug Emmett",
+   "image": "https://nofilmschool.com/media-library/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett.jpg?id=68816914&width=980",
+   "source": "No Film School",
+   "tg_id": 113,
+   "url": "https://nofilmschool.com/inside-the-gritty-neo-noir-cinematography-of-furious-with-dp-doug-emmett",
+   "plink": null,
+   "ts": "2026-12-03T21:10:27.256661+00:00"
   }
  ],
  "fails": {},
@@ -1313,7 +1325,7 @@
    ]
   }
  },
- "last_post_ts": 1796317914.0495298,
+ "last_post_ts": 1796332227.2566535,
  "nav_tg": 106,
  "nav_vk": 97
 }
