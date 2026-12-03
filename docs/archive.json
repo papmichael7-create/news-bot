@@ -1,5 +1,17 @@
 [
  {
+  "title": "Обновление ПО Sidus TC Sync v1.9.19 от Deity",
+  "text": "Компания Deity выпустила крупное обновление v1.9.19 для настольного приложения Sidus TC Sync, предназначенного для синхронизации материалов и построения таймлайна до начала работы в монтажных программах. Новая версия оптимизирует распознавание таймкода для файлов BWF и Sony, улучшает многодорожечную обработку звука и повышает совместимость экспорта с DaVinci Resolve и Final Cut Pro. Программа также получила расширенные настройки экспорта с пресетами для разрешения 6K, 8K и исправления ошибок воспроизведения.\n\n#ПО #Deity #звук",
+  "orig": "Deity Sidus TC Sync Desktop Software V1.9.19 Update",
+  "source": "Newsshooter",
+  "ts": "2026-12-03T04:01:45.066917+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SIDUS.jpg",
+  "url": "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update/",
+  "plink": null,
+  "tg_id": 99,
+  "slug": "2026-12-03-obnovlenie-po-sidus-tc-sync-v1-9-19-ot-deity-a7c00"
+ },
+ {
   "title": "OCTOPUS CINEMA выпустила инструмент Colori для генерации видеоэффектов по текстовому запросу",
   "text": "Компания OCTOPUS CINEMA представила Colori, позволяющий создавать интерактивные GPU-инструменты для обработки видео на основе текстовых промптов. Программа работает как самостоятельное приложение, интегрируется с Adobe Premiere и поддерживает macOS с Windows при цене подписки около 16 долларов в месяц.\n\n#ПО #Colori #видео",
   "orig": "OCTOPUS CINEMA Colori– a video tool, for building video tools",

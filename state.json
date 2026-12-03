@@ -306,7 +306,8 @@
   "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships": "2026-12-03T00:01:21.145751+00:00",
   "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -907,6 +908,17 @@
     "https://www.octopuscinema.com/colori#get-colori"
    ],
    "ts": "2026-12-03T03:45:56.381012+00:00"
+  },
+  {
+   "title": "Обновление ПО Sidus TC Sync v1.9.19 от Deity",
+   "text": "Компания Deity выпустила крупное обновление v1.9.19 для настольного приложения Sidus TC Sync, предназначенного для синхронизации материалов и построения таймлайна до начала работы в монтажных программах. Новая версия оптимизирует распознавание таймкода для файлов BWF и Sony, улучшает многодорожечную обработку звука и повышает совместимость экспорта с DaVinci Resolve и Final Cut Pro. Программа также получила расширенные настройки экспорта с пресетами для разрешения 6K, 8K и исправления ошибок воспроизведения.\n\n#ПО #Deity #звук",
+   "orig": "Deity Sidus TC Sync Desktop Software V1.9.19 Update",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SIDUS.jpg",
+   "source": "Newsshooter",
+   "tg_id": 99,
+   "url": "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update/",
+   "plink": null,
+   "ts": "2026-12-03T04:01:45.066917+00:00"
   }
  ],
  "fails": {},
@@ -1132,7 +1144,13 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "deitymic.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796269556.3809817
+ "last_post_ts": 1796270505.0669107
 }
