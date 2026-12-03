@@ -1,5 +1,20 @@
 [
  {
+  "title": "OCTOPUS CINEMA выпустила инструмент Colori для генерации видеоэффектов по текстовому запросу",
+  "text": "Компания OCTOPUS CINEMA представила Colori, позволяющий создавать интерактивные GPU-инструменты для обработки видео на основе текстовых промптов. Программа работает как самостоятельное приложение, интегрируется с Adobe Premiere и поддерживает macOS с Windows при цене подписки около 16 долларов в месяц.\n\n#ПО #Colori #видео",
+  "orig": "OCTOPUS CINEMA Colori– a video tool, for building video tools",
+  "source": "Newsshooter",
+  "ts": "2026-12-03T03:45:56.381012+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/COLORI.jpg",
+  "url": "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools/",
+  "plink": [
+   "Colori",
+   "https://www.octopuscinema.com/colori#get-colori"
+  ],
+  "tg_id": 98,
+  "slug": "2026-12-03-octopus-cinema-vypustila-instrument-colori-dlya-generatsii-videoeffekt-86a19"
+ },
+ {
   "title": "Вышло обновление firmware v12.00 для аудиорекордеров Sound Devices 8-Series",
   "text": "Компания Sound Devices выпустила обновление firmware v12.00 для линейки микшеров-рекордеров 8-Series. Новая версия добавляет функцию Mix Automation с поддержкой Wave Agent X v1.01, интеграцию с Viviana Cloud VC2, а также возможности автоматического копирования на USB, кастомные имена для Dante и USB-выходов и синхронизацию таймкода по USB с передатчиком Astral Mini Plus. Обновление уже доступно для моделей 833, 888 и Scorpio.\n\n#ПО #SoundDevices #звук",
   "orig": "Sound Devices 8-Series v12.00 Firmware Update",

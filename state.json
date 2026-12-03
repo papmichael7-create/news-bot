@@ -305,7 +305,8 @@
   "https://nofilmschool.com/rian-johnson-movie-budgets": "2026-12-03T00:01:21.145751+00:00",
   "https://nofilmschool.com/a-massive-list-of-winter-grants-labs-fellowships": "2026-12-03T00:01:21.145751+00:00",
   "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -892,6 +893,20 @@
     "https://www.sounddevices.com/8-series-v12-00/"
    ],
    "ts": "2026-12-03T03:11:14.603649+00:00"
+  },
+  {
+   "title": "OCTOPUS CINEMA выпустила инструмент Colori для генерации видеоэффектов по текстовому запросу",
+   "text": "Компания OCTOPUS CINEMA представила Colori, позволяющий создавать интерактивные GPU-инструменты для обработки видео на основе текстовых промптов. Программа работает как самостоятельное приложение, интегрируется с Adobe Premiere и поддерживает macOS с Windows при цене подписки около 16 долларов в месяц.\n\n#ПО #Colori #видео",
+   "orig": "OCTOPUS CINEMA Colori– a video tool, for building video tools",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/COLORI.jpg",
+   "source": "Newsshooter",
+   "tg_id": 98,
+   "url": "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools/",
+   "plink": [
+    "Colori",
+    "https://www.octopuscinema.com/colori#get-colori"
+   ],
+   "ts": "2026-12-03T03:45:56.381012+00:00"
   }
  ],
  "fails": {},
@@ -1111,7 +1126,13 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "octopuscinema.com": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796267474.6036396
+ "last_post_ts": 1796269556.3809817
 }
