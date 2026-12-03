@@ -336,7 +336,8 @@
   "https://www.cined.com/fujifilm-x-t6-upgrade-or-wait-and-david-finchers-ai-close-ups-focus-check-ep145": "2026-12-03T15:01:20.869662+00:00",
   "https://deitymic.com/blog/away-days-adds-deity-to-their-kit": "2026-12-03T15:01:20.869662+00:00",
   "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution": "2026-12-03T15:01:20.869662+00:00",
-  "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2": "2026-12-03T15:01:20.869662+00:00"
+  "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2": "2026-12-03T15:01:20.869662+00:00",
+  "https://www.provideocoalition.com/nyc-open-for-production-filmmaker-fund": "2026-12-03T15:01:20.869662+00:00"
  },
  "posted": [
   {
@@ -1038,6 +1039,17 @@
     "https://www.hollyland.com/product/solidcom-se-2"
    ],
    "ts": "2026-12-03T16:04:32.988300+00:00"
+  },
+  {
+   "title": "В Нью-Йорке запустят фонд поддержки независимых кинорежиссеров на три миллиона долларов",
+   "text": "Власти Нью-Йорка анонсировали инициативу Open for Production, в рамках которой в 2027 году заработает фонд Made in NY Filmmaker Fund в размере три миллиона долларов для помощи независимым и начинающим авторам. Программа также включает упрощение процедуры получения разрешений на съемки, создание интерактивной базы локаций и проведение недели кинопоказов. В третьем квартале объем производства в штате достиг 1,6 миллиарда долларов, увеличившись за год на 87 процентов.\n\n#индустрия #кино",
+   "orig": "NYC Announces $3 Million Fund for Independent Filmmakers",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a23c5b-1024x572.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 111,
+   "url": "https://www.provideocoalition.com/nyc-open-for-production-filmmaker-fund/",
+   "plink": null,
+   "ts": "2026-12-03T17:11:54.049538+00:00"
   }
  ],
  "fails": {},
@@ -1092,7 +1104,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 9,
+   "n": 10,
    "src": [
     "ProVideo Coalition"
    ]
@@ -1304,7 +1316,7 @@
    ]
   }
  },
- "last_post_ts": 1796313872.9882903,
+ "last_post_ts": 1796317914.0495298,
  "nav_tg": 106,
  "nav_vk": 97
 }
