@@ -1,5 +1,20 @@
 [
  {
+  "title": "Новая прошивка для монитора PortKeys LH7C с поддержкой Sony и Fujifilm",
+  "text": "Компания PortKeys выпустила обновление прошивки для накамерного монитора PortKeys LH7C. Новая версия добавляет поддержку управления по USB Type-C для камер Sony a7R VI и Fujifilm X-H2S, а также устраняет проблемы со звуком по HDMI OUT и оптимизирует отображение уровня заряда батареи монитора.\n\n#ПО #PortKeys #видео",
+  "orig": "PortKeys LH7C Firmware Update",
+  "source": "Newsshooter",
+  "ts": "2026-12-03T04:27:16.794111+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/PortKeys.jpg",
+  "url": "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update/",
+  "plink": [
+   "PortKeys LH7C",
+   "https://www.portkeys.com/download-category/lh7c-firmware/"
+  ],
+  "tg_id": 100,
+  "slug": "2026-12-03-novaya-proshivka-dlya-monitora-portkeys-lh7c-s-podderzhkoy-sony-i-fuji-643af"
+ },
+ {
   "title": "Обновление ПО Sidus TC Sync v1.9.19 от Deity",
   "text": "Компания Deity выпустила крупное обновление v1.9.19 для настольного приложения Sidus TC Sync, предназначенного для синхронизации материалов и построения таймлайна до начала работы в монтажных программах. Новая версия оптимизирует распознавание таймкода для файлов BWF и Sony, улучшает многодорожечную обработку звука и повышает совместимость экспорта с DaVinci Resolve и Final Cut Pro. Программа также получила расширенные настройки экспорта с пресетами для разрешения 6K, 8K и исправления ошибок воспроизведения.\n\n#ПО #Deity #звук",
   "orig": "Deity Sidus TC Sync Desktop Software V1.9.19 Update",

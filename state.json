@@ -307,7 +307,8 @@
   "https://www.diyphotography.net/esas-gaia-reveals-the-most-detailed-map-of-the-milky-way": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/sound-devices-8-series-v12-00-firmware-update": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/octopus-cinema-colori-a-video-tool-for-building-video-tools": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00",
+  "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update": "2026-12-03T03:01:49.567705+00:00"
  },
  "posted": [
   {
@@ -919,6 +920,20 @@
    "url": "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update/",
    "plink": null,
    "ts": "2026-12-03T04:01:45.066917+00:00"
+  },
+  {
+   "title": "Новая прошивка для монитора PortKeys LH7C с поддержкой Sony и Fujifilm",
+   "text": "Компания PortKeys выпустила обновление прошивки для накамерного монитора PortKeys LH7C. Новая версия добавляет поддержку управления по USB Type-C для камер Sony a7R VI и Fujifilm X-H2S, а также устраняет проблемы со звуком по HDMI OUT и оптимизирует отображение уровня заряда батареи монитора.\n\n#ПО #PortKeys #видео",
+   "orig": "PortKeys LH7C Firmware Update",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/PortKeys.jpg",
+   "source": "Newsshooter",
+   "tg_id": 100,
+   "url": "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update/",
+   "plink": [
+    "PortKeys LH7C",
+    "https://www.portkeys.com/download-category/lh7c-firmware/"
+   ],
+   "ts": "2026-12-03T04:27:16.794111+00:00"
   }
  ],
  "fails": {},
@@ -1150,7 +1165,13 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "portkeys.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796270505.0669107
+ "last_post_ts": 1796272036.7941008
 }
