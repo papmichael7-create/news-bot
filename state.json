@@ -320,7 +320,8 @@
   "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom": "2026-12-03T06:01:36.722113+00:00",
   "https://www.newsshooter.com/2026/12/02/save-800-usd-on-the-antigravity-a1-8k-360-drone-infinity-bundle": "2026-12-03T09:01:27.504645+00:00",
   "https://www.newsshooter.com/2026/12/02/save-400-usd-on-the-smallrig-md5991-36-video-production-camera-cart-lite-2": "2026-12-03T09:01:27.504645+00:00",
-  "https://www.diyphotography.net/nikon-z70-aps-c-camera": "2026-12-03T09:01:27.504645+00:00"
+  "https://www.diyphotography.net/nikon-z70-aps-c-camera": "2026-12-03T09:01:27.504645+00:00",
+  "https://deitymic.com/blog/powering-the-set-without-the-wait": "2026-12-03T09:01:27.504645+00:00"
  },
  "posted": [
   {
@@ -996,6 +997,17 @@
    "url": "https://petapixel.com/2026/12/02/nikon-is-developing-a-nikkor-z-dx-8-16mm-f-2-8-lens-its-widest-ever-aps-c-zoom/",
    "plink": null,
    "ts": "2026-12-03T07:54:39.920427+00:00"
+  },
+  {
+   "title": "Опыт применения аккумуляторов и распределителя питания DEITY на съемочной площадке",
+   "text": "Египетский специалист по работе на площадке Mohamed Ali поделился опытом использования аккумуляторов DEITY и распределителя питания SPD-1. По его словам, независимое автономное питание позволило съемочной группе избавиться от зависимости от нестабильной стационарной электросети и отказаться от использования небольших генераторов. Такое решение сократило время на подготовку смен и повысило общую эффективность съемочного процесса в сложных условиях.\n\n#аккумуляторы #DEITY #кино",
+   "orig": "Powering the Set, Without the Wait",
+   "image": null,
+   "source": "Deity Microphones",
+   "tg_id": 105,
+   "url": "https://deitymic.com/blog/powering-the-set-without-the-wait/",
+   "plink": null,
+   "ts": "2026-12-03T10:37:53.495237+00:00"
   }
  ],
  "fails": {},
@@ -1238,5 +1250,5 @@
    ]
   }
  },
- "last_post_ts": 1796284479.920419
+ "last_post_ts": 1796294273.495228
 }
