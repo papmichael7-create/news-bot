@@ -310,7 +310,12 @@
   "https://www.newsshooter.com/2026/12/02/deity-sidus-tc-sync-desktop-software-v1-9-19-update": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/portkeys-lh7c-firmware-update": "2026-12-03T03:01:49.567705+00:00",
   "https://www.newsshooter.com/2026/12/02/smallrig-multifunctional-instant-transfer-card-case": "2026-12-03T03:01:49.567705+00:00",
-  "https://www.newsshooter.com/2026/12/02/grip-film-headrest-car-clamp": "2026-12-03T03:01:49.567705+00:00"
+  "https://www.newsshooter.com/2026/12/02/grip-film-headrest-car-clamp": "2026-12-03T03:01:49.567705+00:00",
+  "https://petapixel.com/2026/12/02/the-nikon-z70-brings-high-resolution-and-high-speed-to-aps-c-photographers": "2026-12-03T06:01:36.722113+00:00",
+  "https://www.dpreview.com/news/nikon-8-16mm-f2p8-dx-development-announcement": "2026-12-03T06:01:36.722113+00:00",
+  "https://www.dpreview.com/reviews/nikon-z70-review-the-aps-c-flagship-dx-fans-have-waited-for": "2026-12-03T06:01:36.722113+00:00",
+  "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera": "2026-12-03T06:01:36.722113+00:00",
+  "https://www.newsshooter.com/2026/12/02/smallrig-accessories-for-the-nikon-z70": "2026-12-03T06:01:36.722113+00:00"
  },
  "posted": [
   {
@@ -965,10 +970,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1,
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W48",
