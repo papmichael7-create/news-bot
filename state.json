@@ -395,7 +395,8 @@
   "https://nofilmschool.com/dji-osmo-pocket-4-action-cam": "2026-12-04T21:01:33.791066+00:00",
   "https://nofilmschool.com/2026-movie-bingo-card": "2026-12-04T21:01:33.791066+00:00",
   "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026": "2026-12-04T21:01:33.791066+00:00",
-  "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator": "2026-12-04T21:01:33.791066+00:00"
+  "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/henry-quilici-bridged": "2026-12-04T21:01:33.791066+00:00"
  },
  "posted": [
   {
@@ -1251,6 +1252,17 @@
    "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
    "plink": null,
    "ts": "2026-12-04T22:12:26.591492+00:00"
+  },
+  {
+   "title": "Как создавался независимый фильм Bridged за 17 съемочных дней",
+   "text": "Режиссер поделился опытом производства своего дебютного полнометражного фильма Bridged, снятого всего за 17 смен в заброшенном больничном комплексе в Ньюнане, штат Джорджия. Для работы над картиной съемочная группа использовала детальный предпродакшн со сторибордами всех сцен и локацию, объединившую сразу несколько необходимых интерьеров. В настоящее время лента уже вышла на стриминговых платформах Apple TV, Amazon Prime Video и Fandango.\n\n#опыт #фильм #кино",
+   "orig": "I Found a 35-Year-Old Manuscript in My Garage. I Had 17 Days to Turn It Into My First Feature Film",
+   "image": "https://nofilmschool.com/media-library/neal-mcdonough-in-bridged.png?id=68812487&width=980",
+   "source": "No Film School",
+   "tg_id": 131,
+   "url": "https://nofilmschool.com/henry-quilici-bridged",
+   "plink": null,
+   "ts": "2026-12-04T22:54:33.859959+00:00"
   }
  ],
  "fails": {},
@@ -1574,7 +1586,7 @@
    ]
   }
  },
- "last_post_ts": 1796422346.5914829,
+ "last_post_ts": 1796424873.8599503,
  "nav_tg": 106,
  "nav_vk": 97
 }
