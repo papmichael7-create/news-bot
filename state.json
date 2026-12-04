@@ -380,7 +380,8 @@
   "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens": "2026-12-04T15:01:19.363344+00:00",
   "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs": "2026-12-04T18:01:20.039770+00:00",
   "https://nofilmschool.com/michael-caine-quiet-american-oscar": "2026-12-04T18:01:20.039770+00:00",
-  "https://www.diyphotography.net/tecno-single-camera-panoramic-system": "2026-12-04T18:01:20.039770+00:00"
+  "https://www.diyphotography.net/tecno-single-camera-panoramic-system": "2026-12-04T18:01:20.039770+00:00",
+  "https://www.diyphotography.net/lomography-new-kino-black-white-films": "2026-12-04T18:01:20.039770+00:00"
  },
  "posted": [
   {
@@ -1196,6 +1197,20 @@
    "url": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens/",
    "plink": null,
    "ts": "2026-12-04T16:43:11.107900+00:00"
+  },
+  {
+   "title": "Lomography пополнила линейку пленки двумя новыми монохромными вариантами",
+   "text": "Компания Lomography выпустила две новые 35мм черно-белые пленки, созданные на основе немецких киноэмульсий. Новинки Mirage Kino B&W ISO 12 и München Kino B&W ISO 400 уже доступны в официальном интернет-магазине производителя. Первая пленка отличается низкой светочувствительностью ISO 12, высоким контрастом и мелким зерном, а вторая имеет чувствительность ISO 400 и более мягкие тона.\n\n#камеры #Lomography #фото",
+   "orig": "Lomography’s New Films Bring German Cinema Looks to 35mm Photography",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/640x491x2.jpg",
+   "source": "DIY Photography",
+   "tg_id": 127,
+   "url": "https://www.diyphotography.net/lomography-new-kino-black-white-films/",
+   "plink": [
+    "Mirage Kino B&W ISO 12",
+    "https://shop.lomography.com/hk_en/mirage-kino-b-w-35-mm-iso-12"
+   ],
+   "ts": "2026-12-04T18:22:40.891269+00:00"
   }
  ],
  "fails": {},
@@ -1503,9 +1518,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "shop.lomography.com": {
+   "n": 2,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1796402591.1078904,
+ "last_post_ts": 1796408560.8912542,
  "nav_tg": 106,
  "nav_vk": 97
 }
