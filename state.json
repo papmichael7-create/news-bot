@@ -367,7 +367,8 @@
   "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit": "2026-12-04T09:01:19.330072+00:00",
   "https://www.cined.com/adobe-film-tv-fund-names-first-10-filmmakers-1-million-in-direct-grants-and-new-advisory-board": "2026-12-04T12:01:23.719426+00:00",
   "https://www.cined.com/nisi-jetmag-pro-matte-box-released-140g-clamp-on-carbon-fiber-flag-magnetic-filters": "2026-12-04T12:01:23.719426+00:00",
-  "https://www.provideocoalition.com/nikon-z70-the-return-of-nikons-professional-aps-c-camera": "2026-12-04T12:01:23.719426+00:00"
+  "https://www.provideocoalition.com/nikon-z70-the-return-of-nikons-professional-aps-c-camera": "2026-12-04T12:01:23.719426+00:00",
+  "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger": "2026-12-04T12:01:23.719426+00:00"
  },
  "posted": [
   {
@@ -1150,6 +1151,17 @@
    "url": "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit/",
    "plink": null,
    "ts": "2026-12-04T11:01:42.717756+00:00"
+  },
+  {
+   "title": "Хоакин Бака-Асай снял криминальную драму Бумажный тигр на пленку",
+   "text": "Оператор Хоакин Бака-Асай и режиссер Джеймс Грей воссоединились на съемках криминальной драмы Бумажный тигр, отказавшись от цифровых камер в пользу кинопленки. Авторы использовали винтажную оптику, включая объективы Bausch and Lomb Super Baltars и зумы Cooke, а также исключительно исторические световые приборы 1986 года без применения современных LED-источников. Изображение намеренно недоэкспонировали на один стоп для достижения зернистой текстуры и мягких теней при чистом фотохимическом процессе.\n\n#опыт #фильм #кино",
+   "orig": "Joaquin Baca-Asay / Paper Tiger",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/paper-tiger.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 123,
+   "url": "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger/",
+   "plink": null,
+   "ts": "2026-12-04T12:03:50.932797+00:00"
   }
  ],
  "fails": {},
@@ -1441,7 +1453,7 @@
    ]
   }
  },
- "last_post_ts": 1796382102.7177439,
+ "last_post_ts": 1796385830.9327872,
  "nav_tg": 106,
  "nav_vk": 97
 }
