@@ -369,7 +369,8 @@
   "https://www.cined.com/nisi-jetmag-pro-matte-box-released-140g-clamp-on-carbon-fiber-flag-magnetic-filters": "2026-12-04T12:01:23.719426+00:00",
   "https://www.provideocoalition.com/nikon-z70-the-return-of-nikons-professional-aps-c-camera": "2026-12-04T12:01:23.719426+00:00",
   "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger": "2026-12-04T12:01:23.719426+00:00",
-  "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera": "2026-12-04T12:01:23.719426+00:00"
+  "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera": "2026-12-04T12:01:23.719426+00:00",
+  "https://www.cined.com/cvp-cine-broadcast-the-convergence-london-cinema-cameras-live-production": "2026-12-04T12:01:23.719426+00:00"
  },
  "posted": [
   {
@@ -1177,6 +1178,17 @@
     "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35"
    ],
    "ts": "2026-12-04T13:12:37.737563+00:00"
+  },
+  {
+   "title": "CVP проводит бесплатное мероприятие о кинокамерах в телетрансляциях",
+   "text": "Компания CVP анонсировала практическое мероприятие Cine Broadcast – The Convergence, посвященное использованию кинокамер в прямых эфирах. Событие пройдет с 7 по 11 декабря 2026 года в Лондоне в CVP Fitzrovia при участии производителей RED, ARRI, Blackmagic Design, Sony и Canon. Посещение бесплатное по предварительной регистрации.\n\n#выставки #CVP #видео",
+   "orig": "CVP Cine Broadcast – The Convergence: Free London Event on Cinema Cameras in Live Production, December 7–11",
+   "image": "https://www.cined.com/content/uploads/2026/12/cvp-cine-broadcast-convergence-arri-alexa-35-live-eurovision-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 125,
+   "url": "https://www.cined.com/cvp-cine-broadcast-the-convergence-london-cinema-cameras-live-production/",
+   "plink": null,
+   "ts": "2026-12-04T13:49:59.723474+00:00"
   }
  ],
  "fails": {},
@@ -1225,7 +1237,7 @@
    ]
   },
   "mzed.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "CineD"
    ]
@@ -1255,7 +1267,7 @@
    ]
   },
   "cvp.com": {
-   "n": 4,
+   "n": 6,
    "src": [
     "CineD"
    ]
@@ -1486,7 +1498,7 @@
    ]
   }
  },
- "last_post_ts": 1796389957.737553,
+ "last_post_ts": 1796392199.7234654,
  "nav_tg": 106,
  "nav_vk": 97
 }
