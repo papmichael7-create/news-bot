@@ -382,16 +382,20 @@
   "https://nofilmschool.com/michael-caine-quiet-american-oscar": "2026-12-04T18:01:20.039770+00:00",
   "https://www.diyphotography.net/tecno-single-camera-panoramic-system": "2026-12-04T18:01:20.039770+00:00",
   "https://www.diyphotography.net/lomography-new-kino-black-white-films": "2026-12-04T18:01:20.039770+00:00",
-  "https://nofilmschool.com/production-designer-neil-patel": "2026-12-04T18:01:20.039770+00:00"
+  "https://nofilmschool.com/production-designer-neil-patel": "2026-12-04T18:01:20.039770+00:00",
+  "https://nofilmschool.com/hollyland-solidcom-se-2-wireless-intercom-system": "2026-12-04T21:01:33.791066+00:00",
+  "https://www.diyphotography.net/leica-q3-43-goes-monochrome": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/nikon-nikkor-z-dx-16-50mm-f-2-8-vr-lens-2678620352": "2026-12-04T21:01:33.791066+00:00",
+  "https://www.dpreview.com/news/ricoh-has-a-warning-for-anyone-looking-to-hack-its-cameras": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/nisi-jetmag-pro-matte-box-kit": "2026-12-04T21:01:33.791066+00:00",
+  "https://www.diyphotography.net/tulsa-gets-the-first-faa-accepted-citywide-drone-safety-system-in-the-us": "2026-12-04T21:01:33.791066+00:00",
+  "https://www.dpreview.com/news/2026-awards-best-compact-honorable-mention": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/chris-columbus-movies": "2026-12-04T21:01:33.791066+00:00",
+  "https://www.dpreview.com/articles/we-answered-reddits-fujifilm-x-t6-questions-on-autofocus-buffer-depth-and-upgrading": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/dji-osmo-pocket-4-action-cam": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/2026-movie-bingo-card": "2026-12-04T21:01:33.791066+00:00"
  },
  "posted": [
-  {
-   "title": "На аукционе Leitz выставлен редкий комплект анаморфотной оптики Lomo",
-   "text": "На предстоящих торгах Leitz Photographica Auction будет выставлен винтажный комплект из четырех анаморфотных объективов Lomo в PL-креплении и зума 25-250mm. Оценочная стоимость этого набора 1970-х годов выпуска составляет от 20 000 до 24 000 евро.\n\n#оптика",
-   "orig": "Leitz Photographica Auction 49 – 220° Fisheye-Nikkor 6mm, One-Off Leica BOX Prototype and Lomo Anamorphics",
-   "source": "CineD",
-   "ts": "2026-11-27T18:01:36.596727+00:00"
-  },
   {
    "title": "Анонсирован новый экспонометр Sekonic L-878D-U с поддержкой EL Zone System",
    "text": "Компания Sekonic представила новый экспонометр Sekonic L-878D-U для работы с естественным и искусственным освещением. Устройство оснащено 2.7-дюймовым цветным сенсорным экраном, поддерживает беспроводную синхронизацию вспышек и систему экспозиции EL Zone System. Прибор позволяет измерять освещенность в диапазоне от 0.1 до 2 000 000 люкс.\n\n#аксессуары",
@@ -1227,7 +1231,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W48",
