@@ -354,7 +354,8 @@
   "https://petapixel.com/2026/12/03/the-leica-q3-43-monochrom-has-a-black-and-white-60mp-sensor-and-43mm-f-2-lens": "2026-12-03T21:01:37.919070+00:00",
   "https://www.dpreview.com/articles/how-this-photographer-shoots-italys-romanesque-churches": "2026-12-03T21:01:37.919070+00:00",
   "https://nofilmschool.com/owc-thunderbay-dual-2-bay-thunderbolt-5-raid": "2026-12-03T21:01:37.919070+00:00",
-  "https://petapixel.com/2026/12/03/the-petapixel-awards-nominees-the-top-photo-gear-of-2026": "2026-12-04T00:01:17.162915+00:00"
+  "https://petapixel.com/2026/12/03/the-petapixel-awards-nominees-the-top-photo-gear-of-2026": "2026-12-04T00:01:17.162915+00:00",
+  "https://www.newsshooter.com/2026/12/03/sony-x-ocn-workflow-guide": "2026-12-04T00:01:17.162915+00:00"
  },
  "posted": [
   {
@@ -1111,6 +1112,17 @@
    "url": "https://nofilmschool.com/owc-thunderbay-dual-2-bay-thunderbolt-5-raid",
    "plink": null,
    "ts": "2026-12-03T23:14:01.359035+00:00"
+  },
+  {
+   "title": "Sony опубликовала руководство по работе с форматом X-OCN",
+   "text": "Компания Sony выпустила подробный видеогид по использованию 16-битного формата записи X-OCN с участием Алистера Чепмена, включая особенности его вариантов LT, C1 и C2. В материале рассматриваются рабочие процессы при монтаже и цветокоррекции в DaVinci Resolve с использованием ACES и настроек Camera Raw. Документ также описывает технические преимущества формата и требования к скорости носителей при внутренней записи.\n\n#ПО #Sony #видео",
+   "orig": "Sony X-OCN Workflow Guide",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/X-OCN.jpg",
+   "source": "Newsshooter",
+   "tg_id": 118,
+   "url": "https://www.newsshooter.com/2026/12/03/sony-x-ocn-workflow-guide/",
+   "plink": null,
+   "ts": "2026-12-04T00:29:13.356524+00:00"
   }
  ],
  "fails": {},
@@ -1213,10 +1225,11 @@
    ]
   },
   "pro.sony": {
-   "n": 5,
+   "n": 7,
    "src": [
     "ProVideo Coalition",
-    "CineD"
+    "CineD",
+    "Newsshooter"
    ]
   },
   "cookeoptics.com": {
@@ -1389,7 +1402,7 @@
    ]
   }
  },
- "last_post_ts": 1796339641.3590257,
+ "last_post_ts": 1796344153.3565164,
  "nav_tg": 106,
  "nav_vk": 97
 }
