@@ -363,7 +363,8 @@
   "https://www.newsshooter.com/2026/12/03/tilta-nucleus-m-to-nucleus-m-ii-ultimate-kit-trade-in-deal": "2026-12-04T03:01:21.906100+00:00",
   "https://www.newsshooter.com/2026/12/03/portabrace-slinger-style-carrying-case-for-camera-lenses-accessories-on-sale-for-90-97-usd": "2026-12-04T09:01:19.330072+00:00",
   "https://www.newsshooter.com/2026/12/03/ifootage-anglerfish-sl1-200bna-bi-color-led-monolight": "2026-12-04T09:01:19.330072+00:00",
-  "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app": "2026-12-04T09:01:19.330072+00:00"
+  "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app": "2026-12-04T09:01:19.330072+00:00",
+  "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit": "2026-12-04T09:01:19.330072+00:00"
  },
  "posted": [
   {
@@ -1149,6 +1150,17 @@
    "url": "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app/",
    "plink": null,
    "ts": "2026-12-04T09:07:11.652172+00:00"
+  },
+  {
+   "title": "Представлен комплект для пространственной звукозаписи Shure MV360 Spatial Audio Microphone Kit",
+   "text": "Компания Shure выпустила комплект Shure MV360 Spatial Audio Microphone Kit для записи моно, стерео, бинаурального звука и полного пространственного аудио 360 градусов на смартфоны и компьютеры через USB-C. Устройство поддерживает автотрекинг для интервью, настройку виртуальных микрофонов после записи через фирменный плагин и поставляется с полным набором аксессуаров. Новинка уже доступна по цене 349 долларов США.\n\n#звук #Shure",
+   "orig": "Shure MV360 Spatial Audio Microphone Kit",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Shure.jpg",
+   "source": "Newsshooter",
+   "tg_id": 122,
+   "url": "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit/",
+   "plink": null,
+   "ts": "2026-12-04T11:01:42.717756+00:00"
   }
  ],
  "fails": {},
@@ -1440,7 +1452,7 @@
    ]
   }
  },
- "last_post_ts": 1796375231.6521626,
+ "last_post_ts": 1796382102.7177439,
  "nav_tg": 106,
  "nav_vk": 97
 }
