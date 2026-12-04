@@ -381,7 +381,8 @@
   "https://nofilmschool.com/the-good-the-bad-and-the-ugly-spurs": "2026-12-04T18:01:20.039770+00:00",
   "https://nofilmschool.com/michael-caine-quiet-american-oscar": "2026-12-04T18:01:20.039770+00:00",
   "https://www.diyphotography.net/tecno-single-camera-panoramic-system": "2026-12-04T18:01:20.039770+00:00",
-  "https://www.diyphotography.net/lomography-new-kino-black-white-films": "2026-12-04T18:01:20.039770+00:00"
+  "https://www.diyphotography.net/lomography-new-kino-black-white-films": "2026-12-04T18:01:20.039770+00:00",
+  "https://nofilmschool.com/production-designer-neil-patel": "2026-12-04T18:01:20.039770+00:00"
  },
  "posted": [
   {
@@ -1211,6 +1212,17 @@
     "https://shop.lomography.com/hk_en/mirage-kino-b-w-35-mm-iso-12"
    ],
    "ts": "2026-12-04T18:22:40.891269+00:00"
+  },
+  {
+   "title": "Художник-постановщик Нил Патель рассказал о работе над фильмом о Херши",
+   "text": "В новом интервью художник-постановщик Нил Патель поделился опытом воссоздания исторической атмосферы Пенсильвании и конвейеров для производства шоколада. Он также рассказал о работе над экранизацией произведения Джумпы Лахири Unaccustomed Earth для Netflix, которая выходит 17 декабря.\n\n#опыт #фильм #кино",
+   "orig": "How Production Designer Neil Patel Built Milton Hershey’s World From Scratch",
+   "image": "https://nofilmschool.com/media-library/production-designer-neil-patel.png?id=68823730&width=980",
+   "source": "No Film School",
+   "tg_id": 128,
+   "url": "https://nofilmschool.com/production-designer-neil-patel",
+   "plink": null,
+   "ts": "2026-12-04T20:16:12.757742+00:00"
   }
  ],
  "fails": {},
@@ -1526,7 +1538,7 @@
    ]
   }
  },
- "last_post_ts": 1796408560.8912542,
+ "last_post_ts": 1796415372.7577295,
  "nav_tg": 106,
  "nav_vk": 97
 }
