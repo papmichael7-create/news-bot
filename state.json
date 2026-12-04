@@ -376,7 +376,8 @@
   "https://petapixel.com/2026/12/04/godox-launches-90-it32r-round-head-mini-flash-with-modular-camera-compatibility": "2026-12-04T15:01:19.363344+00:00",
   "https://www.dpreview.com/videos/everything-you-need-to-know-about-the-fujifilm-x-t6-in-around-6-minutes": "2026-12-04T15:01:19.363344+00:00",
   "https://www.diyphotography.net/godox-p100-review": "2026-12-04T15:01:19.363344+00:00",
-  "https://petapixel.com/2026/12/04/smallrig-launches-new-cages-grips-and-accessories-for-the-fujifilm-x-t6-and-nikon-z70": "2026-12-04T15:01:19.363344+00:00"
+  "https://petapixel.com/2026/12/04/smallrig-launches-new-cages-grips-and-accessories-for-the-fujifilm-x-t6-and-nikon-z70": "2026-12-04T15:01:19.363344+00:00",
+  "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens": "2026-12-04T15:01:19.363344+00:00"
  },
  "posted": [
   {
@@ -1188,6 +1189,17 @@
    "url": "https://www.cined.com/cvp-cine-broadcast-the-convergence-london-cinema-cameras-live-production/",
    "plink": null,
    "ts": "2026-12-04T13:49:59.723474+00:00"
+  },
+  {
+   "title": "Объявлен победитель премии DPReview Awards 2026 в категории зум-объективов",
+   "text": "Издание DPReview назвало объектив Sigma 50-120mm F2.8 лучшим зум-объективом 2026 года. Модель разработана для работы с камерами формата APS-C и предлагает компактные габариты при доступной цене. Розничная стоимость устройства составляет 799 долларов США.\n\n#оптика #Sigma #съемка",
+   "orig": "2026 DPReview Awards: Sigma 50-120mm F2.8 OS DC wins Best Zoom Lens",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-BEST-ZOOM-LENS-WINNER.jpg",
+   "source": "DPReview",
+   "tg_id": 126,
+   "url": "https://www.dpreview.com/news/2026-dpreview-awards-sigma-50-120mm-f2-8-os-dc-wins-best-zoom-lens/",
+   "plink": null,
+   "ts": "2026-12-04T16:43:11.107900+00:00"
   }
  ],
  "fails": {},
@@ -1395,7 +1407,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 10,
+   "n": 14,
    "src": [
     "DPReview"
    ]
@@ -1497,7 +1509,7 @@
    ]
   }
  },
- "last_post_ts": 1796392199.7234654,
+ "last_post_ts": 1796402591.1078904,
  "nav_tg": 106,
  "nav_vk": 97
 }
