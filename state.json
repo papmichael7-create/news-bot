@@ -368,7 +368,8 @@
   "https://www.cined.com/adobe-film-tv-fund-names-first-10-filmmakers-1-million-in-direct-grants-and-new-advisory-board": "2026-12-04T12:01:23.719426+00:00",
   "https://www.cined.com/nisi-jetmag-pro-matte-box-released-140g-clamp-on-carbon-fiber-flag-magnetic-filters": "2026-12-04T12:01:23.719426+00:00",
   "https://www.provideocoalition.com/nikon-z70-the-return-of-nikons-professional-aps-c-camera": "2026-12-04T12:01:23.719426+00:00",
-  "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger": "2026-12-04T12:01:23.719426+00:00"
+  "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger": "2026-12-04T12:01:23.719426+00:00",
+  "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera": "2026-12-04T12:01:23.719426+00:00"
  },
  "posted": [
   {
@@ -1162,6 +1163,20 @@
    "url": "https://britishcinematographer.co.uk/joaquin-baca-asay-paper-tiger/",
    "plink": null,
    "ts": "2026-12-04T12:03:50.932797+00:00"
+  },
+  {
+   "title": "Как оператор Дэвид Болен снимал фильм Primetime на ARRI ALEXA 35",
+   "text": "Оператор Дэвид Болен снял фильм Primetime на ARRI ALEXA 35 при ISO 6400 для добавления максимального количества шума и текстуры. Изображение с цифровой камеры также было напечатано на 16mm пленку Kodak в Cinelab в Лондоне для создания референса цветокоррекции. В производстве использовали и другие камеры, включая скрытые Panasonic DVX100 и трубчатую Sony DXC-M2 образца 1982 года, а также крошечную медицинскую камеру.\n\n#опыт #фильм #кино",
+   "orig": "How “Primetime” Was Shot – ALEXA 35 at ISO 6400, a 16mm Print, DV Hidden Cameras and a 1982 Tube Camera",
+   "image": "https://www.cined.com/content/uploads/2026/11/primetime-a24-robert-pattinson-chris-hansen-close-up-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 124,
+   "url": "https://www.cined.com/how-primetime-was-shot-alexa-35-at-iso-6400-a-16mm-print-dv-hidden-cameras-and-a-1982-tube-camera/",
+   "plink": [
+    "ARRI ALEXA 35",
+    "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35"
+   ],
+   "ts": "2026-12-04T13:12:37.737563+00:00"
   }
  ],
  "fails": {},
@@ -1210,7 +1225,7 @@
    ]
   },
   "mzed.com": {
-   "n": 3,
+   "n": 4,
    "src": [
     "CineD"
    ]
@@ -1451,9 +1466,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "theasc.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "keslowcamera.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "arri.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796385830.9327872,
+ "last_post_ts": 1796389957.737553,
  "nav_tg": 106,
  "nav_vk": 97
 }
