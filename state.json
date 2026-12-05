@@ -400,7 +400,8 @@
   "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion": "2026-12-05T00:01:23.525935+00:00",
   "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format": "2026-12-05T00:01:23.525935+00:00",
   "https://www.diyphotography.net/six-telescopes-photograph-the-cigar-galaxy-m82-in-different-lights": "2026-12-05T03:01:33.848892+00:00",
-  "https://www.newsshooter.com/2026/12/04/hedge-canopy": "2026-12-05T03:01:33.848892+00:00"
+  "https://www.newsshooter.com/2026/12/04/hedge-canopy": "2026-12-05T03:01:33.848892+00:00",
+  "https://www.newsshooter.com/2026/12/04/arma-cine-arri-cforce-motor-bottoms-with-double-dovetails": "2026-12-05T03:01:33.848892+00:00"
  },
  "posted": [
   {
@@ -1285,6 +1286,20 @@
     "https://hedge.co/products/canopy"
    ],
    "ts": "2026-12-05T03:11:41.150830+00:00"
+  },
+  {
+   "title": "Новые основания ARMA CINE с двойными «ласточкиными хвостами» для моторов ARRI cForce",
+   "text": "Компания ARMA CINE выпустила сменные основания для моторов ARRI cForce Mini и cForce Mini RF с двойными креплениями типа «ласточкин хвост» для вариативности сборки рига. Базовая стоимость модели cForce Mini Motor, Dovetail Motor Base составляет 72 фунта стерлингов, а версия для радиомотора стоит 75 фунтов стерлингов. Доступна кастомизация с выбором цвета анодирования и нанесением гравировки за дополнительную плату.\n\n#аксессуары #ARMA #кино",
+   "orig": "ARMA CINE ARRI cForce motor bottoms with double dovetails",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-9.48.53-AM.png",
+   "source": "Newsshooter",
+   "tg_id": 134,
+   "url": "https://www.newsshooter.com/2026/12/04/arma-cine-arri-cforce-motor-bottoms-with-double-dovetails/",
+   "plink": [
+    "cForce Mini Motor, Dovetail Motor Base",
+    "https://www.armacine.com/shop"
+   ],
+   "ts": "2026-12-05T04:49:54.608954+00:00"
   }
  ],
  "fails": {},
@@ -1616,9 +1631,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "armacine.com": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796440301.150818,
+ "last_post_ts": 1796446194.6089423,
  "nav_tg": 106,
  "nav_vk": 97
 }
