@@ -397,7 +397,8 @@
   "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026": "2026-12-04T21:01:33.791066+00:00",
   "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator": "2026-12-04T21:01:33.791066+00:00",
   "https://nofilmschool.com/henry-quilici-bridged": "2026-12-04T21:01:33.791066+00:00",
-  "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion": "2026-12-05T00:01:23.525935+00:00"
+  "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion": "2026-12-05T00:01:23.525935+00:00",
+  "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format": "2026-12-05T00:01:23.525935+00:00"
  },
  "posted": [
   {
@@ -1257,6 +1258,17 @@
    "url": "https://nofilmschool.com/henry-quilici-bridged",
    "plink": null,
    "ts": "2026-12-04T22:54:33.859959+00:00"
+  },
+  {
+   "title": "Fujifilm намекает на разработку камеры GFX с разрешением 180 мегапикселей",
+   "text": "Компания Fujifilm во время презентации в Париже показала силуэт новой среднеформатной камеры серии GFX и изображение сенсора формата 4:3 с указанием разрешения 180MP. Новый сенсор потребует использования пикселей размером 2.84 мкм при сохранении стандартного для линейки размера 44x33 мм. Дата выхода и стоимость устройства пока не раскрываются.\n\n#камеры #Fujifilm #фото",
+   "orig": "Fujifilm hints at 180MP for GFX medium format",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_180MP_X-Summit_2026_screengrab.png",
+   "source": "DPReview",
+   "tg_id": 132,
+   "url": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
+   "plink": null,
+   "ts": "2026-12-05T01:46:37.318252+00:00"
   }
  ],
  "fails": {},
@@ -1464,7 +1476,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 14,
+   "n": 16,
    "src": [
     "DPReview"
    ]
@@ -1578,7 +1590,7 @@
    ]
   }
  },
- "last_post_ts": 1796424873.8599503,
+ "last_post_ts": 1796435197.318244,
  "nav_tg": 106,
  "nav_vk": 97
 }
