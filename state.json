@@ -411,7 +411,8 @@
   "https://www.cined.com/awards-season-2026-27-for-cinematographers-every-key-date-from-bifa-to-the-oscars": "2026-12-05T15:01:16.511162+00:00",
   "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7r-vi-earns-honorable-mention-for-best-enthusiast-high-end-camera": "2026-12-05T15:01:16.511162+00:00",
   "https://www.dpreview.com/news/december-5-2026-camera-roundup-week-x-t6-z70-leica-q3-43-monochrom": "2026-12-05T15:01:16.511162+00:00",
-  "https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches": "2026-12-05T15:01:16.511162+00:00"
+  "https://www.dpreview.com/videos/the-dpreview-team-reacts-to-some-of-the-years-biggest-camera-launches": "2026-12-05T15:01:16.511162+00:00",
+  "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing": "2026-12-05T15:01:16.511162+00:00"
  },
  "posted": [
   {
@@ -1324,6 +1325,17 @@
     "https://kondorblue.com/products/mini-mic-mount?srsltid=AY6E961Mm-QcAltHfSMGVVvQaK6nT6qErH_ujU_SM4MRgqnVybhVdI83"
    ],
    "ts": "2026-12-05T07:25:29.806704+00:00"
+  },
+  {
+   "title": "BenQ выпустила монитор Creative Pro PD2732U для фотографов и дизайнеров",
+   "text": "Компания BenQ представила 27-дюймовый 4K IPS монитор Creative Pro PD2732U с заводской калибровкой и поддержкой широкого цветового охвата. Новинка оснащена портами Thunderbolt 4 с подачей питания до 90 Вт, встроенным концентратором USB, KVM-переключателем и поставляется с беспроводным пультом управления Hotkey Puck G3. Устройство оценено в 700 долларов США и ориентировано на работу с фото, печатью, дизайном и SDR-видео.\n\n#мониторы #BenQ #фото",
+   "orig": "BenQ Creative Pro PD2732U Review: Pretty Good for Photography, Not for Video Editing",
+   "image": "https://petapixel.com/assets/uploads/2026/10/BenQ-PD2732U-27-4K-Professional-Monitor-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 136,
+   "url": "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing/",
+   "plink": null,
+   "ts": "2026-12-05T16:28:05.781533+00:00"
   }
  ],
  "fails": {},
@@ -1669,7 +1681,7 @@
    ]
   }
  },
- "last_post_ts": 1796455529.8066936,
+ "last_post_ts": 1796488085.78152,
  "nav_tg": 106,
  "nav_vk": 97
 }
