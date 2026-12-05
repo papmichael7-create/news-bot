@@ -396,16 +396,10 @@
   "https://nofilmschool.com/2026-movie-bingo-card": "2026-12-04T21:01:33.791066+00:00",
   "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026": "2026-12-04T21:01:33.791066+00:00",
   "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator": "2026-12-04T21:01:33.791066+00:00",
-  "https://nofilmschool.com/henry-quilici-bridged": "2026-12-04T21:01:33.791066+00:00"
+  "https://nofilmschool.com/henry-quilici-bridged": "2026-12-04T21:01:33.791066+00:00",
+  "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion": "2026-12-05T00:01:23.525935+00:00"
  },
  "posted": [
-  {
-   "title": "Анонсирован новый экспонометр Sekonic L-878D-U с поддержкой EL Zone System",
-   "text": "Компания Sekonic представила новый экспонометр Sekonic L-878D-U для работы с естественным и искусственным освещением. Устройство оснащено 2.7-дюймовым цветным сенсорным экраном, поддерживает беспроводную синхронизацию вспышек и систему экспозиции EL Zone System. Прибор позволяет измерять освещенность в диапазоне от 0.1 до 2 000 000 люкс.\n\n#аксессуары",
-   "orig": "Sekonic’s New Light Meter Aims to Bring Incredibly Precise Measurements of Ambient and Artificial Light",
-   "source": "No Film School",
-   "ts": "2026-11-27T21:01:42.051692+00:00"
-  },
   {
    "title": "SmallRig выпускает литиевые аккумуляторы AA и AAA с постоянным напряжением 1.5V",
    "text": "Компания SmallRig представила новые комплекты перезаряжаемых литиевых аккумуляторов стандартов AA и AAA. Элементы питания обеспечивают стабильное напряжение 1.5V на протяжении всего цикла разряда и выдерживают до 1000 циклов перезарядки. Набор из восьми аккумуляторов с зарядным кейсом доступен за 34.99 USD, а комплект с зарядкой через USB-C оценивается в 29.99 USD.\n\n#аккумуляторы #SmallRig #съемка",
@@ -1267,9 +1261,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W48",
