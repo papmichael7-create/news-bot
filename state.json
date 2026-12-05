@@ -399,7 +399,8 @@
   "https://nofilmschool.com/henry-quilici-bridged": "2026-12-04T21:01:33.791066+00:00",
   "https://nofilmschool.com/just-send-the-email-how-a-micro-budget-film-made-it-to-criterion": "2026-12-05T00:01:23.525935+00:00",
   "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format": "2026-12-05T00:01:23.525935+00:00",
-  "https://www.diyphotography.net/six-telescopes-photograph-the-cigar-galaxy-m82-in-different-lights": "2026-12-05T03:01:33.848892+00:00"
+  "https://www.diyphotography.net/six-telescopes-photograph-the-cigar-galaxy-m82-in-different-lights": "2026-12-05T03:01:33.848892+00:00",
+  "https://www.newsshooter.com/2026/12/04/hedge-canopy": "2026-12-05T03:01:33.848892+00:00"
  },
  "posted": [
   {
@@ -1270,6 +1271,20 @@
    "url": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
    "plink": null,
    "ts": "2026-12-05T01:46:37.318252+00:00"
+  },
+  {
+   "title": "Hedge выпустила приложение Canopy для поиска и организации видеоматериалов",
+   "text": "Компания Hedge выпустила новое приложение Canopy, предназначенное для поиска и организации отснятого материала на дисках и сетевых хранилищах. Программа поддерживает различные RAW и видеоформаты, создает миниатюры в Rec.709, позволяет добавлять ключевые теги и работает даже при отключенных носителях. Приложение доступно для macOS и Windows по цене 179 долларов США за одну активацию.\n\n#ПО #Hedge #видео",
+   "orig": "Hedge Canopy",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_b162ee07.jpg",
+   "source": "Newsshooter",
+   "tg_id": 133,
+   "url": "https://www.newsshooter.com/2026/12/04/hedge-canopy/",
+   "plink": [
+    "Canopy",
+    "https://hedge.co/products/canopy"
+   ],
+   "ts": "2026-12-05T03:11:41.150830+00:00"
   }
  ],
  "fails": {},
@@ -1589,9 +1604,21 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "hedge.co": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "account.hedge.co": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796435197.318244,
+ "last_post_ts": 1796440301.150818,
  "nav_tg": 106,
  "nav_vk": 97
 }
