@@ -421,7 +421,8 @@
   "https://www.cined.com/the-tools-change-the-craft-stays-why-education-matters-now-and-mzeds-plans-for-2027": "2026-12-06T15:01:10.684667+00:00",
   "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7-v-wins-best-enthusiast-high-end-camera": "2026-12-06T15:01:10.684667+00:00",
   "https://www.dpreview.com/videos/nikon-z70-initial-video-and-sample-gallery": "2026-12-06T15:01:10.684667+00:00",
-  "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery": "2026-12-06T15:01:10.684667+00:00"
+  "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery": "2026-12-06T15:01:10.684667+00:00",
+  "https://petapixel.com/2026/12/06/pgytechs-new-photography-bags-are-actually-super-stylish": "2026-12-06T15:01:10.684667+00:00"
  },
  "posted": [
   {
@@ -1345,6 +1346,17 @@
    "url": "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery/",
    "plink": null,
    "ts": "2026-12-06T15:23:06.748877+00:00"
+  },
+  {
+   "title": "Анонс серии сумок и рюкзаков OneGo Wayfarer от PGYTECH",
+   "text": "Компания PGYTECH представила линейку vintage-inspired сумок и рюкзаков OneGo Wayfarer в цветах Almond White и Jungle Green. В серию вошли 12-литровый рюкзак стоимостью 180 долларов и три наплечные модели на 6L, 2L и 1L по цене от 46 до 110 долларов. Новинки получили погодозащитную конструкцию, настраиваемые внутренние разделители и систему кастомизации TagPort.\n\n#сумки #PGYTECH #фото",
+   "orig": "PGYTECH’s New Photography Bags are Actually Super Stylish",
+   "image": "https://petapixel.com/assets/uploads/2026/12/PGYTech-OneGo-Wayfarer-Series-Bags-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 140,
+   "url": "https://petapixel.com/2026/12/06/pgytechs-new-photography-bags-are-actually-super-stylish/",
+   "plink": null,
+   "ts": "2026-12-06T16:07:54.969386+00:00"
   }
  ],
  "fails": {},
@@ -1688,9 +1700,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "pgytech.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796570586.748867,
+ "last_post_ts": 1796573274.9693768,
  "nav_tg": 106,
  "nav_vk": 97
 }
