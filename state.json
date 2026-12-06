@@ -422,7 +422,8 @@
   "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7-v-wins-best-enthusiast-high-end-camera": "2026-12-06T15:01:10.684667+00:00",
   "https://www.dpreview.com/videos/nikon-z70-initial-video-and-sample-gallery": "2026-12-06T15:01:10.684667+00:00",
   "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery": "2026-12-06T15:01:10.684667+00:00",
-  "https://petapixel.com/2026/12/06/pgytechs-new-photography-bags-are-actually-super-stylish": "2026-12-06T15:01:10.684667+00:00"
+  "https://petapixel.com/2026/12/06/pgytechs-new-photography-bags-are-actually-super-stylish": "2026-12-06T15:01:10.684667+00:00",
+  "https://www.provideocoalition.com/seq00-after-effects-panel": "2026-12-06T15:01:10.684667+00:00"
  },
  "posted": [
   {
@@ -1357,6 +1358,17 @@
    "url": "https://petapixel.com/2026/12/06/pgytechs-new-photography-bags-are-actually-super-stylish/",
    "plink": null,
    "ts": "2026-12-06T16:07:54.969386+00:00"
+  },
+  {
+   "title": "Платформа SEQ00 выпустила панель для Adobe After Effects",
+   "text": "Платформа для отслеживания производства SEQ00 добавила CEP-панель для Adobe After Effects. Новое решение позволяет загружать версии рендеров, передавать файлы между машинами и отслеживать рабочие часы. Сама платформа доступна бесплатно.\n\n#ПО #SEQ00 #видео",
+   "orig": "SEQ00 Adds After Effects Panel to Free Production-Tracking Platform",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a247ec.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 141,
+   "url": "https://www.provideocoalition.com/seq00-after-effects-panel/",
+   "plink": null,
+   "ts": "2026-12-06T17:11:00.514730+00:00"
   }
  ],
  "fails": {},
@@ -1411,7 +1423,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 11,
+   "n": 12,
    "src": [
     "ProVideo Coalition"
    ]
@@ -1708,7 +1720,7 @@
    ]
   }
  },
- "last_post_ts": 1796573274.9693768,
+ "last_post_ts": 1796577060.514723,
  "nav_tg": 106,
  "nav_vk": 97
 }
