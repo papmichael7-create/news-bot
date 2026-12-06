@@ -420,7 +420,8 @@
   "https://www.newsshooter.com/2026/12/06/core-swx-helix-pmc-plate-v2-for-sony-venice": "2026-12-06T12:01:11.007456+00:00",
   "https://www.cined.com/the-tools-change-the-craft-stays-why-education-matters-now-and-mzeds-plans-for-2027": "2026-12-06T15:01:10.684667+00:00",
   "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7-v-wins-best-enthusiast-high-end-camera": "2026-12-06T15:01:10.684667+00:00",
-  "https://www.dpreview.com/videos/nikon-z70-initial-video-and-sample-gallery": "2026-12-06T15:01:10.684667+00:00"
+  "https://www.dpreview.com/videos/nikon-z70-initial-video-and-sample-gallery": "2026-12-06T15:01:10.684667+00:00",
+  "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery": "2026-12-06T15:01:10.684667+00:00"
  },
  "posted": [
   {
@@ -1333,6 +1334,17 @@
    "url": "https://www.newsshooter.com/2026/12/06/core-swx-helix-pmc-plate-v2-for-sony-venice/",
    "plink": null,
    "ts": "2026-12-06T12:44:29.727467+00:00"
+  },
+  {
+   "title": "Галерея тестовых снимков с камеры Fujifilm X-T6",
+   "text": "Издание DPReview опубликовало галерею тестовых снимков, сделанных на беззеркальную камеру Fujifilm X-T6. В материале представлены кадры для оценки новых функций обработки изображения и шумоподавления.\n\n#камеры #Fujifilm #фото",
+   "orig": "Last of the autumnal sun: Fujifilm X-T6 sample gallery",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/DSCF0161.jpg",
+   "source": "DPReview",
+   "tg_id": 139,
+   "url": "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery/",
+   "plink": null,
+   "ts": "2026-12-06T15:23:06.748877+00:00"
   }
  ],
  "fails": {},
@@ -1540,7 +1552,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 16,
+   "n": 20,
    "src": [
     "DPReview"
    ]
@@ -1678,7 +1690,7 @@
    ]
   }
  },
- "last_post_ts": 1796561069.7274594,
+ "last_post_ts": 1796570586.748867,
  "nav_tg": 106,
  "nav_vk": 97
 }
