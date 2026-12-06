@@ -428,7 +428,8 @@
   "https://petapixel.com/2026/12/06/im-sorry-how-is-the-nikon-z70-not-a-modern-day-mirrorless-d500": "2026-12-06T18:01:17.991787+00:00",
   "https://www.provideocoalition.com/lensrentals-2026-rental-rankings-compact-camera-surge": "2026-12-06T18:01:17.991787+00:00",
   "https://www.dpreview.com/articles/reader-photos-of-the-year-mini-challenge-begins-show-us-your-best-shot-from-2026": "2026-12-06T18:01:17.991787+00:00",
-  "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope": "2026-12-06T21:01:19.505537+00:00"
+  "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope": "2026-12-06T21:01:19.505537+00:00",
+  "https://britishcinematographer.co.uk/event-review-camerimage-2026": "2026-12-06T21:01:19.505537+00:00"
  },
  "posted": [
   {
@@ -1374,6 +1375,17 @@
    "url": "https://www.provideocoalition.com/seq00-after-effects-panel/",
    "plink": null,
    "ts": "2026-12-06T17:11:00.514730+00:00"
+  },
+  {
+   "title": "Новинки с фестиваля Camerimage 2027",
+   "text": "На фестивале Camerimage компания Sony представила новую систему SONY Rialto 65 для камеры Venice 2, оснащенную 65-миллиметровым 9K-сенсором с двойным ISO. Устройство поступит в продажу в первой половине 2027 года. Также на мероприятии показали новые анаморфотные объективы Zeiss Horizon Anamorphic со встроенными моторами.\n\n#камеры #Sony #кино",
+   "orig": "Event Review: Camerimage 2026",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/camerimage-1.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 143,
+   "url": "https://britishcinematographer.co.uk/event-review-camerimage-2026/",
+   "plink": null,
+   "ts": "2026-12-06T22:52:15.687323+00:00"
   }
  ],
  "fails": {},
@@ -1725,7 +1737,7 @@
    ]
   }
  },
- "last_post_ts": 1796577060.514723,
+ "last_post_ts": 1796597535.6873126,
  "nav_tg": 106,
  "nav_vk": 97
 }
