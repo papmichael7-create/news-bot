@@ -416,7 +416,8 @@
   "https://www.cined.com/red-control-app-nikon-zr-support-live-view-focus-iris-control-anamorphic-de-squeeze": "2026-12-06T00:01:24.209687+00:00",
   "https://www.newsshooter.com/2026/12/05/portkeys-lh7c-7-high-brightness-touchscreen-monitor-with-sunshade-on-sale-for-179-usd": "2026-12-06T09:01:11.308379+00:00",
   "https://www.newsshooter.com/2026/12/06/prograde-digital-256gb-gold-uhs-ii-sdxc-memory-card-on-sale-for-129-99-usd": "2026-12-06T09:01:11.308379+00:00",
-  "https://ymcinema.com/2026/12/06/arris-new-americas-ceo-signals-a-stronger-push-beyond-cinema": "2026-12-06T12:01:11.007456+00:00"
+  "https://ymcinema.com/2026/12/06/arris-new-americas-ceo-signals-a-stronger-push-beyond-cinema": "2026-12-06T12:01:11.007456+00:00",
+  "https://www.newsshooter.com/2026/12/06/core-swx-helix-pmc-plate-v2-for-sony-venice": "2026-12-06T12:01:11.007456+00:00"
  },
  "posted": [
   {
@@ -1340,6 +1341,17 @@
    "url": "https://petapixel.com/2026/12/05/benq-creative-pro-pd2732u-review-pretty-good-for-photography-not-for-video-editing/",
    "plink": null,
    "ts": "2026-12-05T16:28:05.781533+00:00"
+  },
+  {
+   "title": "Core SWX представила батарейную площадку Helix PMC Plate V2 для Sony VENICE",
+   "text": "Компания Core SWX выпустила вторую версию питания Helix PMC Plate V2 для камеры Sony VENICE с функцией горячей замены. Устройство поддерживает работу с аккумуляторами Core SWX Ultra и стандартными батареями 14V, выдавая на камеру стабилизированное напряжение 28V. Новинка оснащена цветным дисплеем, 3-пиновым входом постоянного тока и интерфейсом PD Pro. Стоимость версий Helix PMC V-mt for Sony Venice и Helix PMC G-mt for Sony Venice составляет 1399 долларов США каждая.\n\n#аккумуляторы #CoreSWX #кино",
+   "orig": "Core SWX Helix PMC Plate V2 for Sony VENICE",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Core-SWX.jpg",
+   "source": "Newsshooter",
+   "tg_id": 138,
+   "url": "https://www.newsshooter.com/2026/12/06/core-swx-helix-pmc-plate-v2-for-sony-venice/",
+   "plink": null,
+   "ts": "2026-12-06T12:44:29.727467+00:00"
   }
  ],
  "fails": {},
@@ -1685,7 +1697,7 @@
    ]
   }
  },
- "last_post_ts": 1796488085.78152,
+ "last_post_ts": 1796561069.7274594,
  "nav_tg": 106,
  "nav_vk": 97
 }
