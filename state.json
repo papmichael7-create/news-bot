@@ -429,7 +429,8 @@
   "https://www.provideocoalition.com/lensrentals-2026-rental-rankings-compact-camera-surge": "2026-12-06T18:01:17.991787+00:00",
   "https://www.dpreview.com/articles/reader-photos-of-the-year-mini-challenge-begins-show-us-your-best-shot-from-2026": "2026-12-06T18:01:17.991787+00:00",
   "https://www.cined.com/motorola-signature-27-camera-and-video-features-sony-lytia-l910-with-lofic-8k-recording-200mp-periscope": "2026-12-06T21:01:19.505537+00:00",
-  "https://britishcinematographer.co.uk/event-review-camerimage-2026": "2026-12-06T21:01:19.505537+00:00"
+  "https://britishcinematographer.co.uk/event-review-camerimage-2026": "2026-12-06T21:01:19.505537+00:00",
+  "https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses": "2026-12-07T00:01:35.864173+00:00"
  },
  "posted": [
   {
@@ -1375,6 +1376,20 @@
    "url": "https://britishcinematographer.co.uk/event-review-camerimage-2026/",
    "plink": null,
    "ts": "2026-12-06T22:52:15.687323+00:00"
+  },
+  {
+   "title": "IronGlass расширила линейку советской оптики RED P",
+   "text": "Компания IronGlass расширила лимитированную серию советских кинообъективов RED P Limited Edition с трех до шести моделей, добавив JUPITER-3 50mm T1.6, HELIOS-40 85mm T1.6 и TAIR-11 135mm T2.9 в корпусах MKII с PL-креплением. Оптика использует раннее просветление из 1950-х и 1960-х годов с характерным рисунком и теплыми переотражениями. Тираж каждого фокусного расстояния ограничен 50 экземплярами по всему миру, а стоимость каждого объектива составляет 5500 долларов.\n\n#оптика #IronGlass #кино",
+   "orig": "IronGlass RED P Limited Edition Grows to Six Soviet Lenses – Jupiter-3 50mm T1.6, Helios-40 85mm T1.6 and Tair-11 135mm T2.9",
+   "image": "https://www.cined.com/content/uploads/2026/12/ironglass-red-p-limited-edition-six-lens-set-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 144,
+   "url": "https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses/",
+   "plink": [
+    "RED P Limited Edition",
+    "https://ironglassadapters.com/rehousing/red-p-limited-edition-soviet-lens-rehousing/"
+   ],
+   "ts": "2026-12-07T00:26:54.436107+00:00"
   }
  ],
  "fails": {},
@@ -1453,7 +1468,7 @@
    ]
   },
   "cvp.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "CineD"
    ]
@@ -1724,9 +1739,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "ironglassadapters.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796597535.6873126,
+ "last_post_ts": 1796603214.4360976,
  "nav_tg": 106,
  "nav_vk": 97
 }
