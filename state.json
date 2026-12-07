@@ -471,7 +471,8 @@
   "https://nofilmschool.com/red-camera-control-update-4-0-2": "2026-12-07T18:13:29.520285+00:00",
   "https://www.provideocoalition.com/canon-eos-r6-mark-iii-r6-v-r50-v-firmware-update": "2026-12-07T18:13:29.520285+00:00",
   "https://www.provideocoalition.com/canopy-a-new-drive-cataloging-software-from-hedge": "2026-12-07T18:13:29.520285+00:00",
-  "https://nofilmschool.com/yongnuo-18mm-f-2-8-df-vcm-lens": "2026-12-07T18:13:29.520285+00:00"
+  "https://nofilmschool.com/yongnuo-18mm-f-2-8-df-vcm-lens": "2026-12-07T18:13:29.520285+00:00",
+  "https://nofilmschool.com/canon-firmware-updates-december-2026": "2026-12-07T18:13:29.520285+00:00"
  },
  "posted": [
   {
@@ -1467,6 +1468,17 @@
     "https://miracue.app/free-tools/"
    ],
    "ts": "2026-12-07T17:14:00.946223+00:00"
+  },
+  {
+   "title": "Новые прошивки Canon добавляют поддержку микрофона DM-E10D",
+   "text": "Компания Canon выпустила обновления микропрограммы для камер EOS R6 Mark III, EOS R6 V и EOS R50 V. Новое ПО обеспечивает полную совместимость с микрофоном Canon DM-E10D, а также повышает общую стабильность работы устройств. Для моделей EOS R6 Mark III и EOS R6 V обновление также исправляет ошибки записи на карту памяти в определенных условиях.\n\n#ПО #Canon #видео",
+   "orig": "Canon Gears Up for Its New DM-E10D Microphone With These Important Camera Firmware Updates",
+   "image": "https://nofilmschool.com/media-library/a-person-holds-a-canon-camera-with-a-compact-microphone-mounted-on-top.png?id=68592110&width=980",
+   "source": "No Film School",
+   "tg_id": 155,
+   "url": "https://nofilmschool.com/canon-firmware-updates-december-2026",
+   "plink": null,
+   "ts": "2026-12-07T19:01:30.164458+00:00"
   }
  ],
  "fails": {},
@@ -1858,9 +1870,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "usa.canon.com": {
+   "n": 3,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796663640.9462109,
+ "last_post_ts": 1796670090.1644506,
  "nav_tg": 106,
  "nav_vk": 97
 }
