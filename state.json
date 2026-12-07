@@ -435,7 +435,8 @@
   "https://www.newsshooter.com/2026/12/06/smallrig-cage-kit-for-fujifilm-x-t6": "2026-12-07T03:01:48.540087+00:00",
   "https://www.diyphotography.net/esa-satellite-images-show-forests-and-deserts-in-unusual-colors": "2026-12-07T03:01:48.540087+00:00",
   "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8": "2026-12-07T03:01:48.540087+00:00",
-  "https://www.newsshooter.com/2026/12/06/kondor-blue-24v-d-tap-to-dc-right-angle-cable-for-canon-c80-c70-6": "2026-12-07T03:01:48.540087+00:00"
+  "https://www.newsshooter.com/2026/12/06/kondor-blue-24v-d-tap-to-dc-right-angle-cable-for-canon-c80-c70-6": "2026-12-07T03:01:48.540087+00:00",
+  "https://www.newsshooter.com/2026/12/06/tilta-heavy-duty-vertical-mounting-bracket-for-sony-fx6": "2026-12-07T03:01:48.540087+00:00"
  },
  "posted": [
   {
@@ -1428,6 +1429,17 @@
    "url": "https://www.newsshooter.com/2026/12/06/kondor-blue-24v-d-tap-to-dc-right-angle-cable-for-canon-c80-c70-6/",
    "plink": null,
    "ts": "2026-12-07T04:05:26.386544+00:00"
+  },
+  {
+   "title": "Tilta выпустила крепление Heavy Duty Vertical Mounting Bracket для Sony FX6",
+   "text": "Компания Tilta представила новое крепление Heavy Duty Vertical Mounting Bracket для камеры Sony FX6, предназначенное для съемки вертикального контента. Аксессуар оснащен множеством резьбовых отверстий 1/4\"-20 и 3/8\"-16, а также включает усиленный адаптер для верхней рукоятки для надежной фиксации.\n\n#аксессуары #Tilta #кино",
+   "orig": "Tilta Heavy Duty Vertical Mounting Bracket for Sony FX6",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Tilta-FX6.jpg",
+   "source": "Newsshooter",
+   "tg_id": 148,
+   "url": "https://www.newsshooter.com/2026/12/06/tilta-heavy-duty-vertical-mounting-bracket-for-sony-fx6/",
+   "plink": null,
+   "ts": "2026-12-07T05:22:12.479179+00:00"
   }
  ],
  "fails": {},
@@ -1785,7 +1797,7 @@
    ]
   }
  },
- "last_post_ts": 1796616326.3865356,
+ "last_post_ts": 1796620932.479172,
  "nav_tg": 106,
  "nav_vk": 97
 }
