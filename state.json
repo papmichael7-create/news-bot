@@ -451,7 +451,8 @@
   "https://britishcinematographer.co.uk/winners-of-36th-edition-of-the-gothams-announced": "2026-12-07T15:01:17.738159+00:00",
   "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00",
   "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35": "2026-12-07T15:01:17.738159+00:00",
-  "https://www.dpreview.com/news/2026-dpreview-product-of-the-year": "2026-12-07T15:01:17.738159+00:00"
+  "https://www.dpreview.com/news/2026-dpreview-product-of-the-year": "2026-12-07T15:01:17.738159+00:00",
+  "https://britishcinematographer.co.uk/zhan-zharoff-sounds-of-cicadas": "2026-12-07T15:01:17.738159+00:00"
  },
  "posted": [
   {
@@ -1447,6 +1448,17 @@
     "https://go.skimresources.com?id=31959X1726082&url=https%3A%2F%2Fwww.adorama.com%2Fsigma-af-50-120-mm-f-2-8-dc-os-contemporary-lens-sony-e%2Fp%2Fsg50120soe&sref=https%3A%2F%2Fwww.dpreview.com%2Fproducts%2Fsigma%2Flenses%2Fsigma-50-120mm-f2-8-dc-os%2F&xcust=%5Bcontent_id%7C%5Brefdomain%7Cwww.dpreview.com%5Bcontent_product_id%7C676003%5Bproduct_retailer_id%7CAdorama"
    ],
    "ts": "2026-12-07T16:09:01.909278+00:00"
+  },
+  {
+   "title": "Опыт съемок автомобильных сцен для фильма Sounds of Cicadas",
+   "text": "Оператор Жан Жаров рассказал об организации сложных автомобильных съемок для короткометражного фильма Sounds of Cicadas. В качестве основной камеры использовалась ARRI Alexa Mini LF с полнокадровыми объективами TLS-rehoused Leica R. Для работы команда задействовала световые приборы Aladdin Bi-Flex M7 70 W и Astera Titan Tube.\n\n#опыт #фильм #кино",
+   "orig": "Zhan Zharoff / Sounds of Cicadas",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/sounds.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 153,
+   "url": "https://britishcinematographer.co.uk/zhan-zharoff-sounds-of-cicadas/",
+   "plink": null,
+   "ts": "2026-12-07T16:29:44.172053+00:00"
   }
  ],
  "fails": {},
@@ -1837,7 +1849,7 @@
    ]
   }
  },
- "last_post_ts": 1796659741.909262,
+ "last_post_ts": 1796660984.1720405,
  "nav_tg": 106,
  "nav_vk": 97
 }
