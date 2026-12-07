@@ -434,7 +434,8 @@
   "https://www.newsshooter.com/2026/12/06/tilta-full-camera-cage-for-panasonic-shx1-review": "2026-12-07T00:01:35.864173+00:00",
   "https://www.newsshooter.com/2026/12/06/smallrig-cage-kit-for-fujifilm-x-t6": "2026-12-07T03:01:48.540087+00:00",
   "https://www.diyphotography.net/esa-satellite-images-show-forests-and-deserts-in-unusual-colors": "2026-12-07T03:01:48.540087+00:00",
-  "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8": "2026-12-07T03:01:48.540087+00:00"
+  "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8": "2026-12-07T03:01:48.540087+00:00",
+  "https://www.newsshooter.com/2026/12/06/kondor-blue-24v-d-tap-to-dc-right-angle-cable-for-canon-c80-c70-6": "2026-12-07T03:01:48.540087+00:00"
  },
  "posted": [
   {
@@ -1416,6 +1417,17 @@
    "url": "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8/",
    "plink": null,
    "ts": "2026-12-07T03:16:07.478261+00:00"
+  },
+  {
+   "title": "Кабель питания Kondor Blue для камер Canon C80 и C70",
+   "text": "Компания Kondor Blue выпустила кабель питания Kondor Blue 24V D-Tap to DC Right-Angle Cable for Canon C80 & C70 (6″), предназначенный для камер Canon C80 и C70. Аксессуар длиной 6 дюймов обеспечивает регулируемое питание 24V от батарей с разъемом D-Tap и оснащен защитой от обратной полярности со светодиодной индикацией. Стоимость новинки составляет 25 долларов США, доступен предзаказ.\n\n#аксессуары #KondorBlue #видео",
+   "orig": "Kondor Blue 24V D-Tap to DC Right-Angle Cable for Canon C80 & C70 (6″)",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Kondor-Blue.jpg",
+   "source": "Newsshooter",
+   "tg_id": 147,
+   "url": "https://www.newsshooter.com/2026/12/06/kondor-blue-24v-d-tap-to-dc-right-angle-cable-for-canon-c80-c70-6/",
+   "plink": null,
+   "ts": "2026-12-07T04:05:26.386544+00:00"
   }
  ],
  "fails": {},
@@ -1773,7 +1785,7 @@
    ]
   }
  },
- "last_post_ts": 1796613367.4782531,
+ "last_post_ts": 1796616326.3865356,
  "nav_tg": 106,
  "nav_vk": 97
 }
