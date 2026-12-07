@@ -449,7 +449,8 @@
   "https://britishcinematographer.co.uk/raindance-vertical-announces-2026-winners": "2026-12-07T15:01:17.738159+00:00",
   "https://britishcinematographer.co.uk/cvp-cine-broadcast-the-convergence": "2026-12-07T15:01:17.738159+00:00",
   "https://britishcinematographer.co.uk/winners-of-36th-edition-of-the-gothams-announced": "2026-12-07T15:01:17.738159+00:00",
-  "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00"
+  "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00",
+  "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35": "2026-12-07T15:01:17.738159+00:00"
  },
  "posted": [
   {
@@ -1417,6 +1418,20 @@
    "url": "https://britishcinematographer.co.uk/film-independent-2027-spirit-awards/",
    "plink": null,
    "ts": "2026-12-07T13:22:23.588387+00:00"
+  },
+  {
+   "title": "Камеры номинантов премии Golden Globes 2027",
+   "text": "Опубликованы списки номинантов на 84-ю премию Golden Globes, где лидером по числу номинаций стала картина The Odyssey, снятая на формат 15-perf IMAX 65mm. Большинство номинантов в категории лучших художественных фильмов были сняты на цифровые камеры ARRI, включая популярную модель ALEXA 35, а также на кинопленку от 15-perf IMAX 65mm до 3-perf 35mm. Церемония вручения наград состоится 10 января 2027 года.\n\n#индустрия #ARRI #кино",
+   "orig": "Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35",
+   "image": "https://www.cined.com/content/uploads/2026/12/golden-globes-2027-the-odyssey-imax-film-camera-christopher-nolan-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 151,
+   "url": "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/",
+   "plink": [
+    "ARRI",
+    "https://www.arri.com/news-en/arri-cameras-dominate-at-cannes-2026"
+   ],
+   "ts": "2026-12-07T15:11:50.878964+00:00"
   }
  ],
  "fails": {},
@@ -1711,7 +1726,7 @@
    ]
   },
   "theasc.com": {
-   "n": 1,
+   "n": 3,
    "src": [
     "CineD"
    ]
@@ -1723,7 +1738,7 @@
    ]
   },
   "arri.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -1775,9 +1790,39 @@
    "src": [
     "CineD"
    ]
+  },
+  "goldenglobes.com": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
+  },
+  "kodak.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "indiewire.com": {
+   "n": 3,
+   "src": [
+    "CineD"
+   ]
+  },
+  "panavision.com": {
+   "n": 3,
+   "src": [
+    "CineD"
+   ]
+  },
+  "sundance.org": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796649743.5883777,
+ "last_post_ts": 1796656310.8789423,
  "nav_tg": 106,
  "nav_vk": 97
 }
