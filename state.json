@@ -444,45 +444,14 @@
   "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support": "2026-12-07T12:01:35.145048+00:00",
   "https://britishcinematographer.co.uk/illuminatrix-co-founders-wftv-awards": "2026-12-07T12:01:35.145048+00:00",
   "https://britishcinematographer.co.uk/josee-deshaies-afc-2027-robby-muller-award": "2026-12-07T12:01:35.145048+00:00",
-  "https://britishcinematographer.co.uk/film-independent-2027-spirit-awards": "2026-12-07T12:01:35.145048+00:00"
+  "https://britishcinematographer.co.uk/film-independent-2027-spirit-awards": "2026-12-07T12:01:35.145048+00:00",
+  "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base": "2026-12-07T15:01:17.738159+00:00",
+  "https://britishcinematographer.co.uk/raindance-vertical-announces-2026-winners": "2026-12-07T15:01:17.738159+00:00",
+  "https://britishcinematographer.co.uk/cvp-cine-broadcast-the-convergence": "2026-12-07T15:01:17.738159+00:00",
+  "https://britishcinematographer.co.uk/winners-of-36th-edition-of-the-gothams-announced": "2026-12-07T15:01:17.738159+00:00",
+  "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00"
  },
  "posted": [
-  {
-   "title": "Бренд Dedolight возобновил работу под управлением Dedolight GmbH",
-   "text": "После банкротства компании Dedo Weigert Film бренд Dedolight вернулся на рынок под управлением новой компании Dedolight GmbH в Мюнхене. Команда во главе с Биргит Штеффан получила юридические права на наследие основателя и пообещала мировую поддержку владельцам существующего оборудования. В текущий каталог вошли классические приборы серии DLH4, светодиодные головки серии NEO и зеркальные системы Eflect.\n\n#свет #Dedolight #кино",
-   "orig": "Dedolight Brand Relaunched by New Munich Company After Dedo Weigert Film Insolvency",
-   "image": "https://www.cined.com/content/uploads/2026/11/dedolight-gmbh-featured-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 60,
-   "url": "https://www.cined.com/dedolight-is-back-new-dedolight-gmbh-munich-dedo-weigert-legacy-support/",
-   "plink": [
-    "Dedolight GmbH",
-    "https://dedo.lighting/"
-   ],
-   "ts": "2026-11-30T12:26:02.825976+00:00"
-  },
-  {
-   "title": "Студия DISAUTHORITY расширяет возможности постобработки",
-   "text": "Лондонская студия DISAUTHORITY объявила о расширении спектра услуг постобработки, добавив новые возможности кинопроекции и работы со звуком. Обновленная инфраструктура объединяет цветокоррекцию, онлайн-монтаж, VFX, контроль качества и подготовку аудио в единую интегрированную экосистему. Особый фокус в рамках развития сделан на сотрудничестве с независимыми кинематографистами и производителями документального кино.\n\n#индустрия #DISAUTHORITY #видео",
-   "orig": "DISAUTHORITY expands post-production offering with new projection, audio and documentary pipeline",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/disauthority.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 61,
-   "url": "https://britishcinematographer.co.uk/disauthority-expands-post-production-offering/",
-   "plink": null,
-   "ts": "2026-11-30T13:02:49.093900+00:00"
-  },
-  {
-   "title": "British Cinematographer выпустил цифровой гид по фильму Дюна. Часть третья",
-   "text": "Издание British Cinematographer представило эксклюзивный цифровой выпуск, посвященный производству картины Дюна. Часть третья. В материале оператор Linus Sandgren, режиссер Denis Villeneuve и гаффер David Sinfield рассказывают об особенностях работы с пленкой, цифрой и светом.\n\n#опыт #фильм #кино",
-   "orig": "British Cinematographer Presents… an exclusive Dune: Part Three digital publication",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/BC-Presents-Dune-Part-Three-scaled.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 62,
-   "url": "https://britishcinematographer.co.uk/british-cinematographer-presents-dune-part-three-preview/",
-   "plink": null,
-   "ts": "2026-11-30T13:55:08.955430+00:00"
-  },
   {
    "title": "Объектив Sigma 85mm F1.2 DG Art поступил в продажу",
    "text": "Компания Sigma выпустила светосильный объектив Sigma 85mm F1.2 DG | Art для полнокадровых беззеркальных камер с байонетами L-Mount и Sony E-mount. Новинка оснащена двойным автофокусом HLA, диафрагмой с 13 лепестками и конструкцией, минимизирующей «дыхание фокуса» при видеосъемке. Розничная цена устройства составляет 1599 долларов.\n\n#оптика #Sigma #кино",
@@ -1452,7 +1421,10 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://www.sostav.ru/blogsWebServices/blog/272399.xml": 1,
+   "https://www.sostav.ru/blogsWebServices/blog/271142.xml": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
