@@ -452,7 +452,8 @@
   "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00",
   "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35": "2026-12-07T15:01:17.738159+00:00",
   "https://www.dpreview.com/news/2026-dpreview-product-of-the-year": "2026-12-07T15:01:17.738159+00:00",
-  "https://britishcinematographer.co.uk/zhan-zharoff-sounds-of-cicadas": "2026-12-07T15:01:17.738159+00:00"
+  "https://britishcinematographer.co.uk/zhan-zharoff-sounds-of-cicadas": "2026-12-07T15:01:17.738159+00:00",
+  "https://www.newsshooter.com/2026/12/07/miracue-video-production-planning-for-small-crews": "2026-12-07T15:01:17.738159+00:00"
  },
  "posted": [
   {
@@ -1459,6 +1460,20 @@
    "url": "https://britishcinematographer.co.uk/zhan-zharoff-sounds-of-cicadas/",
    "plink": null,
    "ts": "2026-12-07T16:29:44.172053+00:00"
+  },
+  {
+   "title": "Анонс платформы планирования съемок Miracue",
+   "text": "Представлена платформа Miracue, объединяющая инструменты для планирования видеопроизводства, включая брифы, сценарии, расписания и телесуфлер. Сервис также включает утилиту для резервного копирования медиаданных Stow и доступен по бесплатной или подписной модели. Релиз охватывает мобильные устройства и десктопные платформы.\n\n#ПО #Miracue #видео",
+   "orig": "Miracue– Video production planning for small crews",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Miracue.jpg",
+   "source": "Newsshooter",
+   "tg_id": 154,
+   "url": "https://www.newsshooter.com/2026/12/07/miracue-video-production-planning-for-small-crews/",
+   "plink": [
+    "Miracue",
+    "https://miracue.app/free-tools/"
+   ],
+   "ts": "2026-12-07T17:14:00.946223+00:00"
   }
  ],
  "fails": {},
@@ -1847,9 +1862,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "miracue.app": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796660984.1720405,
+ "last_post_ts": 1796663640.9462109,
  "nav_tg": 106,
  "nav_vk": 97
 }
