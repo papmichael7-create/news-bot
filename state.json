@@ -433,7 +433,8 @@
   "https://www.cined.com/ironglass-red-p-limited-edition-jupiter-3-helios-40-tair-11-six-soviet-lenses": "2026-12-07T00:01:35.864173+00:00",
   "https://www.newsshooter.com/2026/12/06/tilta-full-camera-cage-for-panasonic-shx1-review": "2026-12-07T00:01:35.864173+00:00",
   "https://www.newsshooter.com/2026/12/06/smallrig-cage-kit-for-fujifilm-x-t6": "2026-12-07T03:01:48.540087+00:00",
-  "https://www.diyphotography.net/esa-satellite-images-show-forests-and-deserts-in-unusual-colors": "2026-12-07T03:01:48.540087+00:00"
+  "https://www.diyphotography.net/esa-satellite-images-show-forests-and-deserts-in-unusual-colors": "2026-12-07T03:01:48.540087+00:00",
+  "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8": "2026-12-07T03:01:48.540087+00:00"
  },
  "posted": [
   {
@@ -1404,6 +1405,17 @@
    "url": "https://www.newsshooter.com/2026/12/06/tilta-full-camera-cage-for-panasonic-shx1-review/",
    "plink": null,
    "ts": "2026-12-07T01:51:31.965589+00:00"
+  },
+  {
+   "title": "Обновления прошивки для беспроводных передатчиков Deity DBTX и DLTX",
+   "text": "Компания Deity выпустила новые версии прошивок DBTX V2.6 и DLTX V1.8 для беспроводных аудиопередатчиков. Обновления исправляют ошибки таймкода при переходе через полночь, улучшают работу с WAV-файлами и оптимизируют отображение индикаторов уровня. Новое ПО уже доступно для установки через официальный сайт производителя.\n\n#звук #Deity",
+   "orig": "DEITY DBTX V2.6 & DLTX Firmware V1.8",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_a9c99fde.jpg",
+   "source": "Newsshooter",
+   "tg_id": 146,
+   "url": "https://www.newsshooter.com/2026/12/06/deity-dbtx-v2-6-dltx-firmware-v1-8/",
+   "plink": null,
+   "ts": "2026-12-07T03:16:07.478261+00:00"
   }
  ],
  "fails": {},
@@ -1629,7 +1641,7 @@
    ]
   },
   "deitymic.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "Newsshooter"
    ]
@@ -1761,7 +1773,7 @@
    ]
   }
  },
- "last_post_ts": 1796608291.9655793,
+ "last_post_ts": 1796613367.4782531,
  "nav_tg": 106,
  "nav_vk": 97
 }
