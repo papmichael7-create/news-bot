@@ -450,7 +450,8 @@
   "https://britishcinematographer.co.uk/cvp-cine-broadcast-the-convergence": "2026-12-07T15:01:17.738159+00:00",
   "https://britishcinematographer.co.uk/winners-of-36th-edition-of-the-gothams-announced": "2026-12-07T15:01:17.738159+00:00",
   "https://www.dpreview.com/opinion/why-find-your-niche-isnt-always-good-advice-for-photographers": "2026-12-07T15:01:17.738159+00:00",
-  "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35": "2026-12-07T15:01:17.738159+00:00"
+  "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35": "2026-12-07T15:01:17.738159+00:00",
+  "https://www.dpreview.com/news/2026-dpreview-product-of-the-year": "2026-12-07T15:01:17.738159+00:00"
  },
  "posted": [
   {
@@ -1432,6 +1433,20 @@
     "https://www.arri.com/news-en/arri-cameras-dominate-at-cannes-2026"
    ],
    "ts": "2026-12-07T15:11:50.878964+00:00"
+  },
+  {
+   "title": "Sigma 50-120mm F2.8 DC OS назван продуктом года по версии DPReview",
+   "text": "Издание DPReview назвало объектив Sigma 50-120mm F2.8 DC OS продуктом 2026 года. Телефотозум для APS-C камер оснащен оптической стабилизацией, весит меньше банки содовой и стоит 799 долларов. Модель выпускается для байонетов Canon RF, Fujifilm X и Sony E.\n\n#оптика #Sigma #съемка",
+   "orig": "2026 DPReview Product of the Year: Sigma 50-120mm F2.8 is the first lens to take the title",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-PRODUCT-OF-THE-YEAR-WINNER.jpg",
+   "source": "DPReview",
+   "tg_id": 152,
+   "url": "https://www.dpreview.com/news/2026-dpreview-product-of-the-year/",
+   "plink": [
+    "Sigma 50-120mm F2.8 DC OS",
+    "https://go.skimresources.com?id=31959X1726082&url=https%3A%2F%2Fwww.adorama.com%2Fsigma-af-50-120-mm-f-2-8-dc-os-contemporary-lens-sony-e%2Fp%2Fsg50120soe&sref=https%3A%2F%2Fwww.dpreview.com%2Fproducts%2Fsigma%2Flenses%2Fsigma-50-120mm-f2-8-dc-os%2F&xcust=%5Bcontent_id%7C%5Brefdomain%7Cwww.dpreview.com%5Bcontent_product_id%7C676003%5Bproduct_retailer_id%7CAdorama"
+   ],
+   "ts": "2026-12-07T16:09:01.909278+00:00"
   }
  ],
  "fails": {},
@@ -1642,7 +1657,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 20,
+   "n": 28,
    "src": [
     "DPReview"
    ]
@@ -1822,7 +1837,7 @@
    ]
   }
  },
- "last_post_ts": 1796656310.8789423,
+ "last_post_ts": 1796659741.909262,
  "nav_tg": 106,
  "nav_vk": 97
 }
