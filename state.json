@@ -511,7 +511,8 @@
   "https://britishcinematographer.co.uk/manchester-film-festival-announces-2027-dates": "2026-12-08T15:01:19.233108+00:00",
   "https://petapixel.com/2026/12/08/obsbots-new-tail-air-2-ptzr-camera-automatically-frames-your-subject": "2026-12-08T15:01:19.233108+00:00",
   "https://britishcinematographer.co.uk/jackson-montemayor-seized": "2026-12-08T15:01:19.233108+00:00",
-  "https://britishcinematographer.co.uk/asc-welcomes-darran-tiernan-isc-as-new-member": "2026-12-08T15:01:19.233108+00:00"
+  "https://britishcinematographer.co.uk/asc-welcomes-darran-tiernan-isc-as-new-member": "2026-12-08T15:01:19.233108+00:00",
+  "https://britishcinematographer.co.uk/32nd-annual-critics-choice-awards-nominations-best-cinematography": "2026-12-08T15:01:19.233108+00:00"
  },
  "posted": [
   {
@@ -1523,6 +1524,17 @@
    "url": "https://britishcinematographer.co.uk/asc-welcomes-darran-tiernan-isc-as-new-member/",
    "plink": null,
    "ts": "2026-12-08T16:22:23.087103+00:00"
+  },
+  {
+   "title": "Объявлены номинанты 32-й премии Critics Choice Awards за лучшую операторскую работу",
+   "text": "Critics Choice Association объявила номинантов на 32-ю ежегодную премию Critics Choice Awards в категории «Лучшая операторская работа». В список претендентов вошли Эммануэль Любецки, Линус Сандгрен, Грис Жордана, Хойте ван Хойтема, Грег Фрейзер и Калеб Дешанель. Лидером по количеству номинаций среди фильмов стала картина The Odyssey с 19 упоминаниями.\n\n#индустрия #CCA #кино",
+   "orig": "Nominations announced for 32nd Annual Critics Choice Awards – including for Best Cinematography",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/digger-7.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 168,
+   "url": "https://britishcinematographer.co.uk/32nd-annual-critics-choice-awards-nominations-best-cinematography/",
+   "plink": null,
+   "ts": "2026-12-08T17:02:41.927844+00:00"
   }
  ],
  "fails": {},
@@ -1975,9 +1987,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "criticschoice.com": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1796746943.0870929,
+ "last_post_ts": 1796749361.92783,
  "nav_tg": 106,
  "nav_vk": 97
 }
