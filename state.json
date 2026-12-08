@@ -480,45 +480,10 @@
   "https://petapixel.com/2026/12/07/ultra-rare-nikon-6mm-f-2-8-fisheye-appears-on-ebay-for-36000": "2026-12-07T21:24:54.468871+00:00",
   "https://nofilmschool.com/you-can-t-save-everybody-spiderham": "2026-12-07T21:24:54.468871+00:00",
   "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor": "2026-12-08T00:01:21.749618+00:00",
-  "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost": "2026-12-08T00:01:21.749618+00:00"
+  "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost": "2026-12-08T00:01:21.749618+00:00",
+  "https://www.diyphotography.net/first-images-from-the-nancy-grace-roman-space-telescope-are-here": "2026-12-08T03:01:54.930530+00:00"
  },
  "posted": [
-  {
-   "title": "Объектив Thypoch Voyager 24-50mm f/2.8 вышел для байонета Nikon Z",
-   "text": "Полнокадровый автофокусный зум-объектив Thypoch Voyager 24–50mm f/2.8 стал доступен для байонета Nikon Z. Модель весит 445 г, оснащена кольцом диафрагмы и защищенным от непогоды корпусом. Розничная цена составляет 599 долларов США.\n\n#оптика #Thypoch #кино",
-   "orig": "Thypoch Voyager 24–50mm f/2.8 is now available in Nikon Z mount",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Thypoch.jpg",
-   "source": "Newsshooter",
-   "tg_id": 68,
-   "url": "https://www.newsshooter.com/2026/11/30/thypoch-voyager-24-50mm-f-2-8-is-now-available-in-nikon-z-mount/",
-   "plink": null,
-   "ts": "2026-12-01T00:09:11.067607+00:00"
-  },
-  {
-   "title": "SmallRig представила комплект ручек с беспроводным управлением для смартфонов",
-   "text": "Компания SmallRig анонсировала комплект Dual Handle Kit with Multifunctional Wireless Control for iOS and Android для мобильного кинематографа. Модуль управления поддерживает запуск видеозаписи, зумирование, регулировку экспозиции и работает на расстоянии до 10 метров без установки приложений. Стоимость новинки составляет 67.99 долларов США.\n\n#аксессуары #SmallRig #видео",
-   "orig": "SmallRig Dual Handle Kit with Multifunctional Wireless Control for iOS & Android",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/SmallRig-1.jpg",
-   "source": "Newsshooter",
-   "tg_id": 69,
-   "url": "https://www.newsshooter.com/2026/11/30/smallrig-dual-handle-kit-with-multifunctional-wireless-control-for-ios-android/",
-   "plink": null,
-   "ts": "2026-12-01T01:23:41.592842+00:00"
-  },
-  {
-   "title": "Новые ручки и аксессуары для ригов от Alvin’s Cables",
-   "text": "Компания Alvin’s Cables расширила ассортимент аксессуаров, выпустив верхнюю ручку Alvin’s Creativity Camera Top Handle по цене 35 долларов и комплект Camera Handle Extension Set за 199 долларов. Первая модель оснащена креплением NATO, резьбовыми отверстиями и тремя холодными башмаками. Набор удлинителей позволяет собирать конфигурации различной формы и длины с использованием интерфейсов стандарта ARRI.\n\n#аксессуары #AlvinsCables #съемка",
-   "orig": "Alvin’s Cables Creativity Camera Top Handle & Camera Handle Extension Set",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/Alvins-Cables.jpg",
-   "source": "Newsshooter",
-   "tg_id": 70,
-   "url": "https://www.newsshooter.com/2026/11/30/alvins-cables-creativity-camera-top-handle-camera-handle-extension-set/",
-   "plink": [
-    "Alvin’s Creativity Camera Top Handle",
-    "https://alvinscable.com/products/alvins-creativity-camera-top-handle-with-3-8-16-arri-style-locating-pins-nato-clamp-mount-1-4-20-3-8-16-threads-and-3-cold-shoes-for-camera-cages-and-rigs-red?_pos=1&_psq=handles&_psid=c607ff323&_ss=e"
-   ],
-   "ts": "2026-12-01T02:10:01.842549+00:00"
-  },
   {
    "title": "Вышло обновление Desktop Video 16.6 от Blackmagic Design",
    "text": "Компания Blackmagic Design выпустила обновление Desktop Video 16.6. Новая версия ПО доступна для загрузки в официальном центре поддержки производителя.\n\n#ПО #Blackmagic #видео",
@@ -1452,7 +1417,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
