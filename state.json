@@ -492,31 +492,12 @@
   "https://ymcinema.com/2026/12/08/fujifilm-gfx-eterna-55-firmware-2027-roadmap": "2026-12-08T09:01:21.547076+00:00",
   "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback": "2026-12-08T09:01:21.547076+00:00",
   "https://www.provideocoalition.com/review-obsbot-tail-air-2-and-tail-2-adv": "2026-12-08T09:01:21.547076+00:00",
-  "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc": "2026-12-08T09:01:21.547076+00:00"
+  "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc": "2026-12-08T09:01:21.547076+00:00",
+  "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading": "2026-12-08T12:01:20.865028+00:00",
+  "https://britishcinematographer.co.uk/entries-open-for-2027-edition-of-1-4-awards": "2026-12-08T12:01:20.865028+00:00",
+  "https://britishcinematographer.co.uk/golden-globes-announces-nominees-for-84th-annual-awards": "2026-12-08T12:01:20.865028+00:00"
  },
  "posted": [
-  {
-   "title": "Анонс комплекта компендиума NiSi JetMag Pro Matte Box Kit 82MAG",
-   "text": "Компания NiSi представила комплект NiSi JetMag Pro Matte Box Kit (82MAG) для быстрой смены объективов и фильтров. Система весит 4.9 унции и включает компендиум с карбоновой верхней шторкой, набор из четырех магнитных переходных колец на диаметры от 67 до 82 мм и сумку для хранения. Стоимость новинки составляет 159.20 долларов США до 2 декабря, после чего цена вырастет до 199 долларов.\n\n#аксессуары #NiSi #съемка",
-   "orig": "NiSi JetMag Pro Matte Box Kit (82MAG)",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/NiSi-matte-box.jpg",
-   "source": "Newsshooter",
-   "tg_id": 74,
-   "url": "https://www.newsshooter.com/2026/11/30/nisi-jetmag-pro-matte-box-kit-82mag/",
-   "plink": null,
-   "ts": "2026-12-01T09:56:17.342683+00:00"
-  },
-  {
-   "title": "Вышел релиз Adobe After Effects версии 27.0",
-   "text": "Компания Adobe выпустила ноябрьское обновление ПО под номером 27.0. В свежий релиз вошли инструменты на базе искусственного интеллекта, улучшенные функции работы с 3D-материалами и текстом, а также оптимизированная система автосохранения. Полный список нововведений и исправлений доступен на официальном сайте разработчика.\n\n#ПО #Adobe #видео",
-   "orig": "After Effects Portal November 2026",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/PVC_AutoLevels_FeatureImage.jpg",
-   "source": "ProVideo Coalition",
-   "tg_id": 75,
-   "url": "https://www.provideocoalition.com/after-effects-portal-november-2026/",
-   "plink": null,
-   "ts": "2026-12-01T10:47:52.012762+00:00"
-  },
   {
    "title": "Sony анонсировала прошивку версии 4.0 для камеры BURANO",
    "text": "Компания Sony добавила прошивку версии 4.0 в план обновлений цифровой кинокамеры BURANO, релиз которой ожидается в мае 2027 года или позже. Новое ПО принесет поддержку записи в кодеке X-OCN ST, интеграцию с системой Multi Camera System через блоки MSU и CNA-2, а также поддержку протокола трекинга OpenTrackIO для виртуального продакшна.\n\n#ПО #Sony #кино",
@@ -1486,7 +1467,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
