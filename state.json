@@ -532,7 +532,8 @@
   "https://www.dpreview.com/photography/bad-forecasts-long-drives-and-sleepless-nights-the-stories-behind-2026s-best-aurora-photos": "2026-12-08T21:01:15.331422+00:00",
   "https://www.dpreview.com/articles/what-does-the-fujifilm-x-t6-offer-over-the-already-very-good-x-t5": "2026-12-08T21:01:15.331422+00:00",
   "https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun": "2026-12-08T21:01:15.331422+00:00",
-  "https://www.dpreview.com/news/a-tilt-shift-lens-for-329-ttartisans-new-24mm-covers-full-frame-and-medium-forma": "2026-12-08T21:01:15.331422+00:00"
+  "https://www.dpreview.com/news/a-tilt-shift-lens-for-329-ttartisans-new-24mm-covers-full-frame-and-medium-forma": "2026-12-08T21:01:15.331422+00:00",
+  "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1527,6 +1528,17 @@
    "url": "https://nofilmschool.com/jonathan-mccormack-games-we-play",
    "plink": null,
    "ts": "2026-12-08T20:22:54.858878+00:00"
+  },
+  {
+   "title": "Aputure анонсировала всепогодный прожектор VEGA",
+   "text": "Компания Aputure представила VEGA, который стал первым устройством в новой линейке театральных осветительных приборов и решений для живых мероприятий. Полноцветный эллипсоидальный прожектор оснащен световым движком BLAIR-CG с расширенным красным спектром, защитой IP65 и поддерживает широкий набор проводных и беспроводных интерфейсов управления. Новинка поступит в продажу в начале 2027 года, а ее запуск дополнен линейкой фирменных опциональных объективов VEGA Gazen с фиксированным фокусным расстоянием и зумом.\n\n#свет #Aputure #съемка",
+   "orig": "Aputure VEGA– an all-in-one full-color ellipsoidal spotlight",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/KeyVisual_Full_16x9_VEGA-740x416.webp",
+   "source": "Newsshooter",
+   "tg_id": 172,
+   "url": "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight/",
+   "plink": null,
+   "ts": "2026-12-08T21:07:14.059351+00:00"
   }
  ],
  "fails": {},
@@ -1999,7 +2011,7 @@
    ]
   }
  },
- "last_post_ts": 1796761374.8588665,
+ "last_post_ts": 1796764034.0593405,
  "nav_tg": 106,
  "nav_vk": 97
 }
