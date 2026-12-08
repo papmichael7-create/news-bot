@@ -481,7 +481,8 @@
   "https://nofilmschool.com/you-can-t-save-everybody-spiderham": "2026-12-07T21:24:54.468871+00:00",
   "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor": "2026-12-08T00:01:21.749618+00:00",
   "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost": "2026-12-08T00:01:21.749618+00:00",
-  "https://www.diyphotography.net/first-images-from-the-nancy-grace-roman-space-telescope-are-here": "2026-12-08T03:01:54.930530+00:00"
+  "https://www.diyphotography.net/first-images-from-the-nancy-grace-roman-space-telescope-are-here": "2026-12-08T03:01:54.930530+00:00",
+  "https://www.newsshooter.com/2026/12/07/nobe-omniscope-now-available-for-ipad": "2026-12-08T03:01:54.930530+00:00"
  },
  "posted": [
   {
@@ -1413,6 +1414,20 @@
    "url": "https://nofilmschool.com/canon-firmware-updates-december-2026",
    "plink": null,
    "ts": "2026-12-07T19:01:30.164458+00:00"
+  },
+  {
+   "title": "Приложение Nobe OmniScope вышло для iPad",
+   "text": "Инструмент для видео и аудиогониторинга Nobe OmniScope стал доступен на планшетах iPad. Версия 1.12.0 включает 13 типов осциллографов, поддержку подключения сетевых источников и захвата сигнала, а также работу с NDI. Подписка стоит от 9.99 долларов в месяц или от 79.99 долларов в год.\n\n#ПО #NobeOmniScope #видео",
+   "orig": "Nobe OmniScope now available for iPad",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_76bb1c43.jpg",
+   "source": "Newsshooter",
+   "tg_id": 156,
+   "url": "https://www.newsshooter.com/2026/12/07/nobe-omniscope-now-available-for-ipad/",
+   "plink": [
+    "Nobe OmniScope",
+    "https://timeinpixels.com/nobe-omniscope-ipad/#beta-access"
+   ],
+   "ts": "2026-12-08T03:12:54.557270+00:00"
   }
  ],
  "fails": {},
@@ -1812,9 +1827,21 @@
    "src": [
     "No Film School"
    ]
+  },
+  "timeinpixels.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "docs.timeinpixels.com": {
+   "n": 11,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796670090.1644506,
+ "last_post_ts": 1796699574.5572588,
  "nav_tg": 106,
  "nav_vk": 97
 }
