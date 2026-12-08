@@ -482,7 +482,8 @@
   "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor": "2026-12-08T00:01:21.749618+00:00",
   "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost": "2026-12-08T00:01:21.749618+00:00",
   "https://www.diyphotography.net/first-images-from-the-nancy-grace-roman-space-telescope-are-here": "2026-12-08T03:01:54.930530+00:00",
-  "https://www.newsshooter.com/2026/12/07/nobe-omniscope-now-available-for-ipad": "2026-12-08T03:01:54.930530+00:00"
+  "https://www.newsshooter.com/2026/12/07/nobe-omniscope-now-available-for-ipad": "2026-12-08T03:01:54.930530+00:00",
+  "https://www.newsshooter.com/2026/12/07/alvins-cables-d-tap-to-usb-c-pd-bidirectional-cable": "2026-12-08T03:01:54.930530+00:00"
  },
  "posted": [
   {
@@ -1428,6 +1429,20 @@
     "https://timeinpixels.com/nobe-omniscope-ipad/#beta-access"
    ],
    "ts": "2026-12-08T03:12:54.557270+00:00"
+  },
+  {
+   "title": "Двунаправленный кабель Alvin’s Cables D-Tap to USB-C PD",
+   "text": "Компания Alvin’s Cables выпустила двунаправленный кабель Alvin’s Cables D-Tap to USB-C PD для питания камер, мониторов и других устройств от аккумуляторов с креплением V-Mount, Gold-Mount или B-Mount. Кабель поддерживает мощность до 100W, протоколы быстрой зарядки и оснащен встроенной системой защиты BMS. Новинка доступна по цене 35.99 долларов США.\n\n#аксессуары #AlvinsCables #съемка",
+   "orig": "Alvin’s Cables D-Tap to USB-C PD Bidirectional Cable",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Alvins-Cables.jpg",
+   "source": "Newsshooter",
+   "tg_id": 157,
+   "url": "https://www.newsshooter.com/2026/12/07/alvins-cables-d-tap-to-usb-c-pd-bidirectional-cable/",
+   "plink": [
+    "Alvin’s Cables D-Tap to USB-C PD",
+    "https://alvinscable.com/products/alvin-s-cables-dtap-to-type-c-pd-bidirectional-quick-charger-cable-usb-c-pd-100w-fast-charging-power-adapter-for-v-mount-gold-mount-battery-for-camera-laptop-phone-24cm-9-5inches"
+   ],
+   "ts": "2026-12-08T03:59:20.266515+00:00"
   }
  ],
  "fails": {},
@@ -1552,7 +1567,7 @@
    ]
   },
   "alvinscable.com": {
-   "n": 9,
+   "n": 10,
    "src": [
     "Newsshooter"
    ]
@@ -1841,7 +1856,7 @@
    ]
   }
  },
- "last_post_ts": 1796699574.5572588,
+ "last_post_ts": 1796702360.2664819,
  "nav_tg": 106,
  "nav_vk": 97
 }
