@@ -526,7 +526,8 @@
   "https://nofilmschool.com/rode-nth-50-wireless-headphones": "2026-12-08T18:01:17.155302+00:00",
   "https://www.cined.com/new-york-city-launches-open-for-production-3-million-filmmaker-fund-film-concierge-services-and-free-indie-films": "2026-12-08T18:01:17.155302+00:00",
   "https://nofilmschool.com/sg-image-7-5mm-f-2-8-fisheye-lens-2678659961": "2026-12-08T18:01:17.155302+00:00",
-  "https://britishcinematographer.co.uk/panavision-appoints-new-managing-directors": "2026-12-08T18:01:17.155302+00:00"
+  "https://britishcinematographer.co.uk/panavision-appoints-new-managing-directors": "2026-12-08T18:01:17.155302+00:00",
+  "https://britishcinematographer.co.uk/rts-craft-design-awards-2026-photography-winners": "2026-12-08T18:01:17.155302+00:00"
  },
  "posted": [
   {
@@ -1560,6 +1561,17 @@
    "url": "https://britishcinematographer.co.uk/panavision-appoints-new-managing-directors/",
    "plink": null,
    "ts": "2026-12-08T18:04:04.207333+00:00"
+  },
+  {
+   "title": "Объявлены лауреаты премии RTS Craft and Design Awards 2026",
+   "text": "Royal Television Society назвала победителей премии RTS Craft & Design Awards 2026 в области телевизионного ремесла и дизайна. В категории постановочной операторской работы награду получил Марк Вульф за сериал Lord of the Flies, а в категории непостановочного видео отмечена команда проекта Secrets of the Bees. Всего BBC завоевала 15 наград в различных номинациях.\n\n#индустрия #BBC #кино",
+   "orig": "Royal Television Society crowns RTS Craft & Design Awards 2026 photography winners",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/06/lord-of-the-flies-3.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 170,
+   "url": "https://britishcinematographer.co.uk/rts-craft-design-awards-2026-photography-winners/",
+   "plink": null,
+   "ts": "2026-12-08T19:31:29.134355+00:00"
   }
  ],
  "fails": {},
@@ -2018,9 +2030,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "rts.org.uk": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1796753044.207322,
+ "last_post_ts": 1796758289.1343453,
  "nav_tg": 106,
  "nav_vk": 97
 }
