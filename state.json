@@ -489,7 +489,8 @@
   "https://www.diyphotography.net/rode-nth-50-wireless-headphones": "2026-12-08T06:01:17.889152+00:00",
   "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii": "2026-12-08T06:01:17.889152+00:00",
   "https://www.newsshooter.com/2026/12/07/3d-film-parts-canon-c50-slim-top-handle-shoe-mount": "2026-12-08T06:01:17.889152+00:00",
-  "https://ymcinema.com/2026/12/08/fujifilm-gfx-eterna-55-firmware-2027-roadmap": "2026-12-08T09:01:21.547076+00:00"
+  "https://ymcinema.com/2026/12/08/fujifilm-gfx-eterna-55-firmware-2027-roadmap": "2026-12-08T09:01:21.547076+00:00",
+  "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback": "2026-12-08T09:01:21.547076+00:00"
  },
  "posted": [
   {
@@ -1446,6 +1447,17 @@
     "https://www.3dfilmparts.com/products/slim-top-handle-shoe-mount-canon-c50"
    ],
    "ts": "2026-12-08T07:24:08.276038+00:00"
+  },
+  {
+   "title": "Обновление прошивки 1.20 для FUJIFILM GFX ETERNA 55",
+   "text": "Компания FUJIFILM выпустила прошивку версии 1.20 для камеры GFX ETERNA 55. Обновление добавляет поддержку приложения ETERNA ProRemote для iPhone и iPad, электронного видоискателя VF-GFXC2 и воспроизведение клипов в формате MXF. Также производитель опубликовал план будущих обновлений на 2027 год.\n\n#ПО #FUJIFILM #кино",
+   "orig": "FUJIFILM GFX ETERNA 55 Firmware 1.20 Released – ETERNA ProRemote App, VF-GFXC2 Viewfinder Support and MXF Playback",
+   "image": "https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-vf-gfxc2-firmware-1-20-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 161,
+   "url": "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback/",
+   "plink": null,
+   "ts": "2026-12-08T09:12:51.916678+00:00"
   }
  ],
  "fails": {},
@@ -1524,7 +1536,7 @@
    ]
   },
   "cvp.com": {
-   "n": 7,
+   "n": 8,
    "src": [
     "CineD"
    ]
@@ -1869,7 +1881,7 @@
    ]
   }
  },
- "last_post_ts": 1796714648.2760289,
+ "last_post_ts": 1796721171.9166691,
  "nav_tg": 106,
  "nav_vk": 97
 }
