@@ -487,7 +487,8 @@
   "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images": "2026-12-08T03:01:54.930530+00:00",
   "https://www.newsshooter.com/2026/12/07/darkfiber-3d-15mm-carbon-rig-landing-gear-quick-stow-stackable-wedges": "2026-12-08T06:01:17.889152+00:00",
   "https://www.diyphotography.net/rode-nth-50-wireless-headphones": "2026-12-08T06:01:17.889152+00:00",
-  "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii": "2026-12-08T06:01:17.889152+00:00"
+  "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii": "2026-12-08T06:01:17.889152+00:00",
+  "https://www.newsshooter.com/2026/12/07/3d-film-parts-canon-c50-slim-top-handle-shoe-mount": "2026-12-08T06:01:17.889152+00:00"
  },
  "posted": [
   {
@@ -1430,6 +1431,20 @@
    "url": "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii/",
    "plink": null,
    "ts": "2026-12-08T06:27:46.414428+00:00"
+  },
+  {
+   "title": "Новое крепление Canon C50 Slim Top Handle Shoe Mount от 3D Film Parts",
+   "text": "Компания 3D Film Parts выпустила аксессуар Canon C50 Slim Top Handle Shoe Mount, добавляющий к штатной ручке камеры три холодных башмака и модульную систему укладки кабелей. Конструкция из армированного стекловолокном TPU добавляет всего 5 мм высоты и весит около 30 граммов. Новинка уже поступила в продажу по цене 63 доллара США.\n\n#аксессуары #3DFilmParts #кино",
+   "orig": "3D Film Parts Canon C50 Slim Top Handle Shoe Mount",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_d9094d42.jpg",
+   "source": "Newsshooter",
+   "tg_id": 160,
+   "url": "https://www.newsshooter.com/2026/12/07/3d-film-parts-canon-c50-slim-top-handle-shoe-mount/",
+   "plink": [
+    "Canon C50 Slim Top Handle Shoe Mount",
+    "https://www.3dfilmparts.com/products/slim-top-handle-shoe-mount-canon-c50"
+   ],
+   "ts": "2026-12-08T07:24:08.276038+00:00"
   }
  ],
  "fails": {},
@@ -1845,9 +1860,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "3dfilmparts.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796711266.4144192,
+ "last_post_ts": 1796714648.2760289,
  "nav_tg": 106,
  "nav_vk": 97
 }
