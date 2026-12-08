@@ -483,7 +483,8 @@
   "https://www.provideocoalition.com/review-rolling-weeks-proton-calendar-extension-achieves-the-impossible-almost": "2026-12-08T00:01:21.749618+00:00",
   "https://www.diyphotography.net/first-images-from-the-nancy-grace-roman-space-telescope-are-here": "2026-12-08T03:01:54.930530+00:00",
   "https://www.newsshooter.com/2026/12/07/nobe-omniscope-now-available-for-ipad": "2026-12-08T03:01:54.930530+00:00",
-  "https://www.newsshooter.com/2026/12/07/alvins-cables-d-tap-to-usb-c-pd-bidirectional-cable": "2026-12-08T03:01:54.930530+00:00"
+  "https://www.newsshooter.com/2026/12/07/alvins-cables-d-tap-to-usb-c-pd-bidirectional-cable": "2026-12-08T03:01:54.930530+00:00",
+  "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images": "2026-12-08T03:01:54.930530+00:00"
  },
  "posted": [
   {
@@ -1443,6 +1444,17 @@
     "https://alvinscable.com/products/alvin-s-cables-dtap-to-type-c-pd-bidirectional-quick-charger-cable-usb-c-pd-100w-fast-charging-power-adapter-for-v-mount-gold-mount-battery-for-camera-laptop-phone-24cm-9-5inches"
    ],
    "ts": "2026-12-08T03:59:20.266515+00:00"
+  },
+  {
+   "title": "NASA опубликовало первые снимки телескопа Nancy Grace Roman",
+   "text": "NASA представило семь дебютных изображений, полученных космическим телескопом Nancy Grace Roman. Основная камера аппарата Wide Field Instrument позволяет проводить съемку в тысячу раз быстрее предшественников, покрывая за один кадр площадь больше полной Луны. Полноценная научная миссия обсерватории должна начаться 1 января 2027 года.\n\n#камеры #NASA #съемка",
+   "orig": "NASA’s Roman Space Telescope releases its first images, including a 10-gigapixel view of the Milky Way’s core",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Nasa-Releases-First-Images-From-Nancy-Grace-Roman-Space-Telescope-16x9-Lead-1.jpg",
+   "source": "DPReview",
+   "tg_id": 158,
+   "url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/",
+   "plink": null,
+   "ts": "2026-12-08T05:04:54.170871+00:00"
   }
  ],
  "fails": {},
@@ -1652,7 +1664,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 28,
+   "n": 36,
    "src": [
     "DPReview"
    ]
@@ -1856,7 +1868,7 @@
    ]
   }
  },
- "last_post_ts": 1796702360.2664819,
+ "last_post_ts": 1796706294.1708624,
  "nav_tg": 106,
  "nav_vk": 97
 }
