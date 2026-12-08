@@ -534,7 +534,8 @@
   "https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun": "2026-12-08T21:01:15.331422+00:00",
   "https://www.dpreview.com/news/a-tilt-shift-lens-for-329-ttartisans-new-24mm-covers-full-frame-and-medium-forma": "2026-12-08T21:01:15.331422+00:00",
   "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00",
-  "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00"
+  "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00",
+  "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1554,6 +1555,20 @@
     "https://luma-touch.com/afterparty/"
    ],
    "ts": "2026-12-08T21:39:53.335066+00:00"
+  },
+  {
+   "title": "Анонсирован полнокадровый объектив TTArtisan Tilt-Shift 24mm f/5.6 ASPH",
+   "text": "Компания TTArtisan представила мануальный объектив Tilt-Shift 24mm f/5.6 ASPH с возможностью коррекции перспективы и управления фокусом. Новинка обеспечивает сдвиг до ±8 мм, наклон до ±8° и имеет круг изображения 66 мм при весе около 599–667 граммов. Модель выпускается для байонетов Sony E, Nikon Z, Canon RF, Leica L и Fujifilm GFX по цене 330 долларов.\n\n#оптика #TTArtisan #фото",
+   "orig": "TTArtisan’s New Full-Frame 24mm f/5.6 Tilt-Shift Lens Costs Just $330",
+   "image": "https://petapixel.com/assets/uploads/2026/12/TTArtisan-Tilt-Shift-24mm-F5.6-ASPH-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 174,
+   "url": "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330/",
+   "plink": [
+    "Tilt-Shift 24mm f/5.6 ASPH",
+    "https://ttartisan.store/products/tilt-shift-24mm-f5-6-asph"
+   ],
+   "ts": "2026-12-08T22:01:37.047147+00:00"
   }
  ],
  "fails": {},
@@ -2030,9 +2045,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "ttartisan.store": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796765993.3350554,
+ "last_post_ts": 1796767297.0471337,
  "nav_tg": 106,
  "nav_vk": 97
 }
