@@ -535,7 +535,8 @@
   "https://www.dpreview.com/news/a-tilt-shift-lens-for-329-ttartisans-new-24mm-covers-full-frame-and-medium-forma": "2026-12-08T21:01:15.331422+00:00",
   "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00",
   "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00",
-  "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330": "2026-12-08T21:01:15.331422+00:00"
+  "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330": "2026-12-08T21:01:15.331422+00:00",
+  "https://nofilmschool.com/diy-rain-machine-film": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1569,6 +1570,17 @@
     "https://ttartisan.store/products/tilt-shift-24mm-f5-6-asph"
    ],
    "ts": "2026-12-08T22:01:37.047147+00:00"
+  },
+  {
+   "title": "Создание самодельной дождевой установки для съемок",
+   "text": "Инди-кинематографист и оператор Спенсер Сакураи поделился опытом создания бюджетной дождевой установки из ПВХ-труб и спринклерных насадок. Конструкция длиной около 20 футов монтируется на стойки с помощью зажимов и требует подвеса для предотвращения провисания трубы под весом воды. Для эффективной видимости капель в кадре автор рекомендует использовать контровой свет.\n\n#опыт #фильм #съемка",
+   "orig": "How to Make a Rain Machine for Your Set",
+   "image": "https://nofilmschool.com/media-library/a-person-in-a-yellow-raincoat-crouches-by-a-flooded-curb-during-a-heavy-downpour.jpg?id=68862961&width=980",
+   "source": "No Film School",
+   "tg_id": 175,
+   "url": "https://nofilmschool.com/diy-rain-machine-film",
+   "plink": null,
+   "ts": "2026-12-08T22:34:16.908324+00:00"
   }
  ],
  "fails": {},
@@ -1873,9 +1885,10 @@
    ]
   },
   "arri.com": {
-   "n": 2,
+   "n": 3,
    "src": [
-    "CineD"
+    "CineD",
+    "No Film School"
    ]
   },
   "shop.lomography.com": {
@@ -2051,9 +2064,45 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "skool.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "jmfx.net": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "zacuto.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "if.com.au": {
+   "n": 2,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "help.aputure.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "blog.ansi.org": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796767297.0471337,
+ "last_post_ts": 1796769256.9083111,
  "nav_tg": 106,
  "nav_vk": 97
 }
