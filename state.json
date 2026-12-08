@@ -486,7 +486,8 @@
   "https://www.newsshooter.com/2026/12/07/alvins-cables-d-tap-to-usb-c-pd-bidirectional-cable": "2026-12-08T03:01:54.930530+00:00",
   "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images": "2026-12-08T03:01:54.930530+00:00",
   "https://www.newsshooter.com/2026/12/07/darkfiber-3d-15mm-carbon-rig-landing-gear-quick-stow-stackable-wedges": "2026-12-08T06:01:17.889152+00:00",
-  "https://www.diyphotography.net/rode-nth-50-wireless-headphones": "2026-12-08T06:01:17.889152+00:00"
+  "https://www.diyphotography.net/rode-nth-50-wireless-headphones": "2026-12-08T06:01:17.889152+00:00",
+  "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii": "2026-12-08T06:01:17.889152+00:00"
  },
  "posted": [
   {
@@ -1418,6 +1419,17 @@
    "url": "https://www.dpreview.com/news/nasa-nancy-grace-roman-telescope-first-images/",
    "plink": null,
    "ts": "2026-12-08T05:04:54.170871+00:00"
+  },
+  {
+   "title": "Анонс компактных кейсов для карт памяти PolarPro Slate Air и Slate II",
+   "text": "Компания PolarPro представила защитные кейсы для карт памяти Slate Air и Slate II в алюминиевом корпусе с порошковым покрытием и влагозащитным уплотнением. Модель Slate Air вмещает один модульный вставка-вкладыш на выбор, а более крупная Slate II позволяет устанавливать сразу два вкладыша для различных типов носителей, включая SD, microSD, CFexpress Type A и Type B. Розничная цена Slate Air составляет 44.99 USD, а Slate II — 59.99 USD.\n\n#накопители #PolarPro #съемка",
+   "orig": "PolarPro Slate Air & Slate II",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-13.56.47-740x429.webp",
+   "source": "Newsshooter",
+   "tg_id": 159,
+   "url": "https://www.newsshooter.com/2026/12/07/polarpro-slate-air-slate-ii/",
+   "plink": null,
+   "ts": "2026-12-08T06:27:46.414428+00:00"
   }
  ],
  "fails": {},
@@ -1827,9 +1839,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "polarpro.com": {
+   "n": 3,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796706294.1708624,
+ "last_post_ts": 1796711266.4144192,
  "nav_tg": 106,
  "nav_vk": 97
 }
