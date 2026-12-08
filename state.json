@@ -495,7 +495,8 @@
   "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc": "2026-12-08T09:01:21.547076+00:00",
   "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading": "2026-12-08T12:01:20.865028+00:00",
   "https://britishcinematographer.co.uk/entries-open-for-2027-edition-of-1-4-awards": "2026-12-08T12:01:20.865028+00:00",
-  "https://britishcinematographer.co.uk/golden-globes-announces-nominees-for-84th-annual-awards": "2026-12-08T12:01:20.865028+00:00"
+  "https://britishcinematographer.co.uk/golden-globes-announces-nominees-for-84th-annual-awards": "2026-12-08T12:01:20.865028+00:00",
+  "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed": "2026-12-08T12:01:20.865028+00:00"
  },
  "posted": [
   {
@@ -1463,6 +1464,17 @@
    "url": "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc/",
    "plink": null,
    "ts": "2026-12-08T11:05:05.969987+00:00"
+  },
+  {
+   "title": "Объявлены лауреаты премии British Independent Film Awards 2026",
+   "text": "В Великобритании назвали победителей премии British Independent Film Awards. Лидером по количеству наград стала драма I See Buildings Fall Like Lightning, забравшая пять призов, включая категории за лучший независимый фильм и лучшую режиссуру (Клио Барнард). За операторскую работу в картине A Long Winter был отмечен Андре Турпин.\n\n#индустрия #BIFA #кино",
+   "orig": "Winners of British Independent Film Awards 2026 revealed – I See Buildings Fall Like Lightning leads",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/buildings.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 164,
+   "url": "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed/",
+   "plink": null,
+   "ts": "2026-12-08T12:10:14.300701+00:00"
   }
  ],
  "fails": {},
@@ -1900,7 +1912,7 @@
    ]
   }
  },
- "last_post_ts": 1796727905.9699783,
+ "last_post_ts": 1796731814.3006914,
  "nav_tg": 106,
  "nav_vk": 97
 }
