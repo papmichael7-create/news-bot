@@ -533,7 +533,8 @@
   "https://www.dpreview.com/articles/what-does-the-fujifilm-x-t6-offer-over-the-already-very-good-x-t5": "2026-12-08T21:01:15.331422+00:00",
   "https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun": "2026-12-08T21:01:15.331422+00:00",
   "https://www.dpreview.com/news/a-tilt-shift-lens-for-329-ttartisans-new-24mm-covers-full-frame-and-medium-forma": "2026-12-08T21:01:15.331422+00:00",
-  "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00"
+  "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00",
+  "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1539,6 +1540,20 @@
    "url": "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight/",
    "plink": null,
    "ts": "2026-12-08T21:07:14.059351+00:00"
+  },
+  {
+   "title": "LumaTouch выпустила AfterParty для подготовки видео к публикации",
+   "text": "Компания LumaTouch представила AfterParty, новое приложение для подготовки и оптимизации видеоматериалов под требования различных онлайн-платформ. Программа помогает управлять версиями видео, кадрированием, титрами, превью и сопутствующими активами в едином интерфейсе. Приложение доступно для Mac и iOS по подписке от 14.99 долларов в месяц с семидневным бесплатным периодом.\n\n#ПО #LumaTouch #видео",
+   "orig": "A First Look at AfterParty, a New “Platform Prep” Video Application From the Creators of LumaFusion",
+   "image": "https://nofilmschool.com/media-library/afterparty-video-editor-ad-with-the-slogan-one-edit-six-platforms-and-social-media-icons.jpg?id=68863605&width=980",
+   "source": "No Film School",
+   "tg_id": 173,
+   "url": "https://nofilmschool.com/afterparty-lumatouch",
+   "plink": [
+    "AfterParty",
+    "https://luma-touch.com/afterparty/"
+   ],
+   "ts": "2026-12-08T21:39:53.335066+00:00"
   }
  ],
  "fails": {},
@@ -2009,9 +2024,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "luma-touch.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796764034.0593405,
+ "last_post_ts": 1796765993.3350554,
  "nav_tg": 106,
  "nav_vk": 97
 }
