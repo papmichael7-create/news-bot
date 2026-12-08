@@ -496,7 +496,8 @@
   "https://www.cined.com/deity-sidus-tc-sync-1-9-released-overlapping-audio-tracks-6k-and-8k-xml-presets-and-improved-timecode-reading": "2026-12-08T12:01:20.865028+00:00",
   "https://britishcinematographer.co.uk/entries-open-for-2027-edition-of-1-4-awards": "2026-12-08T12:01:20.865028+00:00",
   "https://britishcinematographer.co.uk/golden-globes-announces-nominees-for-84th-annual-awards": "2026-12-08T12:01:20.865028+00:00",
-  "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed": "2026-12-08T12:01:20.865028+00:00"
+  "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed": "2026-12-08T12:01:20.865028+00:00",
+  "https://britishcinematographer.co.uk/o-g-s-gnarliness-godzillas-gatherings": "2026-12-08T12:01:20.865028+00:00"
  },
  "posted": [
   {
@@ -1475,6 +1476,17 @@
    "url": "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed/",
    "plink": null,
    "ts": "2026-12-08T12:10:14.300701+00:00"
+  },
+  {
+   "title": "Создатели Godzilla Minus Zero рассказали о работе над VFX",
+   "text": "Режиссер Такаси Ямадзаки поделился подробностями производства фильма Godzilla Minus Zero. Команда из 41 специалиста по визуальным эффектам тесно сотрудничала с оператором Кодзо Сибасаки и художником-постановщиком Анри Дзёдзё на протяжении всей подготовки и съемок. Благодаря тесной коммуникации каждый созданный кадр вошел в финальную версию картины.\n\n#опыт #фильм #кино",
+   "orig": "O.G.s: Gnarliness, Godzillas & gatherings",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/godzilla.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 165,
+   "url": "https://britishcinematographer.co.uk/o-g-s-gnarliness-godzillas-gatherings/",
+   "plink": null,
+   "ts": "2026-12-08T13:32:56.487781+00:00"
   }
  ],
  "fails": {},
@@ -1910,9 +1922,27 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "hpaonline.com": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
+  },
+  "womennmedia.com": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
+  },
+  "wfpp.columbia.edu": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1796731814.3006914,
+ "last_post_ts": 1796736776.4877715,
  "nav_tg": 106,
  "nav_vk": 97
 }
