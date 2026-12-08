@@ -537,7 +537,8 @@
   "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00",
   "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330": "2026-12-08T21:01:15.331422+00:00",
   "https://nofilmschool.com/diy-rain-machine-film": "2026-12-08T21:01:15.331422+00:00",
-  "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks": "2026-12-08T21:01:15.331422+00:00"
+  "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks": "2026-12-08T21:01:15.331422+00:00",
+  "https://nofilmschool.com/he-2026-black-list": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1593,6 +1594,17 @@
    "url": "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks/",
    "plink": null,
    "ts": "2026-12-08T22:51:42.684641+00:00"
+  },
+  {
+   "title": "Опубликован список лучших неэкранизированных сценариев The Black List 2026",
+   "text": "Франклин Леонард представил ежегодный индустриальный рейтинг The Black List за 2026 год, составленный на основе отзывов руководителей голливудских студий. В список вошли 26 популярных нереализованных киносценариев, набравших наибольшее количество упоминаний в течение года. Полный перечень текстов доступен на официальном сайте проекта.\n\n#индустрия #кино",
+   "orig": "See What Made The 2026 Black List",
+   "image": "https://nofilmschool.com/media-library/the-2026-black-list.jpg?id=34050377&width=980",
+   "source": "No Film School",
+   "tg_id": 177,
+   "url": "https://nofilmschool.com/he-2026-black-list",
+   "plink": null,
+   "ts": "2026-12-08T23:32:01.062141+00:00"
   }
  ],
  "fails": {},
@@ -2112,9 +2124,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "blcklst.com": {
+   "n": 2,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796770302.6846282,
+ "last_post_ts": 1796772721.062128,
  "nav_tg": 106,
  "nav_vk": 97
 }
