@@ -536,7 +536,8 @@
   "https://www.newsshooter.com/2026/12/08/aputure-vega-an-all-in-one-full-color-ellipsoidal-spotlight": "2026-12-08T21:01:15.331422+00:00",
   "https://nofilmschool.com/afterparty-lumatouch": "2026-12-08T21:01:15.331422+00:00",
   "https://petapixel.com/2026/12/08/ttartisans-new-full-frame-24mm-f-5-6-tilt-shift-lens-costs-just-330": "2026-12-08T21:01:15.331422+00:00",
-  "https://nofilmschool.com/diy-rain-machine-film": "2026-12-08T21:01:15.331422+00:00"
+  "https://nofilmschool.com/diy-rain-machine-film": "2026-12-08T21:01:15.331422+00:00",
+  "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks": "2026-12-08T21:01:15.331422+00:00"
  },
  "posted": [
   {
@@ -1581,6 +1582,17 @@
    "url": "https://nofilmschool.com/diy-rain-machine-film",
    "plink": null,
    "ts": "2026-12-08T22:34:16.908324+00:00"
+  },
+  {
+   "title": "Kodak возвращается на рынок микрофильмов с новой линейкой материалов",
+   "text": "Компания Kodak объявила о возвращении на рынок микрофильмов и планирует выпустить новую линейку архивных и дублирующих пленок в 2027 году. Новые продукты рассчитаны на срок хранения до 500 лет и позиционируются как защищенный от кибератак носитель для государственных и образовательных учреждений. Продажи будут осуществляться по всему миру эксклюзивно через компанию Genus.\n\n#накопители #Kodak #видео",
+   "orig": "Kodak is bringing back microfilm, pitching it as a hedge against cyberattacks",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/microfilm-roll-16x9-Lead-1.jpg",
+   "source": "DPReview",
+   "tg_id": 176,
+   "url": "https://www.dpreview.com/news/kodak-is-bringing-back-microfilm-pitching-it-as-a-hedge-against-cyberattacks/",
+   "plink": null,
+   "ts": "2026-12-08T22:51:42.684641+00:00"
   }
  ],
  "fails": {},
@@ -1788,7 +1800,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 36,
+   "n": 43,
    "src": [
     "DPReview"
    ]
@@ -2102,7 +2114,7 @@
    ]
   }
  },
- "last_post_ts": 1796769256.9083111,
+ "last_post_ts": 1796770302.6846282,
  "nav_tg": 106,
  "nav_vk": 97
 }
