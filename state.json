@@ -509,7 +509,8 @@
   "https://www.dpreview.com/opinion/will-the-real-modern-d500-please-stand-up": "2026-12-08T15:01:19.233108+00:00",
   "https://www.cined.com/owc-thunderbay-dual-introduced-two-bay-thunderbolt-5-raid-hdmi-2-1-2-5gbe-built-in-dock": "2026-12-08T15:01:19.233108+00:00",
   "https://britishcinematographer.co.uk/manchester-film-festival-announces-2027-dates": "2026-12-08T15:01:19.233108+00:00",
-  "https://petapixel.com/2026/12/08/obsbots-new-tail-air-2-ptzr-camera-automatically-frames-your-subject": "2026-12-08T15:01:19.233108+00:00"
+  "https://petapixel.com/2026/12/08/obsbots-new-tail-air-2-ptzr-camera-automatically-frames-your-subject": "2026-12-08T15:01:19.233108+00:00",
+  "https://britishcinematographer.co.uk/jackson-montemayor-seized": "2026-12-08T15:01:19.233108+00:00"
  },
  "posted": [
   {
@@ -1499,6 +1500,17 @@
    "url": "https://britishcinematographer.co.uk/o-g-s-gnarliness-godzillas-gatherings/",
    "plink": null,
    "ts": "2026-12-08T13:32:56.487781+00:00"
+  },
+  {
+   "title": "Оператор Джексон Монтемайор о съемках документального фильма Seized",
+   "text": "Оператор документального фильма Seized Джексон Монтемайор рассказал об особенностях визуального решения картины. Для съемок использовались камера Sony FX6 с переменной системой ND-фильтров, винтажные объективы Contax Zeiss и световые приборы LiteMat 8. Проект создавался на протяжении двух с половиной лет.\n\n#опыт #документалка #кино",
+   "orig": "Jackson Montemayor / Seized",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/seized.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 166,
+   "url": "https://britishcinematographer.co.uk/jackson-montemayor-seized/",
+   "plink": null,
+   "ts": "2026-12-08T15:26:30.116329+00:00"
   }
  ],
  "fails": {},
@@ -1952,7 +1964,7 @@
    ]
   }
  },
- "last_post_ts": 1796736776.4877715,
+ "last_post_ts": 1796743590.116319,
  "nav_tg": 106,
  "nav_vk": 97
 }
