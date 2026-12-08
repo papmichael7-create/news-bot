@@ -491,7 +491,8 @@
   "https://www.newsshooter.com/2026/12/07/3d-film-parts-canon-c50-slim-top-handle-shoe-mount": "2026-12-08T06:01:17.889152+00:00",
   "https://ymcinema.com/2026/12/08/fujifilm-gfx-eterna-55-firmware-2027-roadmap": "2026-12-08T09:01:21.547076+00:00",
   "https://www.cined.com/fujifilm-gfx-eterna-55-firmware-1-20-released-eterna-proremote-app-vf-gfxc2-viewfinder-support-and-mxf-playback": "2026-12-08T09:01:21.547076+00:00",
-  "https://www.provideocoalition.com/review-obsbot-tail-air-2-and-tail-2-adv": "2026-12-08T09:01:21.547076+00:00"
+  "https://www.provideocoalition.com/review-obsbot-tail-air-2-and-tail-2-adv": "2026-12-08T09:01:21.547076+00:00",
+  "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc": "2026-12-08T09:01:21.547076+00:00"
  },
  "posted": [
   {
@@ -1470,6 +1471,17 @@
    "url": "https://www.provideocoalition.com/review-obsbot-tail-air-2-and-tail-2-adv/",
    "plink": null,
    "ts": "2026-12-08T10:13:00.667641+00:00"
+  },
+  {
+   "title": "Памяти Фредди Фрэнсиса: эволюция легендарного оператора",
+   "text": "Британское общество кинематографистов опубликовало материал о жизни и творческом пути выдающегося оператора и режиссера Фредди Фрэнсиса. За свою долгую карьеру он работал над такими картинами, как The Elephant Man, Glory и The Straight Story. Его вклад в развитие операторского искусства оставил значительный след в истории мирового кинопроизводства.\n\n#опыт #фильм #кино",
+   "orig": "BSC Heritage Series / Freddie Francis BSC",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/freddie-francis.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 163,
+   "url": "https://britishcinematographer.co.uk/bsc-heritage-series-freddie-francis-bsc/",
+   "plink": null,
+   "ts": "2026-12-08T11:05:05.969987+00:00"
   }
  ],
  "fails": {},
@@ -1905,7 +1917,7 @@
    ]
   }
  },
- "last_post_ts": 1796724780.6676292,
+ "last_post_ts": 1796727905.9699783,
  "nav_tg": 106,
  "nav_vk": 97
 }
