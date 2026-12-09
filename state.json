@@ -562,7 +562,8 @@
   "https://www.newsshooter.com/2026/12/08/meike-35mm-f1-2-mix-aps-c-autofocus-lens": "2026-12-09T09:01:28.821173+00:00",
   "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling": "2026-12-09T09:01:28.821173+00:00",
   "https://www.cined.com/sony-open-gate-hack-arcane-lantern-comes-to-a7-iv-fx3-fx30-and-fx6-32-full-sensor-5-7k-and-ram-only-patches": "2026-12-09T09:01:28.821173+00:00",
-  "https://www.diyphotography.net/godox-a2-smartphone-xenon-flash-update": "2026-12-09T09:01:28.821173+00:00"
+  "https://www.diyphotography.net/godox-a2-smartphone-xenon-flash-update": "2026-12-09T09:01:28.821173+00:00",
+  "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface": "2026-12-09T09:01:28.821173+00:00"
  },
  "posted": [
   {
@@ -1690,6 +1691,20 @@
     "https://www.terra-master.com/products/d4-321"
    ],
    "ts": "2026-12-09T08:16:34.377645+00:00"
+  },
+  {
+   "title": "Анонс таймкод-конвертера и аудиоинтерфейса KLOX One",
+   "text": "Компания Phazed Logic анонсировала устройство KLOX One, совмещающее функции таймкод-конвертера и аудиоинтерфейса 4x4 USB для живых выступлений. Прибор обеспечивает два источника таймкода с автоматическим переключением и поддерживает одновременный вывод пяти форматов через один кабель USB-C.\n\n#звук #PhazedLogic",
+   "orig": "PHAZED LOGIC KLOX One– timecode converter & 4×4 USB audio interface",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_1ab1ffa2.jpg",
+   "source": "Newsshooter",
+   "tg_id": 185,
+   "url": "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface/",
+   "plink": [
+    "KLOX One",
+    "https://www.phazedlogik.com/"
+   ],
+   "ts": "2026-12-09T09:51:42.548905+00:00"
   }
  ],
  "fails": {},
@@ -2245,9 +2260,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "phazedlogik.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796804194.3776352,
+ "last_post_ts": 1796809902.5488951,
  "nav_tg": 106,
  "nav_vk": 97
 }
