@@ -553,7 +553,8 @@
   "https://petapixel.com/2026/12/08/neewers-40-rr01-led-light-rolls-up-like-a-tape-measure": "2026-12-09T03:01:26.413283+00:00",
   "https://www.newsshooter.com/2026/12/08/red-komodo-x-essentials-pack-reduced-to-7995-usd": "2026-12-09T03:01:26.413283+00:00",
   "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger": "2026-12-09T03:01:26.413283+00:00",
-  "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam": "2026-12-09T03:01:26.413283+00:00"
+  "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam": "2026-12-09T03:01:26.413283+00:00",
+  "https://www.newsshooter.com/2026/12/08/owc-usb4-portable-dock": "2026-12-09T03:01:26.413283+00:00"
  },
  "posted": [
   {
@@ -1667,6 +1668,17 @@
     "https://modstream.io/"
    ],
    "ts": "2026-12-09T04:25:11.811981+00:00"
+  },
+  {
+   "title": "Анонсирован портативный хаб OWC USB4 Portable Dock",
+   "text": "Компания OWC представила компактный хаб OWC USB4 Portable Dock с поддержкой подключения двух мониторов до 4K120 и сквозной зарядки до 75 Вт. Устройство оснащено двумя портами HDMI 2.1, разъемом 2.5Gb Ethernet и четырьмя портами USB со скоростью до 10 Гбит/с. Новинка уже поступила в продажу по цене 109.99 долларов США.\n\n#аксессуары #OWC #видео",
+   "orig": "OWC USB4 Portable Dock",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-9.40.10.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 182,
+   "url": "https://www.newsshooter.com/2026/12/08/owc-usb4-portable-dock/",
+   "plink": null,
+   "ts": "2026-12-09T05:20:01.633426+00:00"
   }
  ],
  "fails": {},
@@ -2218,7 +2230,7 @@
    ]
   }
  },
- "last_post_ts": 1796790311.81197,
+ "last_post_ts": 1796793601.6334178,
  "nav_tg": 106,
  "nav_vk": 97
 }
