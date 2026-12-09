@@ -556,7 +556,8 @@
   "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam": "2026-12-09T03:01:26.413283+00:00",
   "https://www.newsshooter.com/2026/12/08/owc-usb4-portable-dock": "2026-12-09T03:01:26.413283+00:00",
   "https://nofilmschool.com/winter-holiday-deals-2026": "2026-12-09T06:01:12.473725+00:00",
-  "https://www.blackmagicdesign.com/support/family/video-and-audio-monitoring": "2026-12-09T06:01:12.473725+00:00"
+  "https://www.blackmagicdesign.com/support/family/video-and-audio-monitoring": "2026-12-09T06:01:12.473725+00:00",
+  "https://www.newsshooter.com/2026/12/08/terramaster-d4-321-4-bay-das-with-10gbps-usb-connectivity-up-to-128tb-capacity": "2026-12-09T06:01:12.473725+00:00"
  },
  "posted": [
   {
@@ -1681,6 +1682,20 @@
    "url": "https://www.blackmagicdesign.com/support/family/video-and-audio-monitoring",
    "plink": null,
    "ts": "2026-12-09T06:39:47.450279+00:00"
+  },
+  {
+   "title": "Анонсировано 4-дисковое DAS-хранилище TerraMaster D4-321",
+   "text": "Компания TerraMaster представила настольное хранилище данных TerraMaster D4-321 с поддержкой четырех накопителей суммарным объемом до 128 ТБ. Устройство оснащено интерфейсом USB 3.2 Gen 2 с пропускной способностью 10 Гбит/с и поддерживает горячую замену дисков без использования инструментов. Стоимость новинки составляет 199.99 долларов США.\n\n#накопители #TerraMaster #видео",
+   "orig": "TerraMaster D4-321 4-Bay DAS with 10Gbps USB Connectivity & Up to 128TB Capacity",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/1.jpg",
+   "source": "Newsshooter",
+   "tg_id": 184,
+   "url": "https://www.newsshooter.com/2026/12/08/terramaster-d4-321-4-bay-das-with-10gbps-usb-connectivity-up-to-128tb-capacity/",
+   "plink": [
+    "TerraMaster D4-321",
+    "https://www.terra-master.com/products/d4-321"
+   ],
+   "ts": "2026-12-09T08:16:34.377645+00:00"
   }
  ],
  "fails": {},
@@ -2230,9 +2245,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "terra-master.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796798387.4502711,
+ "last_post_ts": 1796804194.3776352,
  "nav_tg": 106,
  "nav_vk": 97
 }
