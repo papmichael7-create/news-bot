@@ -586,7 +586,8 @@
   "https://nofilmschool.com/naked-gun-writers-development-hell": "2026-12-09T18:03:02.421116+00:00",
   "https://nofilmschool.com/brandon-feldman-canopy": "2026-12-09T18:03:02.421116+00:00",
   "https://www.dpreview.com/articles/the-dpreview-community-shares-their-most-memorable-photos": "2026-12-09T18:03:02.421116+00:00",
-  "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026": "2026-12-09T18:03:02.421116+00:00"
+  "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026": "2026-12-09T18:03:02.421116+00:00",
+  "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens": "2026-12-09T18:03:02.421116+00:00"
  },
  "posted": [
   {
@@ -1673,6 +1674,17 @@
    "url": "https://ymcinema.com/2026/12/09/hollywood-film-cinematography-2026/",
    "plink": null,
    "ts": "2026-12-09T17:05:34.587113+00:00"
+  },
+  {
+   "title": "Анонсирован мануальный тилт-шифт объектив TTArtisan 24mm f/5.6 ASPH",
+   "text": "Компания TTArtisan представила широкоугольный объектив 24mm f/5.6 ASPH с функциями тилта и шифта стоимостью 329 долларов. Новинка с ручной фокусировкой получила большой круг покрытия диаметром 66 мм, сдвиг до 8 мм и наклон до 8 градусов. Модель выпускается для байонетов Sony E, Nikon Z, Canon RF, L-mount и Fujifilm GFX, причем версия для среднего формата (GFX) не поддерживает функцию тилта.\n\n#оптика #TTArtisan #фото",
+   "orig": "TTArtisan’s $329 Tilt-Shift Lens Lets You Fix Perspective Without Photoshop",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/6-0_9761a207-21e6-42a5-b0ef-7f3d04a94d93.jpg",
+   "source": "DIY Photography",
+   "tg_id": 192,
+   "url": "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens/",
+   "plink": null,
+   "ts": "2026-12-09T18:30:55.380429+00:00"
   }
  ],
  "fails": {},
@@ -2152,9 +2164,10 @@
    ]
   },
   "ttartisan.store": {
-   "n": 1,
+   "n": 2,
    "src": [
-    "Equipment | PetaPixel"
+    "Equipment | PetaPixel",
+    "DIY Photography"
    ]
   },
   "skool.com": {
@@ -2248,7 +2261,7 @@
    ]
   }
  },
- "last_post_ts": 1796835934.5871043,
+ "last_post_ts": 1796841055.3804197,
  "nav_tg": 106,
  "nav_vk": 97
 }
