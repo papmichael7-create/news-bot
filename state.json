@@ -595,7 +595,8 @@
   "https://nofilmschool.com/dji-osmo-pocket-4p-firmware-update": "2026-12-09T21:01:29.972674+00:00",
   "https://nofilmschool.com/frank-miller-batman-quote": "2026-12-09T21:01:29.972674+00:00",
   "https://nofilmschool.com/blackmagic-raw-player-update-6-1": "2026-12-09T21:01:29.972674+00:00",
-  "https://nofilmschool.com/costume-designer-lynn-ollie-transplant": "2026-12-09T21:01:29.972674+00:00"
+  "https://nofilmschool.com/costume-designer-lynn-ollie-transplant": "2026-12-09T21:01:29.972674+00:00",
+  "https://nofilmschool.com/aputure-vega-introduced": "2026-12-09T21:01:29.972674+00:00"
  },
  "posted": [
   {
@@ -1682,6 +1683,20 @@
    "url": "https://nofilmschool.com/sundance-2027-lineup",
    "plink": null,
    "ts": "2026-12-09T20:25:33.235438+00:00"
+  },
+  {
+   "title": "Aputure анонсировала полноцветный профильный прибор VEGA",
+   "text": "Компания Aputure представила VEGA, свой первый полноцветный эллипсоидный прожектор для театра, живых мероприятий и вещания. Устройство работает на базе светового движка BLAIR-CG с расширенным красным спектром и поддерживает управление по протоколам DMX, Art-Net, sACN и CRMX. На старте продаж в начале нового года будут доступны четыре фиксированных объектива и два зум-объектива из линейки Aputure VEGA Gazen. Стоимость прибора производитель не раскрывает.\n\n#свет #Aputure #видео",
+   "orig": "A First Look at VEGA, Aputure’s First Product in Its New Theatrical and Live Event Line",
+   "image": "https://nofilmschool.com/media-library/aputure-vega-stage-spotlight-shines-a-bright-beam-against-a-golden-background.jpg?id=68880696&width=980",
+   "source": "No Film School",
+   "tg_id": 195,
+   "url": "https://nofilmschool.com/aputure-vega-introduced",
+   "plink": [
+    "VEGA",
+    "https://aputure.com/en-US/products/vega?Title=Default+Title"
+   ],
+   "ts": "2026-12-09T21:27:29.146643+00:00"
   }
  ],
  "fails": {},
@@ -2256,9 +2271,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "aputure.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796847933.2354305,
+ "last_post_ts": 1796851649.1466296,
  "nav_tg": 106,
  "nav_vk": 97
 }
