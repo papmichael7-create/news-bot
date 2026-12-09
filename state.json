@@ -574,7 +574,8 @@
   "https://www.cined.com/dji-osmo-pocket-4p-firmware-update-released-automatic-d-log-switch-at-3x-film-tone-for-photos-auto-media-transfer-for-more-phones": "2026-12-09T15:01:20.360737+00:00",
   "https://britishcinematographer.co.uk/wilhelm-kuhn-thomas-walser-her-song": "2026-12-09T15:01:20.360737+00:00",
   "https://britishcinematographer.co.uk/bfi-announces-2027-highlights": "2026-12-09T15:01:20.360737+00:00",
-  "https://britishcinematographer.co.uk/academy-womens-luncheon-2026": "2026-12-09T15:01:20.360737+00:00"
+  "https://britishcinematographer.co.uk/academy-womens-luncheon-2026": "2026-12-09T15:01:20.360737+00:00",
+  "https://britishcinematographer.co.uk/matt-perren-craving-my-british-cowboy": "2026-12-09T15:01:20.360737+00:00"
  },
  "posted": [
   {
@@ -1647,6 +1648,17 @@
     "https://www.blackmagicdesign.com/support/"
    ],
    "ts": "2026-12-09T13:02:16.815289+00:00"
+  },
+  {
+   "title": "Специфика вертикального сторителлинга и съемки микродрам",
+   "text": "Оператор Мэтт Перрен рассказал об особенностях производства вертикальных микродрам, которые набирают популярность на стриминговых платформах. Такие проекты отличаются крайне сжатыми сроками съемок и бюджетами в диапазоне от 100 до 400 тысяч фунтов стерлингов. При этом современные микродрамы все чаще предполагают работу с самыми разными форматами.\n\n#опыт #сериал #кино",
+   "orig": "Matt Perren / Craving My British Cowboy",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/cowboy.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 188,
+   "url": "https://britishcinematographer.co.uk/matt-perren-craving-my-british-cowboy/",
+   "plink": null,
+   "ts": "2026-12-09T15:04:23.711524+00:00"
   }
  ],
  "fails": {},
@@ -2210,7 +2222,7 @@
    ]
   }
  },
- "last_post_ts": 1796821336.8152766,
+ "last_post_ts": 1796828663.7115114,
  "nav_tg": 106,
  "nav_vk": 97
 }
