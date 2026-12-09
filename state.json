@@ -565,7 +565,8 @@
   "https://www.diyphotography.net/godox-a2-smartphone-xenon-flash-update": "2026-12-09T09:01:28.821173+00:00",
   "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface": "2026-12-09T09:01:28.821173+00:00",
   "https://britishcinematographer.co.uk/braxton-molinaro-annie": "2026-12-09T12:01:19.320622+00:00",
-  "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries": "2026-12-09T12:01:19.320622+00:00"
+  "https://www.cined.com/hollyland-solidcom-se-2-launched-1-9ghz-dect-up-to-eight-users-and-swappable-batteries": "2026-12-09T12:01:19.320622+00:00",
+  "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1": "2026-12-09T12:01:19.320622+00:00"
  },
  "posted": [
   {
@@ -1707,6 +1708,20 @@
     "https://www.phazedlogik.com/"
    ],
    "ts": "2026-12-09T09:51:42.548905+00:00"
+  },
+  {
+   "title": "Blackmagic Design выпустила Blackmagic RAW Player 6.1 SDK",
+   "text": "Компания Blackmagic Design выпустила Blackmagic RAW Player 6.1 SDK с поддержкой клипов Blackmagic RAW для камер Sony FX6 и Panasonic SHX1. Обновление также добавляет совместимость с Apple Media Extensions. Новая версия доступна для скачивания на сайте разработчика.\n\n#ПО #Blackmagic #видео",
+   "orig": "Blackmagic RAW 6.1",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_c387194.jpg",
+   "source": "Newsshooter",
+   "tg_id": 187,
+   "url": "https://www.newsshooter.com/2026/12/09/blackmagic-raw-6-1/",
+   "plink": [
+    "Blackmagic RAW Player 6.1 SDK",
+    "https://www.blackmagicdesign.com/support/"
+   ],
+   "ts": "2026-12-09T13:02:16.815289+00:00"
   }
  ],
  "fails": {},
@@ -1877,7 +1892,7 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 5,
+   "n": 6,
    "src": [
     "Newsshooter",
     "CineD"
@@ -2270,7 +2285,7 @@
    ]
   }
  },
- "last_post_ts": 1796809902.5488951,
+ "last_post_ts": 1796821336.8152766,
  "nav_tg": 106,
  "nav_vk": 97
 }
