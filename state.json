@@ -544,7 +544,8 @@
   "https://www.provideocoalition.com/lumatouch-afterparty-video-platform-prep": "2026-12-09T00:01:29.762101+00:00",
   "https://www.provideocoalition.com/fujifilm-x-t6-leica-q3-43-monochrom-week": "2026-12-09T00:01:29.762101+00:00",
   "https://www.dpreview.com/news/apples-2026-iphone-app-of-the-year-is-a-camera-app-not-boring-camera": "2026-12-09T00:01:29.762101+00:00",
-  "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute": "2026-12-09T00:01:29.762101+00:00"
+  "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute": "2026-12-09T00:01:29.762101+00:00",
+  "https://petapixel.com/2026/12/08/meike-announces-450-mix-35mm-f-1-2-aps-c-lens": "2026-12-09T00:01:29.762101+00:00"
  },
  "posted": [
   {
@@ -1622,6 +1623,17 @@
    "url": "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute/",
    "plink": null,
    "ts": "2026-12-09T00:14:33.198770+00:00"
+  },
+  {
+   "title": "Анонсирован светосильный объектив Meike Mix 35mm f/1.2 APS-C с автофокусом",
+   "text": "Компания Meike представила автофокусный объектив Mix 35mm f/1.2 для беззеркальных камер с сенсором APS-C. Новинка получила оптическую схему из 15 элементов в 11 группах, кольцо управления диафрагмой с переключением в бесшумный режим и порт USB-C для обновления прошивки. Стоимость устройства составляет 450 долларов, а первые поставки для байонета Sony E начнутся 10 декабря.\n\n#оптика #Meike #видео",
+   "orig": "Meike Announces $450 Mix 35mm f/1.2 APS-C Lens",
+   "image": "https://petapixel.com/assets/uploads/2026/12/MEIKE-MIX-35mm-F1.2-APS-C-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 179,
+   "url": "https://petapixel.com/2026/12/08/meike-announces-450-mix-35mm-f-1-2-aps-c-lens/",
+   "plink": null,
+   "ts": "2026-12-09T01:29:21.155122+00:00"
   }
  ],
  "fails": {},
@@ -2153,9 +2165,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "meikeglobal.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796775273.198755,
+ "last_post_ts": 1796779761.1551127,
  "nav_tg": 106,
  "nav_vk": 97
 }
