@@ -588,7 +588,8 @@
   "https://www.dpreview.com/articles/the-dpreview-community-shares-their-most-memorable-photos": "2026-12-09T18:03:02.421116+00:00",
   "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026": "2026-12-09T18:03:02.421116+00:00",
   "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens": "2026-12-09T18:03:02.421116+00:00",
-  "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor": "2026-12-09T18:03:02.421116+00:00"
+  "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor": "2026-12-09T18:03:02.421116+00:00",
+  "https://nofilmschool.com/sundance-2027-lineup": "2026-12-09T18:03:02.421116+00:00"
  },
  "posted": [
   {
@@ -1697,6 +1698,17 @@
    "url": "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor/",
    "plink": null,
    "ts": "2026-12-09T19:21:32.305902+00:00"
+  },
+  {
+   "title": "Опубликована программа кинофестиваля Sundance 2027",
+   "text": "Организаторы кинофестиваля Sundance представили официальную программу предстоящего мероприятия, которое пройдет с 21 по 31 января 2027 года. В лайтап вошли 107 полнометражных картин из 42 стран мира. Показы пройдут на новой площадке фестиваля в Боулдере, штат Колорадо, а также будут доступны онлайн для широкой аудитории.\n\n#индустрия #Sundance #кино",
+   "orig": "Sundance 2027 Announces Its Lineup",
+   "image": "https://nofilmschool.com/media-library/a-worried-looking-woman-in-a-patterned-blouse-and-cardigan-sits-in-dim-blue-light.png?id=68881247&width=980",
+   "source": "No Film School",
+   "tg_id": 194,
+   "url": "https://nofilmschool.com/sundance-2027-lineup",
+   "plink": null,
+   "ts": "2026-12-09T20:25:33.235438+00:00"
   }
  ],
  "fails": {},
@@ -2273,7 +2285,7 @@
    ]
   }
  },
- "last_post_ts": 1796844092.3058896,
+ "last_post_ts": 1796847933.2354305,
  "nav_tg": 106,
  "nav_vk": 97
 }
