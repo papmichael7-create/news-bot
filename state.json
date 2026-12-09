@@ -543,7 +543,8 @@
   "https://tilta.com/2026/12/tilta-introduces-the-panasonic-lumix-shx1-cage": "2026-12-09T00:01:29.762101+00:00",
   "https://www.provideocoalition.com/lumatouch-afterparty-video-platform-prep": "2026-12-09T00:01:29.762101+00:00",
   "https://www.provideocoalition.com/fujifilm-x-t6-leica-q3-43-monochrom-week": "2026-12-09T00:01:29.762101+00:00",
-  "https://www.dpreview.com/news/apples-2026-iphone-app-of-the-year-is-a-camera-app-not-boring-camera": "2026-12-09T00:01:29.762101+00:00"
+  "https://www.dpreview.com/news/apples-2026-iphone-app-of-the-year-is-a-camera-app-not-boring-camera": "2026-12-09T00:01:29.762101+00:00",
+  "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute": "2026-12-09T00:01:29.762101+00:00"
  },
  "posted": [
   {
@@ -1610,6 +1611,17 @@
    "url": "https://nofilmschool.com/he-2026-black-list",
    "plink": null,
    "ts": "2026-12-08T23:32:01.062141+00:00"
+  },
+  {
+   "title": "Valoi анонсировала Motorized Advancer для систем сканирования пленки",
+   "text": "Компания Valoi представила модуль Motorized Advancer, состоящий из привода и контроллера для автоматизации сканирования пленки на системах easy35 V2, easy120 и studio360. Устройство позволяет сканировать рулон 35mm пленки на 36 кадров менее чем за минуту и подключается через USB-C с поддержкой Power Delivery. Стоимость новинки составляет от $254 до $276, а отгрузка первой партии заказов начнется 14 декабря.\n\n#аксессуары #Valoi #фото",
+   "orig": "Valoi’s Motorized Advancer Scans a Roll of 35mm Film in Under a Minute",
+   "image": "https://petapixel.com/assets/uploads/2026/12/valoi-motorized-advancer-studio360-hero-01.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 178,
+   "url": "https://petapixel.com/2026/12/08/valois-motorized-advancer-scans-a-roll-of-35mm-film-in-under-a-minute/",
+   "plink": null,
+   "ts": "2026-12-09T00:14:33.198770+00:00"
   }
  ],
  "fails": {},
@@ -2135,9 +2147,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "valoi.co": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796772721.062128,
+ "last_post_ts": 1796775273.198755,
  "nav_tg": 106,
  "nav_vk": 97
 }
