@@ -576,7 +576,8 @@
   "https://britishcinematographer.co.uk/bfi-announces-2027-highlights": "2026-12-09T15:01:20.360737+00:00",
   "https://britishcinematographer.co.uk/academy-womens-luncheon-2026": "2026-12-09T15:01:20.360737+00:00",
   "https://britishcinematographer.co.uk/matt-perren-craving-my-british-cowboy": "2026-12-09T15:01:20.360737+00:00",
-  "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator": "2026-12-09T15:01:20.360737+00:00"
+  "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator": "2026-12-09T15:01:20.360737+00:00",
+  "https://www.provideocoalition.com/rode-nth-50-wireless-headphones": "2026-12-09T15:01:20.360737+00:00"
  },
  "posted": [
   {
@@ -1671,6 +1672,20 @@
    "url": "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator/",
    "plink": null,
    "ts": "2026-12-09T15:43:51.332254+00:00"
+  },
+  {
+   "title": "Анонсированы беспроводные наушники RØDE NTH-50 Wireless",
+   "text": "Компания RØDE представила беспроводные наушники RØDE NTH-50 Wireless с поддержкой Bluetooth 5.4 и проводного мониторинга. Новинка оснащена 40-миллиметровыми динамическими драйверами и обеспечивает более 30 часов автономной работы. Модель поддерживает проводное подключение через USB-C и разъемы 3.5 мм с фиксацией на чашках, а также работу во время зарядки.\n\n#звук #RØDE",
+   "orig": "RØDE Announces NTH-50 Wireless Headphones With Bluetooth 5.4 and Wired Monitoring",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2587a.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 190,
+   "url": "https://www.provideocoalition.com/rode-nth-50-wireless-headphones/",
+   "plink": [
+    "RØDE NTH-50 Wireless",
+    "https://rode.com/en-us/products/nth-50-wireless"
+   ],
+   "ts": "2026-12-09T16:37:04.148299+00:00"
   }
  ],
  "fails": {},
@@ -1725,7 +1740,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 13,
+   "n": 14,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2238,9 +2253,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "rode.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1796831031.3322446,
+ "last_post_ts": 1796834224.1482878,
  "nav_tg": 106,
  "nav_vk": 97
 }
