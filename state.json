@@ -587,7 +587,8 @@
   "https://nofilmschool.com/brandon-feldman-canopy": "2026-12-09T18:03:02.421116+00:00",
   "https://www.dpreview.com/articles/the-dpreview-community-shares-their-most-memorable-photos": "2026-12-09T18:03:02.421116+00:00",
   "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026": "2026-12-09T18:03:02.421116+00:00",
-  "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens": "2026-12-09T18:03:02.421116+00:00"
+  "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens": "2026-12-09T18:03:02.421116+00:00",
+  "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor": "2026-12-09T18:03:02.421116+00:00"
  },
  "posted": [
   {
@@ -1685,6 +1686,17 @@
    "url": "https://www.diyphotography.net/ttartisan-24mm-tilt-shift-lens/",
    "plink": null,
    "ts": "2026-12-09T18:30:55.380429+00:00"
+  },
+  {
+   "title": "Samsung анонсировала портативный накопитель P7 Wanderer Portable SSD с магнитным креплением",
+   "text": "Компания Samsung представила портативный SSD накопитель P7 Wanderer Portable SSD с магнитным кольцом и интерфейсом USB4 для прямой записи видео со смартфонов. Устройство обеспечивает скорость чтения до 4,000 МБ/с и доступно в версиях объемом 1TB, 2TB и 4TB по цене £235 для модели 1TB, £453 для версии 2TB и £928 для 4TB. Глобальные продажи накопителя стартуют в текущем месяце.\n\n#накопители #Samsung #видео",
+   "orig": "Samsung’s P7 SSD Gets a New Smartphone-Friendly Form Factor",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Samsung-P7-Wanderer-SSD-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 193,
+   "url": "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor/",
+   "plink": null,
+   "ts": "2026-12-09T19:21:32.305902+00:00"
   }
  ],
  "fails": {},
@@ -2261,7 +2273,7 @@
    ]
   }
  },
- "last_post_ts": 1796841055.3804197,
+ "last_post_ts": 1796844092.3058896,
  "nav_tg": 106,
  "nav_vk": 97
 }
