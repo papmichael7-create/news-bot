@@ -596,7 +596,8 @@
   "https://nofilmschool.com/frank-miller-batman-quote": "2026-12-09T21:01:29.972674+00:00",
   "https://nofilmschool.com/blackmagic-raw-player-update-6-1": "2026-12-09T21:01:29.972674+00:00",
   "https://nofilmschool.com/costume-designer-lynn-ollie-transplant": "2026-12-09T21:01:29.972674+00:00",
-  "https://nofilmschool.com/aputure-vega-introduced": "2026-12-09T21:01:29.972674+00:00"
+  "https://nofilmschool.com/aputure-vega-introduced": "2026-12-09T21:01:29.972674+00:00",
+  "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products": "2026-12-09T21:01:29.972674+00:00"
  },
  "posted": [
   {
@@ -1697,6 +1698,17 @@
     "https://aputure.com/en-US/products/vega?Title=Default+Title"
    ],
    "ts": "2026-12-09T21:27:29.146643+00:00"
+  },
+  {
+   "title": "Вышло обновление прошивки 1.20 для кинокамеры Fujifilm GFX Eterna 55",
+   "text": "Компания Fujifilm выпустила прошивку версии 1.20 для кинокамеры GFX Eterna 55, которая добавляет воспроизведение файлов MXF внутри камеры и поддержку приложения Eterna ProRemote. Обновление также обеспечивает совместимость с электронным видоискателем VF-GFXC2 стоимостью 1649,95 долларов. Кроме того, производитель анонсировал будущую прошивку версии 1.30 с уменьшением задержки видео и поддержкой LANC.\n\n#ПО #Fujifilm #кино",
+   "orig": "New GFX Eterna 55 Firmware Adds Support for Fujifilm’s Latest Filmmaking Products",
+   "image": "https://petapixel.com/assets/uploads/2026/12/gfx-eterna-55-firmware.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 196,
+   "url": "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products/",
+   "plink": null,
+   "ts": "2026-12-09T23:15:38.673390+00:00"
   }
  ],
  "fails": {},
@@ -2277,9 +2289,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "newsroom-us.fujifilm.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1796851649.1466296,
+ "last_post_ts": 1796858138.6733792,
  "nav_tg": 106,
  "nav_vk": 97
 }
