@@ -552,7 +552,8 @@
   "https://www.diyphotography.net/this-new-laser-system-could-help-telescopes-capture-sharper-images": "2026-12-09T03:01:26.413283+00:00",
   "https://petapixel.com/2026/12/08/neewers-40-rr01-led-light-rolls-up-like-a-tape-measure": "2026-12-09T03:01:26.413283+00:00",
   "https://www.newsshooter.com/2026/12/08/red-komodo-x-essentials-pack-reduced-to-7995-usd": "2026-12-09T03:01:26.413283+00:00",
-  "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger": "2026-12-09T03:01:26.413283+00:00"
+  "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger": "2026-12-09T03:01:26.413283+00:00",
+  "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam": "2026-12-09T03:01:26.413283+00:00"
  },
  "posted": [
   {
@@ -1652,6 +1653,20 @@
    "url": "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger/",
    "plink": null,
    "ts": "2026-12-09T03:24:11.002838+00:00"
+  },
+  {
+   "title": "Состоялся бета-релиз программного обеспечения ModStream",
+   "text": "Приложение ModStream превращает веб-камеру в инструмент для создания трехмерного видеоконтента в виртуальной студии на базе Unreal Engine. Программа поддерживает кинематографические движения камеры, импорт мультимедиа и работу на macOS и Windows без использования облачного рендеринга. Стоимость полной бета-версии составляет 199 долларов США при единовременной покупке, а выход версии 1.0 запланирован на 19 января 2027 года.\n\n#ПО #ModStream #видео",
+   "orig": "ModStream Spatial Webcam",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-11.57.16.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 181,
+   "url": "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam/",
+   "plink": [
+    "ModStream",
+    "https://modstream.io/"
+   ],
+   "ts": "2026-12-09T04:25:11.811981+00:00"
   }
  ],
  "fails": {},
@@ -2195,9 +2210,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "modstream.io": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796786651.0028265,
+ "last_post_ts": 1796790311.81197,
  "nav_tg": 106,
  "nav_vk": 97
 }
