@@ -577,7 +577,8 @@
   "https://britishcinematographer.co.uk/academy-womens-luncheon-2026": "2026-12-09T15:01:20.360737+00:00",
   "https://britishcinematographer.co.uk/matt-perren-craving-my-british-cowboy": "2026-12-09T15:01:20.360737+00:00",
   "https://www.cined.com/framerate-video-platform-adds-transfer-4k-hosting-frame-accurate-review-and-free-vimeo-migrator": "2026-12-09T15:01:20.360737+00:00",
-  "https://www.provideocoalition.com/rode-nth-50-wireless-headphones": "2026-12-09T15:01:20.360737+00:00"
+  "https://www.provideocoalition.com/rode-nth-50-wireless-headphones": "2026-12-09T15:01:20.360737+00:00",
+  "https://ymcinema.com/2026/12/09/hollywood-film-cinematography-2026": "2026-12-09T15:01:20.360737+00:00"
  },
  "posted": [
   {
@@ -1686,6 +1687,17 @@
     "https://rode.com/en-us/products/nth-50-wireless"
    ],
    "ts": "2026-12-09T16:37:04.148299+00:00"
+  },
+  {
+   "title": "Современное состояние пленочной кинематографии в 2026 году",
+   "text": "В кинопроизводстве 2026 года продолжают сосуществовать механические пленочные камеры и цифровые системы. Крупные студийные проекты активно используют форматы IMAX 65mm и VistaVision наряду с классическими 35mm и 16mm. При этом данные показывают снижение числа пленочных картин на фестивалях при одновременном росте продаж кинопленки.\n\n#индустрия #Kodak #кино",
+   "orig": "Hollywood on Film in 2026: IMAX, VistaVision, and Beyond",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Dune-Part-Three-Needed-Custom-IMAX-Lenses-Built-From-Scratch.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 191,
+   "url": "https://ymcinema.com/2026/12/09/hollywood-film-cinematography-2026/",
+   "plink": null,
+   "ts": "2026-12-09T17:05:34.587113+00:00"
   }
  ],
  "fails": {},
@@ -2261,7 +2273,7 @@
    ]
   }
  },
- "last_post_ts": 1796834224.1482878,
+ "last_post_ts": 1796835934.5871043,
  "nav_tg": 106,
  "nav_vk": 97
 }
