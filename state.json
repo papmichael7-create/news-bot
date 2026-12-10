@@ -628,7 +628,8 @@
   "https://nofilmschool.com/the-land-of-nod-trailer": "2026-12-10T18:01:36.904942+00:00",
   "https://nofilmschool.com/joe-wright-pride-prejudice-camera": "2026-12-10T18:01:36.904942+00:00",
   "https://www.diyphotography.net/google-nano-banana-3-image-editing": "2026-12-10T18:01:36.904942+00:00",
-  "https://nofilmschool.com/red-komodo-x-essentials-pack": "2026-12-10T18:01:36.904942+00:00"
+  "https://nofilmschool.com/red-komodo-x-essentials-pack": "2026-12-10T18:01:36.904942+00:00",
+  "https://www.diyphotography.net/leica-m12-fcc-camera-filing": "2026-12-10T18:01:36.904942+00:00"
  },
  "posted": [
   {
@@ -1734,6 +1735,17 @@
    "url": "https://britishcinematographer.co.uk/18th-annual-aafca-awards/",
    "plink": null,
    "ts": "2026-12-10T17:15:51.487728+00:00"
+  },
+  {
+   "title": "Новая камера Leica с поддержкой беспроводных сетей замечена в базе FCC",
+   "text": "Компания Leica Camera AG зарегистрировала в базе Федеральной комиссии по связи США новое устройство под модельным номером 5253. Документация указывает на наличие черной и серебристой версий, а также поддержку двухдиапазонного Wi-Fi и Bluetooth. Сроки конфиденциальности документов истекают 12 февраля 2027 года, что может указывать на возможную дату анонса.\n\n#камеры #Leica #фото",
+   "orig": "A New Leica Camera Is on the Radar, and February Could Be the Month",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/06/leica.jpg",
+   "source": "DIY Photography",
+   "tg_id": 210,
+   "url": "https://www.diyphotography.net/leica-m12-fcc-camera-filing/",
+   "plink": null,
+   "ts": "2026-12-10T18:11:14.195356+00:00"
   }
  ],
  "fails": {},
@@ -2377,9 +2389,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "leicarumors.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1796922951.4876928,
+ "last_post_ts": 1796926274.195242,
  "nav_tg": 106,
  "nav_vk": 97
 }
