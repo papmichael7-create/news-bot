@@ -620,7 +620,8 @@
   "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146": "2026-12-10T15:01:23.347721+00:00",
   "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup": "2026-12-10T15:01:23.347721+00:00",
   "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects": "2026-12-10T15:01:23.347721+00:00",
-  "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence": "2026-12-10T15:01:23.347721+00:00"
+  "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence": "2026-12-10T15:01:23.347721+00:00",
+  "https://britishcinematographer.co.uk/ves-awards-special-honourees": "2026-12-10T15:01:23.347721+00:00"
  },
  "posted": [
   {
@@ -1740,6 +1741,17 @@
    "url": "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence/",
    "plink": null,
    "ts": "2026-12-10T16:29:46.580639+00:00"
+  },
+  {
+   "title": "Объявлены лауреаты специальных наград 25-й церемонии VES Awards",
+   "text": "Visual Effects Society объявила лауреатов специальных наград предстоящей премии, которая пройдет 17 февраля 2027 года. Награду за пожизненные достижения получит президент Pixar Джим Моррис, а наградой совета директоров удостоен супервайзер визуальных эффектов Джеффри А. Окун. Ведущей церемонии назначена актриса Иветт Николь Браун.\n\n#индустрия #VES #кино",
+   "orig": "Visual Effects Society announces Annual VES Awards special honourees",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/VES.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 208,
+   "url": "https://britishcinematographer.co.uk/ves-awards-special-honourees/",
+   "plink": null,
+   "ts": "2026-12-10T16:55:29.498930+00:00"
   }
  ],
  "fails": {},
@@ -2374,9 +2386,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "vesglobal.org": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1796920186.5806253,
+ "last_post_ts": 1796921729.4989164,
  "nav_tg": 106,
  "nav_vk": 97
 }
