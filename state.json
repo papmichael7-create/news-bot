@@ -629,7 +629,8 @@
   "https://nofilmschool.com/joe-wright-pride-prejudice-camera": "2026-12-10T18:01:36.904942+00:00",
   "https://www.diyphotography.net/google-nano-banana-3-image-editing": "2026-12-10T18:01:36.904942+00:00",
   "https://nofilmschool.com/red-komodo-x-essentials-pack": "2026-12-10T18:01:36.904942+00:00",
-  "https://www.diyphotography.net/leica-m12-fcc-camera-filing": "2026-12-10T18:01:36.904942+00:00"
+  "https://www.diyphotography.net/leica-m12-fcc-camera-filing": "2026-12-10T18:01:36.904942+00:00",
+  "https://www.provideocoalition.com/big-cinema-small-footprint-essential-gear-for-fast-moving-location-shoots": "2026-12-10T18:01:36.904942+00:00"
  },
  "posted": [
   {
@@ -1746,6 +1747,20 @@
    "url": "https://www.diyphotography.net/leica-m12-fcc-camera-filing/",
    "plink": null,
    "ts": "2026-12-10T18:11:14.195356+00:00"
+  },
+  {
+   "title": "Компактное оборудование для выездных съемок",
+   "text": "Современные съемочные группы на выездных локациях используют компактное оборудование вроде гибридной камеры Canon EOS C50 Full-Frame Cinema Camera (Canon RF), которая поддерживает запись в формате 7K60 RAW. В категорию портативных инструментов также входят легкие световые панели Godox Litemons LP600Bi Bi-Color LED Light Panel и удобные транспортные тележки RockNRoller Multi-Cart R12STEALTH All Terrain Stealth. Подобный комплект снаряжения позволяет операторам поддерживать мобильность и сохранять высокое качество изображения при минимальных логистических затратах.\n\n#камеры #Canon #видео",
+   "orig": "Big Cinema, Small Footprint: essential gear for fast-moving location shoots",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/bigcinemaguide_heroimage.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 211,
+   "url": "https://www.provideocoalition.com/big-cinema-small-footprint-essential-gear-for-fast-moving-location-shoots/",
+   "plink": [
+    "Canon EOS C50",
+    "https://www.filmtools.com/canon-eos-c50-full-frame-cinema-camera-canon-rf.html"
+   ],
+   "ts": "2026-12-10T20:00:43.795623+00:00"
   }
  ],
  "fails": {},
@@ -1803,7 +1818,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 15,
+   "n": 22,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2397,7 +2412,7 @@
    ]
   }
  },
- "last_post_ts": 1796926274.195242,
+ "last_post_ts": 1796932843.7956128,
  "nav_tg": 106,
  "nav_vk": 97
 }
