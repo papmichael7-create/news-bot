@@ -602,7 +602,8 @@
   "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00",
   "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor": "2026-12-10T03:01:30.169417+00:00",
   "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2": "2026-12-10T03:01:30.169417+00:00",
-  "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant": "2026-12-10T03:01:30.169417+00:00"
+  "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant": "2026-12-10T03:01:30.169417+00:00",
+  "https://www.newsshooter.com/2026/12/09/commandpost-v3-1-3": "2026-12-10T03:01:30.169417+00:00"
  },
  "posted": [
   {
@@ -1764,6 +1765,20 @@
     "https://www.maxon.net/en/autograph/new"
    ],
    "ts": "2026-12-10T04:41:00.565904+00:00"
+  },
+  {
+   "title": "Вышло обновление ПО CommandPost v3.1.3 для монтажа и постпроизводства",
+   "text": "Разработчики выпустили обновление CommandPost v3.1.3 (Build 8187) для Mac App Store, а также версии для Vision Pro, iPhone, iPad и Apple Watch. Приложение добавляет сотни функций в Apple Final Cut Pro, а также поддерживает работу с Adobe Creative Cloud, Avid Media Composer и DaVinci Resolve. Стоимость лицензии составляет 79.99 долларов США.\n\n#ПО #CommandPost #видео",
+   "orig": "CommandPost v3.1.3",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.12.58-AM.png",
+   "source": "Newsshooter",
+   "tg_id": 201,
+   "url": "https://www.newsshooter.com/2026/12/09/commandpost-v3-1-3/",
+   "plink": [
+    "CommandPost v3.1.3",
+    "https://commandpost.fcp.cafe/commandpost-v3/introduction/"
+   ],
+   "ts": "2026-12-10T05:12:35.116976+00:00"
   }
  ],
  "fails": {},
@@ -2368,9 +2383,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "commandpost.fcp.cafe": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796877660.5658958,
+ "last_post_ts": 1796879555.1169665,
  "nav_tg": 106,
  "nav_vk": 97
 }
