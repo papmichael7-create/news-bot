@@ -630,7 +630,12 @@
   "https://www.diyphotography.net/google-nano-banana-3-image-editing": "2026-12-10T18:01:36.904942+00:00",
   "https://nofilmschool.com/red-komodo-x-essentials-pack": "2026-12-10T18:01:36.904942+00:00",
   "https://www.diyphotography.net/leica-m12-fcc-camera-filing": "2026-12-10T18:01:36.904942+00:00",
-  "https://www.provideocoalition.com/big-cinema-small-footprint-essential-gear-for-fast-moving-location-shoots": "2026-12-10T18:01:36.904942+00:00"
+  "https://www.provideocoalition.com/big-cinema-small-footprint-essential-gear-for-fast-moving-location-shoots": "2026-12-10T18:01:36.904942+00:00",
+  "https://petapixel.com/2026/12/10/falcams-treeroot-pro-is-taller-and-has-a-substantially-improved-ball-head": "2026-12-10T21:01:16.363943+00:00",
+  "https://nofilmschool.com/smallhd-pageos-update-6-4-2": "2026-12-10T21:01:16.363943+00:00",
+  "https://nofilmschool.com/maxon-winter-2026-release": "2026-12-10T21:01:16.363943+00:00",
+  "https://www.provideocoalition.com/beyond-hackintosh-linux-begins-learning-how-to-run-mac-apps-without-macos": "2026-12-10T21:01:16.363943+00:00",
+  "https://nofilmschool.com/10-best-movies-of-2026": "2026-12-10T21:01:16.363943+00:00"
  },
  "posted": [
   {
@@ -1766,8 +1771,7 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://ymcinema.com/feed/": 1,
-   "https://deitymic.com/feed/": 1
+   "https://deitymic.com/feed/": 2
   },
   "gemini": 0
  },
