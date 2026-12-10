@@ -616,7 +616,8 @@
   "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation": "2026-12-10T15:01:23.347721+00:00",
   "https://petapixel.com/2026/12/10/viltrox-delivers-aps-c-photographers-a-very-fast-new-portrait-prime": "2026-12-10T15:01:23.347721+00:00",
   "https://www.dpreview.com/opinion/throwback-thursday-canons-powershot-a720-is-a-forgotten-rough-diamond": "2026-12-10T15:01:23.347721+00:00",
-  "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer": "2026-12-10T15:01:23.347721+00:00"
+  "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer": "2026-12-10T15:01:23.347721+00:00",
+  "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146": "2026-12-10T15:01:23.347721+00:00"
  },
  "posted": [
   {
@@ -1689,6 +1690,17 @@
    "url": "https://ymcinema.com/2026/12/10/adobe-creative-business-zero-growth-2027/",
    "plink": null,
    "ts": "2026-12-10T13:19:37.916699+00:00"
+  },
+  {
+   "title": "Вышло обновление прошивки 1.20 для FUJIFILM GFX ETERNA 55",
+   "text": "Для камеры FUJIFILM GFX ETERNA 55 стала доступна новая прошивка версии 1.20. Обновление добавляет поддержку мобильного приложения ETERNA ProRemote для управления четырьмя камерами одновременно, работу с видоискателем VF-GFXC2 и воспроизведение файлов MXF.\n\n#ПО #FUJIFILM #кино",
+   "orig": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
+   "image": "https://www.cined.com/content/uploads/2026/12/ep146_1920x1080-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 204,
+   "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
+   "plink": null,
+   "ts": "2026-12-10T15:05:24.159004+00:00"
   }
  ],
  "fails": {},
@@ -2305,9 +2317,27 @@
    "src": [
     "CineD"
    ]
+  },
+  "cined.co": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "player.fm": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "iheart.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796908777.916689,
+ "last_post_ts": 1796915124.1589882,
  "nav_tg": 106,
  "nav_vk": 97
 }
