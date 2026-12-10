@@ -601,7 +601,8 @@
   "https://www.diyphotography.net/chandra-captures-two-supermassive-black-holes-just-570-light-years-apart": "2026-12-10T03:01:30.169417+00:00",
   "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00",
   "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor": "2026-12-10T03:01:30.169417+00:00",
-  "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2": "2026-12-10T03:01:30.169417+00:00"
+  "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2": "2026-12-10T03:01:30.169417+00:00",
+  "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant": "2026-12-10T03:01:30.169417+00:00"
  },
  "posted": [
   {
@@ -1749,6 +1750,20 @@
     "https://downloads.smallhd.com/"
    ],
    "ts": "2026-12-10T04:11:41.953877+00:00"
+  },
+  {
+   "title": "Maxon выпустила обновления Autograph 2027.1 и Red Giant 2027.1",
+   "text": "Компания Maxon объявила о выходе обновлений Autograph (2027.1) и Red Giant (2027.1), которые получили улучшенный рендеринг, новые инструменты трекинга и расширенную интеграцию с экосистемой Apple. Обновление Autograph доступно бесплатно, в то время как Red Giant распространяется по подписке. Новые версии уже доступны для загрузки.\n\n#ПО #Maxon #видео",
+   "orig": "Maxon updates Autograph & Red Giant",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Dec2026_release-Hero_Banner-A.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 200,
+   "url": "https://www.newsshooter.com/2026/12/09/maxon-updates-autograph-red-giant/",
+   "plink": [
+    "Autograph (2027.1)",
+    "https://www.maxon.net/en/autograph/new"
+   ],
+   "ts": "2026-12-10T04:41:00.565904+00:00"
   }
  ],
  "fails": {},
@@ -2347,9 +2362,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "maxon.net": {
+   "n": 2,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796875901.9538677,
+ "last_post_ts": 1796877660.5658958,
  "nav_tg": 106,
  "nav_vk": 97
 }
