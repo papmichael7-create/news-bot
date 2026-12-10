@@ -617,7 +617,8 @@
   "https://petapixel.com/2026/12/10/viltrox-delivers-aps-c-photographers-a-very-fast-new-portrait-prime": "2026-12-10T15:01:23.347721+00:00",
   "https://www.dpreview.com/opinion/throwback-thursday-canons-powershot-a720-is-a-forgotten-rough-diamond": "2026-12-10T15:01:23.347721+00:00",
   "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer": "2026-12-10T15:01:23.347721+00:00",
-  "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146": "2026-12-10T15:01:23.347721+00:00"
+  "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146": "2026-12-10T15:01:23.347721+00:00",
+  "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup": "2026-12-10T15:01:23.347721+00:00"
  },
  "posted": [
   {
@@ -1701,6 +1702,20 @@
    "url": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
    "plink": null,
    "ts": "2026-12-10T15:05:24.159004+00:00"
+  },
+  {
+   "title": "Viltrox анонсировала объектив 40mm F1.2 Pro",
+   "text": "Компания Viltrox представила светосильный объектив 40mm F1.2 Pro для камер с байонетами Sony E, Nikon Z и Fujifilm XF. Новинка получила оптическую схему из 16 элементов в 12 группах, шаговый мотор автофокуса и защиту от неблагоприятных погодных условий. Модель оценена в 499 долларов США.\n\n#оптика #Viltrox #фото",
+   "orig": "Viltrox’s new 40mm F1.2 Pro is the smallest, lightest lens in its Pro lineup",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/M-PI-viltrox-40mm-f1p2-pro-08.jpg",
+   "source": "DPReview",
+   "tg_id": 205,
+   "url": "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup/",
+   "plink": [
+    "40mm F1.2 Pro",
+    "https://go.skimresources.com?id=31959X1726082&url=https%3A%2F%2Fviltrox.com%2Fproducts%2Faf-40mm-f1-2-z%3Fref%3Dijavaesk&sref=https%3A%2F%2Fwww.dpreview.com%2Fproducts%2Fviltrox%2Flenses%2Fviltrox-40mm-f1-2-pro%2F&xcust=%5Bcontent_id%7C%5Brefdomain%7Cwww.dpreview.com%5Bcontent_product_id%7C685326%5Bproduct_retailer_id%7CViltrox"
+   ],
+   "ts": "2026-12-10T15:42:49.376954+00:00"
   }
  ],
  "fails": {},
@@ -1908,7 +1923,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 43,
+   "n": 46,
    "src": [
     "DPReview"
    ]
@@ -2337,7 +2352,7 @@
    ]
   }
  },
- "last_post_ts": 1796915124.1589882,
+ "last_post_ts": 1796917369.3769405,
  "nav_tg": 106,
  "nav_vk": 97
 }
