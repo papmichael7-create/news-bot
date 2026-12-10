@@ -621,7 +621,8 @@
   "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup": "2026-12-10T15:01:23.347721+00:00",
   "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects": "2026-12-10T15:01:23.347721+00:00",
   "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence": "2026-12-10T15:01:23.347721+00:00",
-  "https://britishcinematographer.co.uk/ves-awards-special-honourees": "2026-12-10T15:01:23.347721+00:00"
+  "https://britishcinematographer.co.uk/ves-awards-special-honourees": "2026-12-10T15:01:23.347721+00:00",
+  "https://britishcinematographer.co.uk/18th-annual-aafca-awards": "2026-12-10T15:01:23.347721+00:00"
  },
  "posted": [
   {
@@ -1752,6 +1753,17 @@
    "url": "https://britishcinematographer.co.uk/ves-awards-special-honourees/",
    "plink": null,
    "ts": "2026-12-10T16:55:29.498930+00:00"
+  },
+  {
+   "title": "Объявлены победители 18-й ежегодной премии AAFCA",
+   "text": "Ассоциация кинокритиков афроамериканцев объявила лауреатов 18-й премии AAFCA, отметив выдающиеся достижения в кинематографе за 2026 год. Главным победителем стал фильм Michael, завоевавший награды в категориях лучшего фильма, актерского ансамбля и других номинациях. Торжественное вручение наград состоится 31 января 2027 года в Лос-Анджелесе.\n\n#индустрия #AAFCA #кино",
+   "orig": "African American Film Critics Association announces winners of 18th Annual AAFCA Awards",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/michael.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 209,
+   "url": "https://britishcinematographer.co.uk/18th-annual-aafca-awards/",
+   "plink": null,
+   "ts": "2026-12-10T17:15:51.487728+00:00"
   }
  ],
  "fails": {},
@@ -2394,7 +2406,7 @@
    ]
   }
  },
- "last_post_ts": 1796921729.4989164,
+ "last_post_ts": 1796922951.4876928,
  "nav_tg": 106,
  "nav_vk": 97
 }
