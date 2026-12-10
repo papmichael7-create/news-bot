@@ -600,7 +600,8 @@
   "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products": "2026-12-09T21:01:29.972674+00:00",
   "https://www.diyphotography.net/chandra-captures-two-supermassive-black-holes-just-570-light-years-apart": "2026-12-10T03:01:30.169417+00:00",
   "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00",
-  "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor": "2026-12-10T03:01:30.169417+00:00"
+  "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor": "2026-12-10T03:01:30.169417+00:00",
+  "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2": "2026-12-10T03:01:30.169417+00:00"
  },
  "posted": [
   {
@@ -1734,6 +1735,20 @@
    "url": "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/",
    "plink": null,
    "ts": "2026-12-10T03:42:40.139776+00:00"
+  },
+  {
+   "title": "Вышло обновление прошивки SmallHD PageOS 6.4.2",
+   "text": "Компания SmallHD выпустила обновление прошивки PageOS firmware version 6.4.2 для мониторов. В новой версии добавлены улучшенные функции EL Zone с поддержкой клиппинга для конкретных моделей камер, поддержка профиля FUJIFILM F-Log2C, а также активация лицензий через передачу файлов без ручного ввода ключа. Обновление также содержит исправления ошибок и общие оптимизации пользовательского интерфейса.\n\n#ПО #SmallHD #видео",
+   "orig": "SmallHD PageOS firmware version 6.4.2",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_1d5dcfef.jpg",
+   "source": "Newsshooter",
+   "tg_id": 199,
+   "url": "https://www.newsshooter.com/2026/12/09/smallhd-pageos-firmware-version-6-4-2/",
+   "plink": [
+    "PageOS firmware version 6.4.2",
+    "https://downloads.smallhd.com/"
+   ],
+   "ts": "2026-12-10T04:11:41.953877+00:00"
   }
  ],
  "fails": {},
@@ -2326,9 +2341,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "downloads.smallhd.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796874160.1397665,
+ "last_post_ts": 1796875901.9538677,
  "nav_tg": 106,
  "nav_vk": 97
 }
