@@ -607,7 +607,8 @@
   "https://www.newsshooter.com/2026/12/09/save-400-usd-on-the-anton-bauer-dionic-98wh-26v-gold-mount-plus-battery-2": "2026-12-10T06:01:19.804528+00:00",
   "https://www.newsshooter.com/2026/12/09/save-160-usd-on-the-prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card": "2026-12-10T06:01:19.804528+00:00",
   "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd": "2026-12-10T06:01:19.804528+00:00",
-  "https://www.diyphotography.net/from-proton-auroras-to-sar-arcs-jaw-dropping-winning-images-from-northern-lights-photographer-of-the-year-2026": "2026-12-10T06:01:19.804528+00:00"
+  "https://www.diyphotography.net/from-proton-auroras-to-sar-arcs-jaw-dropping-winning-images-from-northern-lights-photographer-of-the-year-2026": "2026-12-10T06:01:19.804528+00:00",
+  "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award": "2026-12-10T09:01:15.393261+00:00"
  },
  "posted": [
   {
@@ -1680,6 +1681,17 @@
     "https://commandpost.fcp.cafe/commandpost-v3/introduction/"
    ],
    "ts": "2026-12-10T05:12:35.116976+00:00"
+  },
+  {
+   "title": "Объявлены номинанты 39-й премии European Film Awards",
+   "text": "Фильм Fatherland режиссера Павла Павликовского лидирует по количеству номинаций на 39-й церемонии European Film Awards, получив 11 упоминаний, в том числе за работу оператора Лукаша Жаля на камере ARRI ALEXA 35. Всего в категории номинированы три картины, снятые на технику ARRI, включая ленты La Bola Negra на ARRICAM ST и Coward на ALEXA 35. Победители будут объявлены 16 января 2027 года в Афинах.\n\n#индустрия #фильм #кино",
+   "orig": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
+   "image": "https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 202,
+   "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
+   "plink": null,
+   "ts": "2026-12-10T09:12:40.494308+00:00"
   }
  ],
  "fails": {},
@@ -1984,7 +1996,7 @@
    ]
   },
   "arri.com": {
-   "n": 3,
+   "n": 4,
    "src": [
     "CineD",
     "No Film School"
@@ -2290,9 +2302,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "europeanfilmawards.eu": {
+   "n": 4,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796879555.1169665,
+ "last_post_ts": 1796893960.4942963,
  "nav_tg": 106,
  "nav_vk": 97
 }
