@@ -599,7 +599,8 @@
   "https://nofilmschool.com/aputure-vega-introduced": "2026-12-09T21:01:29.972674+00:00",
   "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products": "2026-12-09T21:01:29.972674+00:00",
   "https://www.diyphotography.net/chandra-captures-two-supermassive-black-holes-just-570-light-years-apart": "2026-12-10T03:01:30.169417+00:00",
-  "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00"
+  "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00",
+  "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor": "2026-12-10T03:01:30.169417+00:00"
  },
  "posted": [
   {
@@ -1722,6 +1723,17 @@
    "url": "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/",
    "plink": null,
    "ts": "2026-12-10T03:23:04.086641+00:00"
+  },
+  {
+   "title": "Анонсирован производственный монитор OSEE Mega 15S4 с поддержкой портретного режима",
+   "text": "Компания OSEE выпустила производственный монитор OSEE Mega 15S4 с диагональю 15,4 дюйма и яркостью 1500 нит. Устройство поддерживает работу в горизонтальной и вертикальной ориентациях, обработку 3D LUT и отображение сигнала до DCI 4K. Новинка поступила в продажу по цене 1299 долларов США.\n\n#мониторы #OSEE #видео",
+   "orig": "OSEE Mega 15S4 Horizontal/Vertical Multiview Production Monitor",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/OSEE.jpg",
+   "source": "Newsshooter",
+   "tg_id": 198,
+   "url": "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/",
+   "plink": null,
+   "ts": "2026-12-10T03:42:40.139776+00:00"
   }
  ],
  "fails": {},
@@ -2316,7 +2328,7 @@
    ]
   }
  },
- "last_post_ts": 1796872984.086632,
+ "last_post_ts": 1796874160.1397665,
  "nav_tg": 106,
  "nav_vk": 97
 }
