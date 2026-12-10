@@ -1,5 +1,17 @@
 [
  {
+  "title": "Работа с пассами Redshift в After Effects",
+  "text": "Рендер в многоканальном формате EXR с использованием пассов освещения, глубины и нормалей позволяет гибко управлять светом и глубиной сцены на этапе композа в After Effects. Такой подход избавляет от необходимости повторного ренендеринга при правке отдельных источников света или добавлении новых эффектов. Технология опирается на возможности рендер-движка Redshift и стандартные инструменты композитинга.\n\n#ПО #AfterEffects #видео",
+  "orig": "Light the Render After You Render It: Redshift Passes in After Effects",
+  "source": "ProVideo Coalition",
+  "ts": "2026-12-10T16:09:08.707999+00:00",
+  "image": "https://www.provideocoalition.com/wp-content/uploads/MakeItTerrible-hero.png",
+  "url": "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects/",
+  "plink": null,
+  "tg_id": 206,
+  "slug": "2026-12-10-rabota-s-passami-redshift-v-after-effects-3952d"
+ },
+ {
   "title": "Viltrox анонсировала объектив 40mm F1.2 Pro",
   "text": "Компания Viltrox представила светосильный объектив 40mm F1.2 Pro для камер с байонетами Sony E, Nikon Z и Fujifilm XF. Новинка получила оптическую схему из 16 элементов в 12 группах, шаговый мотор автофокуса и защиту от неблагоприятных погодных условий. Модель оценена в 499 долларов США.\n\n#оптика #Viltrox #фото",
   "orig": "Viltrox’s new 40mm F1.2 Pro is the smallest, lightest lens in its Pro lineup",

@@ -618,7 +618,8 @@
   "https://www.dpreview.com/opinion/throwback-thursday-canons-powershot-a720-is-a-forgotten-rough-diamond": "2026-12-10T15:01:23.347721+00:00",
   "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer": "2026-12-10T15:01:23.347721+00:00",
   "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146": "2026-12-10T15:01:23.347721+00:00",
-  "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup": "2026-12-10T15:01:23.347721+00:00"
+  "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup": "2026-12-10T15:01:23.347721+00:00",
+  "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects": "2026-12-10T15:01:23.347721+00:00"
  },
  "posted": [
   {
@@ -1716,6 +1717,17 @@
     "https://go.skimresources.com?id=31959X1726082&url=https%3A%2F%2Fviltrox.com%2Fproducts%2Faf-40mm-f1-2-z%3Fref%3Dijavaesk&sref=https%3A%2F%2Fwww.dpreview.com%2Fproducts%2Fviltrox%2Flenses%2Fviltrox-40mm-f1-2-pro%2F&xcust=%5Bcontent_id%7C%5Brefdomain%7Cwww.dpreview.com%5Bcontent_product_id%7C685326%5Bproduct_retailer_id%7CViltrox"
    ],
    "ts": "2026-12-10T15:42:49.376954+00:00"
+  },
+  {
+   "title": "Работа с пассами Redshift в After Effects",
+   "text": "Рендер в многоканальном формате EXR с использованием пассов освещения, глубины и нормалей позволяет гибко управлять светом и глубиной сцены на этапе композа в After Effects. Такой подход избавляет от необходимости повторного ренендеринга при правке отдельных источников света или добавлении новых эффектов. Технология опирается на возможности рендер-движка Redshift и стандартные инструменты композитинга.\n\n#ПО #AfterEffects #видео",
+   "orig": "Light the Render After You Render It: Redshift Passes in After Effects",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/MakeItTerrible-hero.png",
+   "source": "ProVideo Coalition",
+   "tg_id": 206,
+   "url": "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects/",
+   "plink": null,
+   "ts": "2026-12-10T16:09:08.707999+00:00"
   }
  ],
  "fails": {},
@@ -1770,7 +1782,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 14,
+   "n": 15,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2352,7 +2364,7 @@
    ]
   }
  },
- "last_post_ts": 1796917369.3769405,
+ "last_post_ts": 1796918948.7079844,
  "nav_tg": 106,
  "nav_vk": 97
 }
