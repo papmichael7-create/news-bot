@@ -610,7 +610,8 @@
   "https://www.diyphotography.net/from-proton-auroras-to-sar-arcs-jaw-dropping-winning-images-from-northern-lights-photographer-of-the-year-2026": "2026-12-10T06:01:19.804528+00:00",
   "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award": "2026-12-10T09:01:15.393261+00:00",
   "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x": "2026-12-10T12:01:19.539304+00:00",
-  "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working": "2026-12-10T12:01:19.539304+00:00"
+  "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working": "2026-12-10T12:01:19.539304+00:00",
+  "https://ymcinema.com/2026/12/10/adobe-creative-business-zero-growth-2027": "2026-12-10T12:01:19.539304+00:00"
  },
  "posted": [
   {
@@ -1683,6 +1684,17 @@
    "url": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
    "plink": null,
    "ts": "2026-12-10T09:12:40.494308+00:00"
+  },
+  {
+   "title": "Финансовые результаты Adobe за 2026 год",
+   "text": "Компания Adobe отчиталась о рекордной выручке в размере 26,64 миллиарда долларов по итогам 2026 финансового года, что на 12 процентов больше по сравнению с прошлым годом. При этом подразделение креативных подписок принесло 11,89 миллиарда долларов, но в 2027 году компания ожидает относительно нулевого роста этого направления. Выручка от искусственного интеллекта выросла более чем в три раза и превысила 450 миллионов долларов.\n\n#индустрия #Adobe #видео",
+   "orig": "Adobe Posts Record Revenue but Expects Zero Growth in Its Creative Business in 2027",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Adobe-Posts-Record-Revenue-but-Expects-Zero-Growth-in-Its-Creative-Business-in-2027.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 203,
+   "url": "https://ymcinema.com/2026/12/10/adobe-creative-business-zero-growth-2027/",
+   "plink": null,
+   "ts": "2026-12-10T13:19:37.916699+00:00"
   }
  ],
  "fails": {},
@@ -2301,7 +2313,7 @@
    ]
   }
  },
- "last_post_ts": 1796893960.4942963,
+ "last_post_ts": 1796908777.916689,
  "nav_tg": 106,
  "nav_vk": 97
 }
