@@ -598,7 +598,8 @@
   "https://nofilmschool.com/costume-designer-lynn-ollie-transplant": "2026-12-09T21:01:29.972674+00:00",
   "https://nofilmschool.com/aputure-vega-introduced": "2026-12-09T21:01:29.972674+00:00",
   "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products": "2026-12-09T21:01:29.972674+00:00",
-  "https://www.diyphotography.net/chandra-captures-two-supermassive-black-holes-just-570-light-years-apart": "2026-12-10T03:01:30.169417+00:00"
+  "https://www.diyphotography.net/chandra-captures-two-supermassive-black-holes-just-570-light-years-apart": "2026-12-10T03:01:30.169417+00:00",
+  "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts": "2026-12-10T03:01:30.169417+00:00"
  },
  "posted": [
   {
@@ -1710,6 +1711,17 @@
    "url": "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products/",
    "plink": null,
    "ts": "2026-12-09T23:15:38.673390+00:00"
+  },
+  {
+   "title": "Анонс картридера Codex CompactDrive Reader XTS",
+   "text": "Компания Codex выпустила новый ридер CompactDrive Reader XTS для DIT и дата-менеджеров с поддержкой интерфейсов USB4 80Gbps и 40Gbps и совместимостью с хостами Thunderbolt 4 и 5. Устройство оснащено активным охлаждением, резьбовыми креплениями для монтажа и обеспечивает скорость передачи данных до 64 Гбит/с. Новинка совместима с носителями CompactDrive и CompactDrive Express, а ее стоимость составляет 1299 долларов.\n\n#накопители #Codex #кино",
+   "orig": "Codex CompactDrive Reader XTS",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-11.37.48-AM.png",
+   "source": "Newsshooter",
+   "tg_id": 197,
+   "url": "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/",
+   "plink": null,
+   "ts": "2026-12-10T03:23:04.086641+00:00"
   }
  ],
  "fails": {},
@@ -2296,9 +2308,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "codex.online": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1796858138.6733792,
+ "last_post_ts": 1796872984.086632,
  "nav_tg": 106,
  "nav_vk": 97
 }
