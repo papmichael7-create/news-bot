@@ -622,45 +622,15 @@
   "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects": "2026-12-10T15:01:23.347721+00:00",
   "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence": "2026-12-10T15:01:23.347721+00:00",
   "https://britishcinematographer.co.uk/ves-awards-special-honourees": "2026-12-10T15:01:23.347721+00:00",
-  "https://britishcinematographer.co.uk/18th-annual-aafca-awards": "2026-12-10T15:01:23.347721+00:00"
+  "https://britishcinematographer.co.uk/18th-annual-aafca-awards": "2026-12-10T15:01:23.347721+00:00",
+  "https://www.dpreview.com/articles/what-40-years-of-photography-taught-this-british-bird-photographer": "2026-12-10T18:01:36.904942+00:00",
+  "https://nofilmschool.com/2027-oscar-screenplays": "2026-12-10T18:01:36.904942+00:00",
+  "https://nofilmschool.com/the-land-of-nod-trailer": "2026-12-10T18:01:36.904942+00:00",
+  "https://nofilmschool.com/joe-wright-pride-prejudice-camera": "2026-12-10T18:01:36.904942+00:00",
+  "https://www.diyphotography.net/google-nano-banana-3-image-editing": "2026-12-10T18:01:36.904942+00:00",
+  "https://nofilmschool.com/red-komodo-x-essentials-pack": "2026-12-10T18:01:36.904942+00:00"
  },
  "posted": [
-  {
-   "title": "Анонс хранилища OWC ThunderBay Dual с интерфейсом Thunderbolt 5",
-   "text": "Компания OWC представила двухдисковое хранилище с функциями док-станции OWC ThunderBay Dual. Устройство поддерживает установку накопителей общей емкостью до 64TB и скорость передачи данных до 7049MB/s. Новинка оснащена интерфейсом Thunderbolt 5, портами HDMI 2.1, 2.5Gb Ethernet и USB-A. Стоимость базовой версии без накопителей составляет 349.99 долларов США.\n\n#накопители #OWC #видео",
-   "orig": "OWC ThunderBay Dual – Two-Bay Thunderbolt 5 RAID Storage & Docking Solution",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-23.10.48.png",
-   "source": "Newsshooter",
-   "tg_id": 109,
-   "url": "https://www.newsshooter.com/2026/12/03/owc-thunderbay-dual-two-bay-thunderbolt-5-raid-storage-docking-solution/",
-   "plink": null,
-   "ts": "2026-12-03T15:23:30.421772+00:00"
-  },
-  {
-   "title": "Анонс беспроводной гарнизонной связи Hollyland Solidcom SE 2",
-   "text": "Компания Hollyland представила новую беспроводную гарнизоновую систему Solidcom SE 2, работающую в спектре 1.9 GHz DECT. Гарнитура весит 123 грамма и поддерживает до 11 пользователей одновременно в полнодуплексном режиме на расстоянии до 280 метров. Система оснащена функцией шумоподавления Dual-Mic ENC и аккумуляторами с автономностью до 10 часов для удаленных гарнитур.\n\n#звук #Hollyland #видео",
-   "orig": "Hollyland Solidcom SE 2",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/1200x628-01.jpeg",
-   "source": "Newsshooter",
-   "tg_id": 110,
-   "url": "https://www.newsshooter.com/2026/12/03/hollyland-solidcom-se-2/",
-   "plink": [
-    "Solidcom SE 2",
-    "https://www.hollyland.com/product/solidcom-se-2"
-   ],
-   "ts": "2026-12-03T16:04:32.988300+00:00"
-  },
-  {
-   "title": "В Нью-Йорке запустят фонд поддержки независимых кинорежиссеров на три миллиона долларов",
-   "text": "Власти Нью-Йорка анонсировали инициативу Open for Production, в рамках которой в 2027 году заработает фонд Made in NY Filmmaker Fund в размере три миллиона долларов для помощи независимым и начинающим авторам. Программа также включает упрощение процедуры получения разрешений на съемки, создание интерактивной базы локаций и проведение недели кинопоказов. В третьем квартале объем производства в штате достиг 1,6 миллиарда долларов, увеличившись за год на 87 процентов.\n\n#индустрия #кино",
-   "orig": "NYC Announces $3 Million Fund for Independent Filmmakers",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a23c5b-1024x572.jpg",
-   "source": "ProVideo Coalition",
-   "tg_id": 111,
-   "url": "https://www.provideocoalition.com/nyc-open-for-production-filmmaker-fund/",
-   "plink": null,
-   "ts": "2026-12-03T17:11:54.049538+00:00"
-  },
   {
    "title": "Оператор Doug Emmett об операторской работе в сериале Furious",
    "text": "Оператор Doug Emmett рассказал об особенностях визуального решения сериала Furious, созданного в жанре нео-нуар. Для съемок использовались камеры Sony Venice в паре с анаморфотной оптикой Panavision T- и G-серий с модифицированным вертикальным размытием. Цветовое решение строилось на контрасте между выверенным теплым светом в сценах с состоятельными персонажами и несовершенными флуоресцентными источниками в других локациях.\n\n#опыт #сериал #кино",
@@ -1768,7 +1738,10 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1,
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
