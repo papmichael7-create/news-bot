@@ -636,7 +636,8 @@
   "https://nofilmschool.com/maxon-winter-2026-release": "2026-12-10T21:01:16.363943+00:00",
   "https://www.provideocoalition.com/beyond-hackintosh-linux-begins-learning-how-to-run-mac-apps-without-macos": "2026-12-10T21:01:16.363943+00:00",
   "https://nofilmschool.com/10-best-movies-of-2026": "2026-12-10T21:01:16.363943+00:00",
-  "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna": "2026-12-10T21:01:16.363943+00:00"
+  "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna": "2026-12-10T21:01:16.363943+00:00",
+  "https://nofilmschool.com/blake-winston-rice-disc": "2026-12-10T21:01:16.363943+00:00"
  },
  "posted": [
   {
@@ -1778,6 +1779,17 @@
    "url": "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna/",
    "plink": null,
    "ts": "2026-12-10T21:24:47.784935+00:00"
+  },
+  {
+   "title": "Создатели короткометражки DISC рассказали об особенностях съемок в одном номере",
+   "text": "Режиссер Блейк Уинстон Райс поделился опытом работы над короткометражным фильмом DISC, который претендует на премию Оскар. Съемочный процесс картины прошел всего за один день в тесном номере отеля в Пасадене с участием Виктории Ратерманис и Джима Каммингса. Команда тщательно репетировала физическую хореографию актеров в ограниченном пространстве и столкнулась с необходимостью устранять лишние тени на стенах при помощи визуальных эффектов на этапе постпродакшна.\n\n#опыт #фильм #кино",
+   "orig": "How 'DISC' Shot an Oscar-Contending Short in One Hotel Room",
+   "image": "https://nofilmschool.com/media-library/a-man-and-woman-smile-at-each-other-in-a-close-intimate-moment.png?id=68884568&width=980",
+   "source": "No Film School",
+   "tg_id": 213,
+   "url": "https://nofilmschool.com/blake-winston-rice-disc",
+   "plink": null,
+   "ts": "2026-12-10T22:23:59.923399+00:00"
   }
  ],
  "fails": {},
@@ -2426,9 +2438,21 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "roar-assets-auto.rbl.ms": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "discthemovie.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1796937887.7849255,
+ "last_post_ts": 1796941439.9233882,
  "nav_tg": 106,
  "nav_vk": 97
 }
