@@ -660,7 +660,8 @@
   "https://nofilmschool.com/lenovo-ideapad-laptops": "2026-12-11T18:01:23.222395+00:00",
   "https://britishcinematographer.co.uk/international-film-festival-rotterdam-opening-closing-films-2027": "2026-12-11T18:01:23.222395+00:00",
   "https://nofilmschool.com/aster-linklater-austin-film-society": "2026-12-11T18:01:23.222395+00:00",
-  "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play": "2026-12-11T18:01:23.222395+00:00"
+  "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play": "2026-12-11T18:01:23.222395+00:00",
+  "https://britishcinematographer.co.uk/second-reef-introduces-checkmate-tools": "2026-12-11T18:01:23.222395+00:00"
  },
  "posted": [
   {
@@ -1741,6 +1742,20 @@
    "url": "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play/",
    "plink": null,
    "ts": "2026-12-11T18:15:18.836105+00:00"
+  },
+  {
+   "title": "Second Reef анонсировала линейку тестеров оборудования CheckMate",
+   "text": "Компания Second Reef представила профессиональные инструменты для тестирования оборудования CheckMate, предназначенные для проверки кабелей и аккумуляторов в профессиональной кино- и телепроизводственной среде. В линейку вошел модульный кабельный тестер с сменными модулями разъемов для быстрой проверки различных типов кабелей без необходимости подключения к камере или другому оборудованию для проверки передачи сигнала, а также анализатор и разрядник батарей. Новинки доступны через официальный сайт Second Reef.\n\n#аксессуары #SecondReef #кино",
+   "orig": "Second Reef introduces CheckMate professional equipment testing tools",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/checkmate.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 223,
+   "url": "https://britishcinematographer.co.uk/second-reef-introduces-checkmate-tools/",
+   "plink": [
+    "CheckMate",
+    "https://second-reef.com/checkmate"
+   ],
+   "ts": "2026-12-11T19:25:00.318100+00:00"
   }
  ],
  "fails": {},
@@ -2453,9 +2468,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "second-reef.com": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1797012918.8360927,
+ "last_post_ts": 1797017100.3180897,
  "nav_tg": 106,
  "nav_vk": 97
 }
