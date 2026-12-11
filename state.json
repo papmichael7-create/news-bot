@@ -639,7 +639,8 @@
   "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna": "2026-12-10T21:01:16.363943+00:00",
   "https://nofilmschool.com/blake-winston-rice-disc": "2026-12-10T21:01:16.363943+00:00",
   "https://www.dpreview.com/photography/2026-nikon-comedy-wildlife-award-winners": "2026-12-11T00:01:29.378309+00:00",
-  "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain": "2026-12-11T00:01:29.378309+00:00"
+  "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain": "2026-12-11T00:01:29.378309+00:00",
+  "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less": "2026-12-11T00:01:29.378309+00:00"
  },
  "posted": [
   {
@@ -1748,6 +1749,17 @@
     "https://www.adobe.com/max/2026/sessions/color-mode-in-premiere-getting-started-s6610.html"
    ],
    "ts": "2026-12-11T00:23:32.396075+00:00"
+  },
+  {
+   "title": "Объектив Meike 35mm F1.2 вышел для байонета Nikon Z",
+   "text": "Компания Meike анонсировала версию светосильного объектива Meike 35mm F1.2 для беззеркальных камер с сенсором APS-C и байонетом Nikon Z. Оптическая схема новинки включает 15 элементов в 11 группах, а кольцо диафрагмы оснащено переключателем кликов для видеосъемки. Стоимость объектива составляет 449 долларов.\n\n#оптика #Meike #фото",
+   "orig": "Meike’s new 35mm F1.2 gives Nikon Z shooters a fast prime for less",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Meike_35mm_F1p2_Mix_Lead-16x9-Lead-2.jpg",
+   "source": "DPReview",
+   "tg_id": 215,
+   "url": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
+   "plink": null,
+   "ts": "2026-12-11T01:59:15.220986+00:00"
   }
  ],
  "fails": {},
@@ -1955,7 +1967,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 46,
+   "n": 49,
    "src": [
     "DPReview"
    ]
@@ -2420,7 +2432,7 @@
    ]
   }
  },
- "last_post_ts": 1796948612.3960652,
+ "last_post_ts": 1796954355.220976,
  "nav_tg": 106,
  "nav_vk": 97
 }
