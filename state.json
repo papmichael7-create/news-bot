@@ -661,7 +661,8 @@
   "https://britishcinematographer.co.uk/international-film-festival-rotterdam-opening-closing-films-2027": "2026-12-11T18:01:23.222395+00:00",
   "https://nofilmschool.com/aster-linklater-austin-film-society": "2026-12-11T18:01:23.222395+00:00",
   "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play": "2026-12-11T18:01:23.222395+00:00",
-  "https://britishcinematographer.co.uk/second-reef-introduces-checkmate-tools": "2026-12-11T18:01:23.222395+00:00"
+  "https://britishcinematographer.co.uk/second-reef-introduces-checkmate-tools": "2026-12-11T18:01:23.222395+00:00",
+  "https://petapixel.com/2026/12/11/oppo-teases-a-dual-lens-camera-and-sparks-osmo-and-luna-comparisons": "2026-12-11T18:01:23.222395+00:00"
  },
  "posted": [
   {
@@ -1756,6 +1757,17 @@
     "https://second-reef.com/checkmate"
    ],
    "ts": "2026-12-11T19:25:00.318100+00:00"
+  },
+  {
+   "title": "Oppo анонсировала разработку отдельной камеры с двумя объективами",
+   "text": "Компания Oppo разрабатывает самостоятельную камеру, не связанную со смартфонами, оснащенную сенсором типа Type 1 и системой из двух объективов. Главный продукт-офицер компании Пит Лау заявил, что устройство будет обладать сверхбольшой диафрагмой и динамическим диапазоном в 17 стопов. Дата выхода новинки и ее подробные технические характеристики пока не сообщаются.\n\n#камеры #Oppo #видео",
+   "orig": "Oppo Teases a Dual-Lens Camera and Sparks Osmo and Luna Comparisons",
+   "image": "https://petapixel.com/assets/uploads/2026/12/oppo-teaser-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 224,
+   "url": "https://petapixel.com/2026/12/11/oppo-teases-a-dual-lens-camera-and-sparks-osmo-and-luna-comparisons/",
+   "plink": null,
+   "ts": "2026-12-11T20:04:03.612662+00:00"
   }
  ],
  "fails": {},
@@ -2073,7 +2085,7 @@
    ]
   },
   "depositphotos.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -2476,7 +2488,7 @@
    ]
   }
  },
- "last_post_ts": 1797017100.3180897,
+ "last_post_ts": 1797019443.612653,
  "nav_tg": 106,
  "nav_vk": 97
 }
