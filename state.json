@@ -650,7 +650,8 @@
   "https://www.dpreview.com/opinion/theres-no-such-thing-as-ai-photography": "2026-12-11T15:04:30.586768+00:00",
   "https://www.diyphotography.net/touptek-stellavita-pro-astrophotography-controller-with-more-power-and-storage": "2026-12-11T15:04:30.586768+00:00",
   "https://www.dpreview.com/articles/through-a-virtual-lens-how-gamers-are-using-gta-vis-photo-studio-for-social-documentation": "2026-12-11T15:04:30.586768+00:00",
-  "https://www.cined.com/filmstro-pro-for-mac-desktop-app": "2026-12-11T15:04:30.586768+00:00"
+  "https://www.cined.com/filmstro-pro-for-mac-desktop-app": "2026-12-11T15:04:30.586768+00:00",
+  "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps": "2026-12-11T15:04:30.586768+00:00"
  },
  "posted": [
   {
@@ -1709,6 +1710,17 @@
    "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/",
    "plink": null,
    "ts": "2026-12-11T15:30:37.860165+00:00"
+  },
+  {
+   "title": "MZed запустила бесплатный курс по высокоскоростной съемке на Pixboom Spark",
+   "text": "Образовательная платформа MZed открыла доступ к первому уроку нового курса по высокоскоростной съемке, снятому с использованием камеры Pixboom Spark и роборуки MRMC Bolt Junior Plus. Вводное занятие посвящено практическим аспектам организации быстрого процесса на площадке и доступно бесплатно до 30 июня 2027 года. Курс построен на реальном выездном проекте в теннисном клубе и охватывает планирование смен, работу с данными и цветокоррекцию в DaVinci Resolve.\n\n#опыт #Pixboom #видео",
+   "orig": "Free High-Speed Filmmaking Course on MZed – Lesson 1: Same-Day Super Slow Motion at 670 fps",
+   "image": "https://www.cined.com/content/uploads/2026/12/High_Speed-Deadline-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 220,
+   "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
+   "plink": null,
+   "ts": "2026-12-11T16:22:17.610137+00:00"
   }
  ],
  "fails": {},
@@ -1757,7 +1769,7 @@
    ]
   },
   "mzed.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "CineD"
    ]
@@ -1879,7 +1891,7 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "Newsshooter",
     "CineD"
@@ -2391,9 +2403,27 @@
    "src": [
     "CineD"
    ]
+  },
+  "mxr.at": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "mrmoco.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "pixboom.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797003037.860155,
+ "last_post_ts": 1797006137.6101284,
  "nav_tg": 106,
  "nav_vk": 97
 }
