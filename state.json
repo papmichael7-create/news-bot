@@ -649,7 +649,8 @@
   "https://britishcinematographer.co.uk/alejandro-gonzalez-inarritu-film-independent-spirit-awards": "2026-12-11T12:01:16.015570+00:00",
   "https://www.dpreview.com/opinion/theres-no-such-thing-as-ai-photography": "2026-12-11T15:04:30.586768+00:00",
   "https://www.diyphotography.net/touptek-stellavita-pro-astrophotography-controller-with-more-power-and-storage": "2026-12-11T15:04:30.586768+00:00",
-  "https://www.dpreview.com/articles/through-a-virtual-lens-how-gamers-are-using-gta-vis-photo-studio-for-social-documentation": "2026-12-11T15:04:30.586768+00:00"
+  "https://www.dpreview.com/articles/through-a-virtual-lens-how-gamers-are-using-gta-vis-photo-studio-for-social-documentation": "2026-12-11T15:04:30.586768+00:00",
+  "https://www.cined.com/filmstro-pro-for-mac-desktop-app": "2026-12-11T15:04:30.586768+00:00"
  },
  "posted": [
   {
@@ -1697,6 +1698,17 @@
    "url": "https://britishcinematographer.co.uk/alejandro-gonzalez-inarritu-film-independent-spirit-awards/",
    "plink": null,
    "ts": "2026-12-11T13:32:55.805384+00:00"
+  },
+  {
+   "title": "Вышло приложение Filmstro PRO для Mac для работы с адаптивной музыкой",
+   "text": "Компания выпустила нативное настольное приложение Filmstro PRO для Mac с новым аудиодвижком для настройки адаптивной музыки по ключевым кадрам. Программа позволяет синхронизировать треки с видеорядом, настраивать параметры Momentum, Depth и Power, а также экспортировать готовый WAV-файл. Подписка доступна от 14,99 долларов в месяц или от 143 долларов в год.\n\n#ПО #Filmstro #звук",
+   "orig": "Filmstro PRO for Mac Released – Adaptive Music with Keyframes in a Native Desktop App",
+   "image": "https://www.cined.com/content/uploads/2026/12/filmstro-pro-for-mac-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 219,
+   "url": "https://www.cined.com/filmstro-pro-for-mac-desktop-app/",
+   "plink": null,
+   "ts": "2026-12-11T15:30:37.860165+00:00"
   }
  ],
  "fails": {},
@@ -1745,7 +1757,7 @@
    ]
   },
   "mzed.com": {
-   "n": 5,
+   "n": 6,
    "src": [
     "CineD"
    ]
@@ -2373,9 +2385,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "filmstro.com": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796995975.8053741,
+ "last_post_ts": 1797003037.860155,
  "nav_tg": 106,
  "nav_vk": 97
 }
