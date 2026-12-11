@@ -53,6 +53,7 @@ MAX_AGE_HOURS = int(os.environ.get("MAX_AGE_HOURS", "36"))       # статьи 
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "8"))  # постов за один запуск
 HISTORY_DAYS = int(os.environ.get("HISTORY_DAYS", "7"))           # сколько дней помнить темы (и для дайджеста)
 POST_INTERVAL_SEC = int(os.environ.get("POST_INTERVAL_SEC", "300"))  # минимальная пауза между постами (5 минут)
+PUBLISH_FROM_HOUR = int(os.environ.get("PUBLISH_FROM_HOUR", "7"))  # публикуем с 07:00 до 24:00 МСК
 SPREAD_WINDOW_SEC = int(os.environ.get("SPREAD_WINDOW_SEC", "9600"))  # растягиваем посты запуска на ~160 минут
 
 SOURCES_FILE = "sources.txt"
@@ -1038,8 +1039,21 @@ def main():
     selected = unique
     log(f"Новых статей: {len(candidates)}, после отбора и удаления дублей: {len(selected)}")
 
+    # окно публикаций: с PUBLISH_FROM_HOUR до полуночи по МСК; ночью только собираем новости
+    now_msk = datetime.now(MSK)
+    w_open = now_msk.replace(hour=PUBLISH_FROM_HOUR, minute=0, second=0, microsecond=0).timestamp()
+    w_close = (now_msk.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(days=1)).timestamp()
+    start = max(time.time(), w_open)
+    spread = SPREAD_WINDOW_SEC if start <= time.time() else min(SPREAD_WINDOW_SEC, 6600)
+    spread = min(spread, w_close - start - 600)
+    night = start - time.time() > 2 * 3600 or spread <= 0
+
     to_post = selected[:MAX_POSTS_PER_RUN]
     postponed = set(selected[MAX_POSTS_PER_RUN:])  # опубликуем в следующих запусках
+    if night:  # ночью ничего не публикуем: отобранное ждёт утра и не отмечается как просмотренное
+        postponed |= set(to_post)
+        to_post = []
+        log(f"[~] Ночь по МСК: публикации начнутся в {PUBLISH_FROM_HOUR:02d}:00, ждут новостей: {len(postponed)}")
 
     # всё, что не выбрано (дубли, реклама) и не отложено, отмечаем как просмотренное
     for i, c in enumerate(candidates):
@@ -1049,8 +1063,7 @@ def main():
 
     # распределяем посты по интервалу до следующего запуска (3 часа): каждому посту
     # своя часть интервала и случайное время внутри неё, чтобы посты выходили не ровно по часам
-    start = time.time()
-    slot = SPREAD_WINDOW_SEC / max(1, len(to_post))
+    slot = spread / max(1, len(to_post))
     targets = [start + k * slot + random.uniform(0, slot * 0.7) for k in range(len(to_post))]
     log(f"Постов в этом запуске: {len(to_post)}, время выхода: "
         + ", ".join(datetime.fromtimestamp(t, timezone(timedelta(hours=3))).strftime("%H:%M")
@@ -1415,6 +1428,8 @@ def extras():
     state = load_state()
     sync_state(state)
     for job in (maybe_digest, maybe_poll, maybe_discover):
+        if job is maybe_poll and datetime.now(MSK).hour < PUBLISH_FROM_HOUR:
+            continue  # опросы — только днём
         try:
             job(state)
         except Exception as e:
