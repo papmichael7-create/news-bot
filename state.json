@@ -651,7 +651,8 @@
   "https://www.diyphotography.net/touptek-stellavita-pro-astrophotography-controller-with-more-power-and-storage": "2026-12-11T15:04:30.586768+00:00",
   "https://www.dpreview.com/articles/through-a-virtual-lens-how-gamers-are-using-gta-vis-photo-studio-for-social-documentation": "2026-12-11T15:04:30.586768+00:00",
   "https://www.cined.com/filmstro-pro-for-mac-desktop-app": "2026-12-11T15:04:30.586768+00:00",
-  "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps": "2026-12-11T15:04:30.586768+00:00"
+  "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps": "2026-12-11T15:04:30.586768+00:00",
+  "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs": "2026-12-11T15:04:30.586768+00:00"
  },
  "posted": [
   {
@@ -1721,6 +1722,17 @@
    "url": "https://www.cined.com/free-high-speed-filmmaking-course-mzed-lesson-1-same-day-super-slow-motion-670-fps/",
    "plink": null,
    "ts": "2026-12-11T16:22:17.610137+00:00"
+  },
+  {
+   "title": "Godox представила линейку миниатюрных камер C210, C220 и C230",
+   "text": "Компания Godox анонсировала три новые модели миниатюрных камер, выполненных в форм-факторах классической пленочной камеры, аудиокассеты и кошачьей головы. Устройства весят менее 20 граммов, поддерживают фото- и видеосъемку, а также оснащены встроенными креативными фильтрами. Новинки ожидаются в продаже по цене 24,90, 22,90 и 22,90 доллара соответственно.\n\n#камеры #Godox #фото",
+   "orig": "Godox Joins the Keychain Camera Craze With Film Roll, Cassette Tape, and Cat Designs",
+   "image": "https://petapixel.com/assets/uploads/2026/12/godox-c-series-keychain-cameras-1.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 221,
+   "url": "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs/",
+   "plink": null,
+   "ts": "2026-12-11T17:19:44.655211+00:00"
   }
  ],
  "fails": {},
@@ -2423,7 +2435,7 @@
    ]
   }
  },
- "last_post_ts": 1797006137.6101284,
+ "last_post_ts": 1797009584.6552026,
  "nav_tg": 106,
  "nav_vk": 97
 }
