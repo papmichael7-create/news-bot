@@ -644,7 +644,8 @@
   "https://www.diyphotography.net/alma-captures-a-vast-gas-cloud-around-the-earliest-known-dead-galaxy": "2026-12-11T03:01:32.992044+00:00",
   "https://ymcinema.com/2026/12/11/sony-2027-camera-sensors-roadmap": "2026-12-11T09:01:16.791944+00:00",
   "https://britishcinematographer.co.uk/a-summer-of-craft-and-community": "2026-12-11T12:01:16.015570+00:00",
-  "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels": "2026-12-11T12:01:16.015570+00:00"
+  "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels": "2026-12-11T12:01:16.015570+00:00",
+  "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range": "2026-12-11T12:01:16.015570+00:00"
  },
  "posted": [
   {
@@ -1703,6 +1704,20 @@
    "url": "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less/",
    "plink": null,
    "ts": "2026-12-11T01:59:15.220986+00:00"
+  },
+  {
+   "title": "OPPO анонсировала разработку новой компактной камеры",
+   "text": "Компания OPPO работает над новой камерой, которая получит сдвоенные объективы, 1-дюймовый сенсор, сверхширокую диафрагму и динамический диапазон в 17 стопов. Точное название устройства, технические характеристики, стоимость и дата выхода производителем пока не объявлены. Следить за обновлениями можно на официальном сайте OPPO.\n\n#камеры #OPPO #видео",
+   "orig": "OPPO Teases a Possible DJI Osmo Pocket Rival – Dual Lenses, 1-Inch Sensor, 17 Stops of Dynamic Range",
+   "image": "https://www.cined.com/content/uploads/2026/12/oppo-new-camera-teaser-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 217,
+   "url": "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/",
+   "plink": [
+    "официальном сайте OPPO",
+    "https://www.oppo.com/"
+   ],
+   "ts": "2026-12-11T12:30:57.482527+00:00"
   }
  ],
  "fails": {},
@@ -2373,9 +2388,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "oppo.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1796954355.220976,
+ "last_post_ts": 1796992257.4825182,
  "nav_tg": 106,
  "nav_vk": 97
 }
