@@ -641,7 +641,8 @@
   "https://www.dpreview.com/photography/2026-nikon-comedy-wildlife-award-winners": "2026-12-11T00:01:29.378309+00:00",
   "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain": "2026-12-11T00:01:29.378309+00:00",
   "https://www.dpreview.com/news/meikes-new-35mm-f1-2-gives-nikon-z-shooters-a-fast-prime-for-less": "2026-12-11T00:01:29.378309+00:00",
-  "https://www.diyphotography.net/alma-captures-a-vast-gas-cloud-around-the-earliest-known-dead-galaxy": "2026-12-11T03:01:32.992044+00:00"
+  "https://www.diyphotography.net/alma-captures-a-vast-gas-cloud-around-the-earliest-known-dead-galaxy": "2026-12-11T03:01:32.992044+00:00",
+  "https://ymcinema.com/2026/12/11/sony-2027-camera-sensors-roadmap": "2026-12-11T09:01:16.791944+00:00"
  },
  "posted": [
   {
@@ -1726,9 +1727,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W49",
