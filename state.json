@@ -659,7 +659,8 @@
   "https://www.diyphotography.net/viltrox-40mm-f12-pro-nikon-z": "2026-12-11T18:01:23.222395+00:00",
   "https://nofilmschool.com/lenovo-ideapad-laptops": "2026-12-11T18:01:23.222395+00:00",
   "https://britishcinematographer.co.uk/international-film-festival-rotterdam-opening-closing-films-2027": "2026-12-11T18:01:23.222395+00:00",
-  "https://nofilmschool.com/aster-linklater-austin-film-society": "2026-12-11T18:01:23.222395+00:00"
+  "https://nofilmschool.com/aster-linklater-austin-film-society": "2026-12-11T18:01:23.222395+00:00",
+  "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play": "2026-12-11T18:01:23.222395+00:00"
  },
  "posted": [
   {
@@ -1729,6 +1730,17 @@
    "url": "https://petapixel.com/2026/12/11/godox-joins-the-keychain-camera-craze-with-film-roll-cassette-tape-and-cat-designs/",
    "plink": null,
    "ts": "2026-12-11T17:19:44.655211+00:00"
+  },
+  {
+   "title": "Avid выпустила расширение Ready to Play с интеграцией Google Gemini",
+   "text": "Компания Avid выпустила новое расширение Ready to Play для монтажной системы Media Composer, добавляющее функции генеративного искусственного интеллекта. Инструмент работает на базе моделей Google Gemini через персональный аккаунт пользователя с раздельной тарификацией Google Cloud. Расширение устанавливается отдельно и позволяет создавать видео по текстовым запросам, редактировать таймлайн и анализировать клипы.\n\n#ПО #Avid #видео",
+   "orig": "Playing with Avid Media Composer’s Ready to Play",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/Ready-to-Play-models-for-create-video-1.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 222,
+   "url": "https://www.provideocoalition.com/playing-with-avid-media-composers-ready-to-play/",
+   "plink": null,
+   "ts": "2026-12-11T18:15:18.836105+00:00"
   }
  ],
  "fails": {},
@@ -1783,7 +1795,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 22,
+   "n": 23,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2429,9 +2441,21 @@
    "src": [
     "CineD"
    ]
+  },
+  "avid.com": {
+   "n": 2,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "resources.avid.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1797009584.6552026,
+ "last_post_ts": 1797012918.8360927,
  "nav_tg": 106,
  "nav_vk": 97
 }
