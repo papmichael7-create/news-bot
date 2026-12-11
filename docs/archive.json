@@ -1,5 +1,20 @@
 [
  {
+  "title": "Новое рабочее пространство Color Mode в Premiere 27.0",
+  "text": "В Premiere 27.0 появилось рабочее пространство Color Mode, в котором вместо Lift, Gamma, Gain используются зоны на основе кривых. Система заменяет традиционные слои и ноды на операции и предлагает настраиваемые стили вместо жестких LUT. Инструмент функционирует на основе новой математики цветового пространства и поддерживает цветокоррекцию лог и raw материалов.\n\n#ПО #Adobe #видео",
+  "orig": "Why Color Mode in Premiere Rethinks Lift, Gamma, Gain",
+  "source": "No Film School",
+  "ts": "2026-12-11T00:23:32.396075+00:00",
+  "image": "https://nofilmschool.com/media-library/image.png?id=68858050&width=980",
+  "url": "https://nofilmschool.com/why-color-mode-in-premiere-rethinks-lift-gamma-gain",
+  "plink": [
+   "Color Mode",
+   "https://www.adobe.com/max/2026/sessions/color-mode-in-premiere-getting-started-s6610.html"
+  ],
+  "tg_id": 214,
+  "slug": "2026-12-11-novoe-rabochee-prostranstvo-color-mode-v-premiere-27-0-3103c"
+ },
+ {
   "title": "Создатели короткометражки DISC рассказали об особенностях съемок в одном номере",
   "text": "Режиссер Блейк Уинстон Райс поделился опытом работы над короткометражным фильмом DISC, который претендует на премию Оскар. Съемочный процесс картины прошел всего за один день в тесном номере отеля в Пасадене с участием Виктории Ратерманис и Джима Каммингса. Команда тщательно репетировала физическую хореографию актеров в ограниченном пространстве и столкнулась с необходимостью устранять лишние тени на стенах при помощи визуальных эффектов на этапе постпродакшна.\n\n#опыт #фильм #кино",
   "orig": "How 'DISC' Shot an Oscar-Contending Short in One Hotel Room",
