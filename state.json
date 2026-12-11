@@ -645,7 +645,8 @@
   "https://ymcinema.com/2026/12/11/sony-2027-camera-sensors-roadmap": "2026-12-11T09:01:16.791944+00:00",
   "https://britishcinematographer.co.uk/a-summer-of-craft-and-community": "2026-12-11T12:01:16.015570+00:00",
   "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels": "2026-12-11T12:01:16.015570+00:00",
-  "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range": "2026-12-11T12:01:16.015570+00:00"
+  "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range": "2026-12-11T12:01:16.015570+00:00",
+  "https://britishcinematographer.co.uk/alejandro-gonzalez-inarritu-film-independent-spirit-awards": "2026-12-11T12:01:16.015570+00:00"
  },
  "posted": [
   {
@@ -1718,6 +1719,17 @@
     "https://www.oppo.com/"
    ],
    "ts": "2026-12-11T12:30:57.482527+00:00"
+  },
+  {
+   "title": "Алехандро Гонсалес Иньярриту получит награду Spirit of Independence Award",
+   "text": "Организация Film Independent объявила, что режиссер Алехандро Гонсалес Иньярриту будет удостоен премии Spirit of Independence Award на церемонии Film Independent Spirit Awards. Мероприятие пройдет 6 марта 2027 года в лос-анджелесском Hollywood Palladium в рамках 42-й ежегодной церемонии. Награда вручается за художественную целостность и приверженность независимому кинематографу.\n\n#индустрия #FilmIndependent #кино",
+   "orig": "Alejandro González Iñárritu to be honoured at 2027 Film Independent Spirit Awards",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/inarritu.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 218,
+   "url": "https://britishcinematographer.co.uk/alejandro-gonzalez-inarritu-film-independent-spirit-awards/",
+   "plink": null,
+   "ts": "2026-12-11T13:32:55.805384+00:00"
   }
  ],
  "fails": {},
@@ -2396,7 +2408,7 @@
    ]
   }
  },
- "last_post_ts": 1796992257.4825182,
+ "last_post_ts": 1796995975.8053741,
  "nav_tg": 106,
  "nav_vk": 97
 }
