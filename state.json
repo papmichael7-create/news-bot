@@ -680,34 +680,6 @@
  },
  "posted": [
   {
-   "title": "Hedge выпустила приложение Canopy для поиска и организации видеоматериалов",
-   "text": "Компания Hedge выпустила новое приложение Canopy, предназначенное для поиска и организации отснятого материала на дисках и сетевых хранилищах. Программа поддерживает различные RAW и видеоформаты, создает миниатюры в Rec.709, позволяет добавлять ключевые теги и работает даже при отключенных носителях. Приложение доступно для macOS и Windows по цене 179 долларов США за одну активацию.\n\n#ПО #Hedge #видео",
-   "orig": "Hedge Canopy",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_b162ee07.jpg",
-   "source": "Newsshooter",
-   "tg_id": 133,
-   "url": "https://www.newsshooter.com/2026/12/04/hedge-canopy/",
-   "plink": [
-    "Canopy",
-    "https://hedge.co/products/canopy"
-   ],
-   "ts": "2026-12-05T03:11:41.150830+00:00"
-  },
-  {
-   "title": "Новые основания ARMA CINE с двойными «ласточкиными хвостами» для моторов ARRI cForce",
-   "text": "Компания ARMA CINE выпустила сменные основания для моторов ARRI cForce Mini и cForce Mini RF с двойными креплениями типа «ласточкин хвост» для вариативности сборки рига. Базовая стоимость модели cForce Mini Motor, Dovetail Motor Base составляет 72 фунта стерлингов, а версия для радиомотора стоит 75 фунтов стерлингов. Доступна кастомизация с выбором цвета анодирования и нанесением гравировки за дополнительную плату.\n\n#аксессуары #ARMA #кино",
-   "orig": "ARMA CINE ARRI cForce motor bottoms with double dovetails",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-9.48.53-AM.png",
-   "source": "Newsshooter",
-   "tg_id": 134,
-   "url": "https://www.newsshooter.com/2026/12/04/arma-cine-arri-cforce-motor-bottoms-with-double-dovetails/",
-   "plink": [
-    "cForce Mini Motor, Dovetail Motor Base",
-    "https://www.armacine.com/shop"
-   ],
-   "ts": "2026-12-05T04:49:54.608954+00:00"
-  },
-  {
    "title": "Анонс крепления для микрофонов Kondor Blue Mini Mic Mount",
    "text": "Компания представила компактное крепление Kondor Blue Mini Mic Mount с силиконовыми вставками для гашения вибраций, совместимое с микрофонами диаметром от 18 до 25 мм. Новинка оснащена встроенной рейкой NATO, резьбой 1/4-20 и имеет каналы для кабелей 3.5mm, USB-C и XLR. Устройство доступно для предзаказа за $59 USD, а отправка заказов начнется 21 декабря.\n\n#звук #KondorBlue",
    "orig": "Kondor Blue Mini Mic Mount",
@@ -1743,8 +1715,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 3,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 3
+   "https://coreswx.com/blogs/news.atom": 4,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 4
   },
   "gemini": 0
  },
