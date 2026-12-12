@@ -667,42 +667,13 @@
   "https://petapixel.com/2026/12/11/award-winning-cameras-and-lenses-on-sale-at-bh": "2026-12-11T21:01:25.087272+00:00",
   "https://nofilmschool.com/nikon-z9-used-deal": "2026-12-11T21:01:25.087272+00:00",
   "https://nofilmschool.com/manni-l-perez-gta-6": "2026-12-11T21:01:25.087272+00:00",
-  "https://nofilmschool.com/100-words-for-looking": "2026-12-11T21:01:25.087272+00:00"
+  "https://nofilmschool.com/100-words-for-looking": "2026-12-11T21:01:25.087272+00:00",
+  "https://nofilmschool.com/frame-io-upload-links": "2026-12-12T00:01:22.626976+00:00",
+  "https://nofilmschool.com/the-second-feature-problem-and-how-vivian-kerr-solved-it": "2026-12-12T00:01:22.626976+00:00",
+  "https://petapixel.com/2026/12/11/urth-debuts-magnetic-filter-kit-for-photographers": "2026-12-12T00:01:22.626976+00:00",
+  "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage": "2026-12-12T00:01:22.626976+00:00"
  },
  "posted": [
-  {
-   "title": "Lensrentals опубликовала статистику аренды оборудования за 2026 год",
-   "text": "Сервис Lensrentals представил ежегодный отчет по аренде оборудования за 2026 год, в котором лидируют позиции от Canon и Sony. Лидерами общего рейтинга стали зум-объективы Canon RF и камера Canon EOS R6 Mark II. Впервые объем аренды объективов с байонетом Canon RF превзошел показатели оптики с креплением Sony E-mount.\n\n#индустрия #Lensrentals #видео",
-   "orig": "Canon and Sony Made Many of Lensrentals’ Most Popular Cameras and Lenses of 2026",
-   "image": "https://petapixel.com/assets/uploads/2026/12/lensrentals-2026-top-gear-featured.jpg",
-   "source": "Equipment | PetaPixel",
-   "tg_id": 129,
-   "url": "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026/",
-   "plink": null,
-   "ts": "2026-12-04T21:10:36.469217+00:00"
-  },
-  {
-   "title": "Neural4D анонсировала версию генератора 3D-моделей N4D 3.0",
-   "text": "Компания Neural4D представила предварительный обзор N4D 3.0, генерирующего 3D-модели из фотографий, иллюстраций и текстовых запросов. Новая версия поддерживает пространственное разрешение 4K³, текстуры от 4K до 8K и обработку различных шрифтов, включая древнюю письменность. Дата выхода и стоимость обновления пока не объявлены.\n\n#ПО #Neural4D #видео",
-   "orig": "Neural4D previews N4D 3.0, plans readable 3D lettering",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2413b.jpg",
-   "source": "ProVideo Coalition",
-   "tg_id": 130,
-   "url": "https://www.provideocoalition.com/neural4d-n4d-3-0-ai-3d-generator/",
-   "plink": null,
-   "ts": "2026-12-04T22:12:26.591492+00:00"
-  },
-  {
-   "title": "Как создавался независимый фильм Bridged за 17 съемочных дней",
-   "text": "Режиссер поделился опытом производства своего дебютного полнометражного фильма Bridged, снятого всего за 17 смен в заброшенном больничном комплексе в Ньюнане, штат Джорджия. Для работы над картиной съемочная группа использовала детальный предпродакшн со сторибордами всех сцен и локацию, объединившую сразу несколько необходимых интерьеров. В настоящее время лента уже вышла на стриминговых платформах Apple TV, Amazon Prime Video и Fandango.\n\n#опыт #фильм #кино",
-   "orig": "I Found a 35-Year-Old Manuscript in My Garage. I Had 17 Days to Turn It Into My First Feature Film",
-   "image": "https://nofilmschool.com/media-library/neal-mcdonough-in-bridged.png?id=68812487&width=980",
-   "source": "No Film School",
-   "tg_id": 131,
-   "url": "https://nofilmschool.com/henry-quilici-bridged",
-   "plink": null,
-   "ts": "2026-12-04T22:54:33.859959+00:00"
-  },
   {
    "title": "Fujifilm намекает на разработку камеры GFX с разрешением 180 мегапикселей",
    "text": "Компания Fujifilm во время презентации в Париже показала силуэт новой среднеформатной камеры серии GFX и изображение сенсора формата 4:3 с указанием разрешения 180MP. Новый сенсор потребует использования пикселей размером 2.84 мкм при сохранении стандартного для линейки размера 44x33 мм. Дата выхода и стоимость устройства пока не раскрываются.\n\n#камеры #Fujifilm #фото",
@@ -1753,8 +1724,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 1,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 1
+   "https://coreswx.com/blogs/news.atom": 2,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 2
   },
   "gemini": 0
  },
