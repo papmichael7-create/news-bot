@@ -1701,9 +1701,9 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 5,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 5,
-   "https://www.sostav.ru/blogsWebServices/blog/271142.xml": 1
+   "https://coreswx.com/blogs/news.atom": 6,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 6,
+   "https://deitymic.com/feed/": 1
   },
   "gemini": 0
  },
