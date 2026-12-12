@@ -675,7 +675,8 @@
   "https://nofilmschool.com/editing-narratives-from-nature-in-the-biggest-little-farm-series": "2026-12-12T03:01:23.905604+00:00",
   "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive": "2026-12-12T03:01:23.905604+00:00",
   "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro": "2026-12-12T03:01:23.905604+00:00",
-  "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review": "2026-12-12T03:01:23.905604+00:00"
+  "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review": "2026-12-12T03:01:23.905604+00:00",
+  "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit": "2026-12-12T03:01:23.905604+00:00"
  },
  "posted": [
   {
@@ -1726,6 +1727,17 @@
     "https://www.bhphotovideo.com/c/product/1992755-REG/venus_optics_veaksen2lenspl_laowa_axon_45mm_f_2_8.html/BI/7759/KBID/8285/DFF/d10-v21-t1-x2273404/SID/DFF"
    ],
    "ts": "2026-12-12T04:32:03.442012+00:00"
+  },
+  {
+   "title": "Новый набор креплений Matthews Studio Equipment Location Mounting Kit",
+   "text": "Компания Matthews Studio Equipment представила универсальный монтажный комплект Location Mounting Kit для установки освещения и оборудования на съемочной площадке. В набор входят две зажимные головки Hollywood Grip Head, пластина Gobo Plate Baby Pin, кронштейн LB2 Location Baby Bracket и два страховочных троса. Комплект уже поступил в продажу по цене 169 долларов США.\n\n#грип #Matthews #кино",
+   "orig": "Matthew Studio Equipment Location Mounting Kit",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_6981b0d9.jpg",
+   "source": "Newsshooter",
+   "tg_id": 226,
+   "url": "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/",
+   "plink": null,
+   "ts": "2026-12-12T05:21:40.768158+00:00"
   }
  ],
  "fails": {},
@@ -2447,9 +2459,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "msegrip.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797049923.4420013,
+ "last_post_ts": 1797052900.7681475,
  "nav_tg": 106,
  "nav_vk": 97
 }
