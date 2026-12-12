@@ -680,20 +680,6 @@
  },
  "posted": [
   {
-   "title": "Анонс крепления для микрофонов Kondor Blue Mini Mic Mount",
-   "text": "Компания представила компактное крепление Kondor Blue Mini Mic Mount с силиконовыми вставками для гашения вибраций, совместимое с микрофонами диаметром от 18 до 25 мм. Новинка оснащена встроенной рейкой NATO, резьбой 1/4-20 и имеет каналы для кабелей 3.5mm, USB-C и XLR. Устройство доступно для предзаказа за $59 USD, а отправка заказов начнется 21 декабря.\n\n#звук #KondorBlue",
-   "orig": "Kondor Blue Mini Mic Mount",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.27.28-PM-740x401.webp",
-   "source": "Newsshooter",
-   "tg_id": 135,
-   "url": "https://www.newsshooter.com/2026/12/04/kondor-blue-mini-mic-mount/",
-   "plink": [
-    "Kondor Blue Mini Mic Mount",
-    "https://kondorblue.com/products/mini-mic-mount?srsltid=AY6E961Mm-QcAltHfSMGVVvQaK6nT6qErH_ujU_SM4MRgqnVybhVdI83"
-   ],
-   "ts": "2026-12-05T07:25:29.806704+00:00"
-  },
-  {
    "title": "BenQ выпустила монитор Creative Pro PD2732U для фотографов и дизайнеров",
    "text": "Компания BenQ представила 27-дюймовый 4K IPS монитор Creative Pro PD2732U с заводской калибровкой и поддержкой широкого цветового охвата. Новинка оснащена портами Thunderbolt 4 с подачей питания до 90 Вт, встроенным концентратором USB, KVM-переключателем и поставляется с беспроводным пультом управления Hotkey Puck G3. Устройство оценено в 700 долларов США и ориентировано на работу с фото, печатью, дизайном и SDR-видео.\n\n#мониторы #BenQ #фото",
    "orig": "BenQ Creative Pro PD2732U Review: Pretty Good for Photography, Not for Video Editing",
@@ -1715,8 +1701,9 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 4,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 4
+   "https://coreswx.com/blogs/news.atom": 5,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 5,
+   "https://www.sostav.ru/blogsWebServices/blog/271142.xml": 1
   },
   "gemini": 0
  },
