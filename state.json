@@ -683,7 +683,8 @@
   "https://www.diyphotography.net/esas-hera-spacecraft-captures-a-rare-alignment-between-two-asteroids": "2026-12-12T15:01:23.074155+00:00",
   "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026": "2026-12-12T15:01:23.074155+00:00",
   "https://www.provideocoalition.com/viltrox-af-40mm-f1-2-pro-launch": "2026-12-12T15:01:23.074155+00:00",
-  "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender": "2026-12-12T15:01:23.074155+00:00"
+  "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender": "2026-12-12T15:01:23.074155+00:00",
+  "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026": "2026-12-12T18:01:18.822885+00:00"
  },
  "posted": [
   {
@@ -1714,6 +1715,17 @@
    "url": "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender/",
    "plink": null,
    "ts": "2026-12-12T17:17:41.850276+00:00"
+  },
+  {
+   "title": "Обзор экосистемы одобренных Netflix кинокамер с 2020 по 2026 год",
+   "text": "Экосистема одобренных Netflix камер охватывает широкий спектр устройств от компактных систем Micro Four Thirds до цифровых 65mm платформ с разрешением до 17K. Руководства по производству регламентируют не только разрешение, но и требования к динамическому диапазону, цветам, рабочим процессам и форматам записи. Анализ обновлений за шесть лет показывает сосуществование различных форматов сенсоров и подходов к кодированию данных.\n\n#индустрия #Netflix #кино",
+   "orig": "Netflix Approved Cameras in 2026: What the Production Guides Reveal About Modern Cinematography",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Netflix-Approved-Cameras-in-2026-What-the-Production-Guides-Reveal-About-Modern-Cinematography.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 229,
+   "url": "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026/",
+   "plink": null,
+   "ts": "2026-12-12T19:46:05.619179+00:00"
   }
  ],
  "fails": {},
@@ -2443,7 +2455,7 @@
    ]
   }
  },
- "last_post_ts": 1797095861.8502655,
+ "last_post_ts": 1797104765.619168,
  "nav_tg": 106,
  "nav_vk": 97
 }
