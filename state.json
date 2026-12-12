@@ -1730,10 +1730,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://coreswx.com/blogs/news.atom": 8,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 8
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W49",
