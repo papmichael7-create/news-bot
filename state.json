@@ -674,7 +674,8 @@
   "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage": "2026-12-12T00:01:22.626976+00:00",
   "https://nofilmschool.com/editing-narratives-from-nature-in-the-biggest-little-farm-series": "2026-12-12T03:01:23.905604+00:00",
   "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive": "2026-12-12T03:01:23.905604+00:00",
-  "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro": "2026-12-12T03:01:23.905604+00:00"
+  "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro": "2026-12-12T03:01:23.905604+00:00",
+  "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review": "2026-12-12T03:01:23.905604+00:00"
  },
  "posted": [
   {
@@ -1711,6 +1712,20 @@
    "url": "https://petapixel.com/2026/12/11/oppo-teases-a-dual-lens-camera-and-sparks-osmo-and-luna-comparisons/",
    "plink": null,
    "ts": "2026-12-11T20:04:03.612662+00:00"
+  },
+  {
+   "title": "Линейка макрообъективов Laowa Aksen 1-5X и 5-10X Ultra Macro",
+   "text": "Компания Venus Optics представила линейку полнокадровых макрообъективов Laowa Aksen 1-5X и 5-10X Ultra Macro с поддержкой увеличения от 1x до 10x. Оптическая конструкция включает апохроматические элементы для борьбы с хроматическими аберрациями, а зуммирование не требует повторной фокусировки благодаря постоянному рабочему расстоянию. Стоимость версий для беззеркальных камер составляет от 749 USD, киноверсии в конструктиве PL оценены в 1499 USD, а комплект обойдется в $2,899 USD.\n\n#оптика #Laowa #кино",
+   "orig": "Laowa Aksen 45mm f/2.8 1-5X & 17.5mm f/1.75-10X Ultra Macro APO Series Review",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/11/DSC_4293.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 225,
+   "url": "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review/",
+   "plink": [
+    "$2,899 USD",
+    "https://www.bhphotovideo.com/c/product/1992755-REG/venus_optics_veaksen2lenspl_laowa_axon_45mm_f_2_8.html/BI/7759/KBID/8285/DFF/d10-v21-t1-x2273404/SID/DFF"
+   ],
+   "ts": "2026-12-12T04:32:03.442012+00:00"
   }
  ],
  "fails": {},
@@ -2434,7 +2449,7 @@
    ]
   }
  },
- "last_post_ts": 1797019443.612653,
+ "last_post_ts": 1797049923.4420013,
  "nav_tg": 106,
  "nav_vk": 97
 }
