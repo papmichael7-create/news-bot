@@ -681,7 +681,8 @@
   "https://www.dpreview.com/articles/dale-baskin-2026-gear-of-the-year": "2026-12-12T15:01:23.074155+00:00",
   "https://www.dpreview.com/videos/2026-dpreview-annual-awards-discussion": "2026-12-12T15:01:23.074155+00:00",
   "https://www.diyphotography.net/esas-hera-spacecraft-captures-a-rare-alignment-between-two-asteroids": "2026-12-12T15:01:23.074155+00:00",
-  "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026": "2026-12-12T15:01:23.074155+00:00"
+  "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026": "2026-12-12T15:01:23.074155+00:00",
+  "https://www.provideocoalition.com/viltrox-af-40mm-f1-2-pro-launch": "2026-12-12T15:01:23.074155+00:00"
  },
  "posted": [
   {
@@ -1701,6 +1702,17 @@
    "url": "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit/",
    "plink": null,
    "ts": "2026-12-12T05:21:40.768158+00:00"
+  },
+  {
+   "title": "Viltrox выпускает объектив AF 40mm F1.2 Pro для трех систем",
+   "text": "Компания Viltrox анонсировала светосильный объектив AF 40mm F1.2 Pro для беззеркальных камер с сенсором APS-C с байонетами Sony E, Nikon Z и Fujifilm X. Новинка получила оптическую схему из 16 элементов в 12 группах, 11-лепестковую диафрагму и мотор автофокуса STM. Стоимость объектива составляет 499 долларов.\n\n#оптика #Viltrox #кино",
+   "orig": "Viltrox AF 40mm F1.2 Pro Launches for Sony E, Nikon Z and Fujifilm X",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a263d9.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 227,
+   "url": "https://www.provideocoalition.com/viltrox-af-40mm-f1-2-pro-launch/",
+   "plink": null,
+   "ts": "2026-12-12T15:16:49.120793+00:00"
   }
  ],
  "fails": {},
@@ -1758,7 +1770,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 23,
+   "n": 24,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2430,7 +2442,7 @@
    ]
   }
  },
- "last_post_ts": 1797052900.7681475,
+ "last_post_ts": 1797088609.1207829,
  "nav_tg": 106,
  "nav_vk": 97
 }
