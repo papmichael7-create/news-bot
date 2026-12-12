@@ -671,20 +671,12 @@
   "https://nofilmschool.com/frame-io-upload-links": "2026-12-12T00:01:22.626976+00:00",
   "https://nofilmschool.com/the-second-feature-problem-and-how-vivian-kerr-solved-it": "2026-12-12T00:01:22.626976+00:00",
   "https://petapixel.com/2026/12/11/urth-debuts-magnetic-filter-kit-for-photographers": "2026-12-12T00:01:22.626976+00:00",
-  "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage": "2026-12-12T00:01:22.626976+00:00"
+  "https://petapixel.com/2026/12/11/nikon-japan-warns-of-a-z70-shortage": "2026-12-12T00:01:22.626976+00:00",
+  "https://nofilmschool.com/editing-narratives-from-nature-in-the-biggest-little-farm-series": "2026-12-12T03:01:23.905604+00:00",
+  "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive": "2026-12-12T03:01:23.905604+00:00",
+  "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro": "2026-12-12T03:01:23.905604+00:00"
  },
  "posted": [
-  {
-   "title": "Fujifilm намекает на разработку камеры GFX с разрешением 180 мегапикселей",
-   "text": "Компания Fujifilm во время презентации в Париже показала силуэт новой среднеформатной камеры серии GFX и изображение сенсора формата 4:3 с указанием разрешения 180MP. Новый сенсор потребует использования пикселей размером 2.84 мкм при сохранении стандартного для линейки размера 44x33 мм. Дата выхода и стоимость устройства пока не раскрываются.\n\n#камеры #Fujifilm #фото",
-   "orig": "Fujifilm hints at 180MP for GFX medium format",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_180MP_X-Summit_2026_screengrab.png",
-   "source": "DPReview",
-   "tg_id": 132,
-   "url": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
-   "plink": null,
-   "ts": "2026-12-05T01:46:37.318252+00:00"
-  },
   {
    "title": "Hedge выпустила приложение Canopy для поиска и организации видеоматериалов",
    "text": "Компания Hedge выпустила новое приложение Canopy, предназначенное для поиска и организации отснятого материала на дисках и сетевых хранилищах. Программа поддерживает различные RAW и видеоформаты, создает миниатюры в Rec.709, позволяет добавлять ключевые теги и работает даже при отключенных носителях. Приложение доступно для macOS и Windows по цене 179 долларов США за одну активацию.\n\n#ПО #Hedge #видео",
@@ -1724,8 +1716,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 2,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 2
+   "https://coreswx.com/blogs/news.atom": 3,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 3
   },
   "gemini": 0
  },
