@@ -676,7 +676,12 @@
   "https://www.diyphotography.net/roman-telescopes-image-of-the-galactic-center-a-deep-dive": "2026-12-12T03:01:23.905604+00:00",
   "https://www.newsshooter.com/2026/12/11/viltrox-af-40mm-f1-2-pro": "2026-12-12T03:01:23.905604+00:00",
   "https://www.newsshooter.com/2026/12/11/laowa-aksen-45mm-f-2-8-1-5x-17-5mm-f-1-75-10x-ultra-macro-apo-series-review": "2026-12-12T03:01:23.905604+00:00",
-  "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit": "2026-12-12T03:01:23.905604+00:00"
+  "https://www.newsshooter.com/2026/12/11/matthew-studio-equipment-location-mounting-kit": "2026-12-12T03:01:23.905604+00:00",
+  "https://www.provideocoalition.com/hasselblad-and-zeiss-to-enter-the-vlogging-market-sort-of": "2026-12-12T15:01:23.074155+00:00",
+  "https://www.dpreview.com/articles/dale-baskin-2026-gear-of-the-year": "2026-12-12T15:01:23.074155+00:00",
+  "https://www.dpreview.com/videos/2026-dpreview-annual-awards-discussion": "2026-12-12T15:01:23.074155+00:00",
+  "https://www.diyphotography.net/esas-hera-spacecraft-captures-a-rare-alignment-between-two-asteroids": "2026-12-12T15:01:23.074155+00:00",
+  "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026": "2026-12-12T15:01:23.074155+00:00"
  },
  "posted": [
   {
@@ -1701,9 +1706,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 6,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 6,
-   "https://deitymic.com/feed/": 1
+   "https://coreswx.com/blogs/news.atom": 7,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 7
   },
   "gemini": 0
  },
