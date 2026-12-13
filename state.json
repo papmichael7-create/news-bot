@@ -685,7 +685,8 @@
   "https://www.provideocoalition.com/viltrox-af-40mm-f1-2-pro-launch": "2026-12-12T15:01:23.074155+00:00",
   "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender": "2026-12-12T15:01:23.074155+00:00",
   "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026": "2026-12-12T18:01:18.822885+00:00",
-  "https://www.diyphotography.net/nasas-europa-clipper-captures-earth-in-infrared-on-its-way-to-jupiter": "2026-12-13T03:01:18.466082+00:00"
+  "https://www.diyphotography.net/nasas-europa-clipper-captures-earth-in-infrared-on-its-way-to-jupiter": "2026-12-13T03:01:18.466082+00:00",
+  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand": "2026-12-13T03:01:18.466082+00:00"
  },
  "posted": [
   {
@@ -1727,6 +1728,17 @@
    "url": "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026/",
    "plink": null,
    "ts": "2026-12-12T19:46:05.619179+00:00"
+  },
+  {
+   "title": "The New York Times покупает Letterboxd за 330 миллионов долларов",
+   "text": "Компания The New York Times Company подписала соглашение о приобретении платформы Letterboxd за 330 миллионов долларов наличными. Сделка должна закрыться в первом квартале 2027 года, при этом сервис останется бесплатным (с платной подпиской), продолжит работать из Окленда (Новая Зеландия) и сохранит прежнюю команду во главе с сооснователями. Покупатель планирует интегрировать платформу в свои рекламные системы и использовать ее возможности в области данных и аналитики.\n\n#индустрия #Letterboxd #кино",
+   "orig": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+   "image": "https://www.cined.com/content/uploads/2026/12/new-york-times-letterboxd-acquisition-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 230,
+   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+   "plink": null,
+   "ts": "2026-12-13T04:29:30.056662+00:00"
   }
  ],
  "fails": {},
@@ -2451,9 +2463,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "nytco.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "nytimes.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "letterboxd.com": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797104765.619168,
+ "last_post_ts": 1797136170.0566506,
  "nav_tg": 106,
  "nav_vk": 97
 }
