@@ -684,7 +684,8 @@
   "https://petapixel.com/2026/12/12/chris-and-jordans-list-of-the-best-and-worst-cameras-and-lenses-of-2026": "2026-12-12T15:01:23.074155+00:00",
   "https://www.provideocoalition.com/viltrox-af-40mm-f1-2-pro-launch": "2026-12-12T15:01:23.074155+00:00",
   "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender": "2026-12-12T15:01:23.074155+00:00",
-  "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026": "2026-12-12T18:01:18.822885+00:00"
+  "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026": "2026-12-12T18:01:18.822885+00:00",
+  "https://www.diyphotography.net/nasas-europa-clipper-captures-earth-in-infrared-on-its-way-to-jupiter": "2026-12-13T03:01:18.466082+00:00"
  },
  "posted": [
   {
@@ -1730,9 +1731,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W49",
