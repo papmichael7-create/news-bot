@@ -686,7 +686,8 @@
   "https://www.provideocoalition.com/insydium-nexus-2026-1-cinema-4d-blender": "2026-12-12T15:01:23.074155+00:00",
   "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026": "2026-12-12T18:01:18.822885+00:00",
   "https://www.diyphotography.net/nasas-europa-clipper-captures-earth-in-infrared-on-its-way-to-jupiter": "2026-12-13T03:01:18.466082+00:00",
-  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand": "2026-12-13T03:01:18.466082+00:00"
+  "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand": "2026-12-13T03:01:18.466082+00:00",
+  "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing": "2026-12-13T12:01:19.045409+00:00"
  },
  "posted": [
   {
@@ -1743,7 +1744,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://www.portkeys.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
