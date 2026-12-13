@@ -1730,7 +1730,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W49",
