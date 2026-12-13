@@ -688,20 +688,10 @@
   "https://www.diyphotography.net/nasas-europa-clipper-captures-earth-in-infrared-on-its-way-to-jupiter": "2026-12-13T03:01:18.466082+00:00",
   "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand": "2026-12-13T03:01:18.466082+00:00",
   "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing": "2026-12-13T12:01:19.045409+00:00",
-  "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording": "2026-12-13T12:01:19.045409+00:00"
+  "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording": "2026-12-13T12:01:19.045409+00:00",
+  "https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera": "2026-12-13T15:01:15.858656+00:00"
  },
  "posted": [
-  {
-   "title": "Core SWX представила батарейную площадку Helix PMC Plate V2 для Sony VENICE",
-   "text": "Компания Core SWX выпустила вторую версию питания Helix PMC Plate V2 для камеры Sony VENICE с функцией горячей замены. Устройство поддерживает работу с аккумуляторами Core SWX Ultra и стандартными батареями 14V, выдавая на камеру стабилизированное напряжение 28V. Новинка оснащена цветным дисплеем, 3-пиновым входом постоянного тока и интерфейсом PD Pro. Стоимость версий Helix PMC V-mt for Sony Venice и Helix PMC G-mt for Sony Venice составляет 1399 долларов США каждая.\n\n#аккумуляторы #CoreSWX #кино",
-   "orig": "Core SWX Helix PMC Plate V2 for Sony VENICE",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Core-SWX.jpg",
-   "source": "Newsshooter",
-   "tg_id": 138,
-   "url": "https://www.newsshooter.com/2026/12/06/core-swx-helix-pmc-plate-v2-for-sony-venice/",
-   "plink": null,
-   "ts": "2026-12-06T12:44:29.727467+00:00"
-  },
   {
    "title": "Галерея тестовых снимков с камеры Fujifilm X-T6",
    "text": "Издание DPReview опубликовало галерею тестовых снимков, сделанных на беззеркальную камеру Fujifilm X-T6. В материале представлены кадры для оценки новых функций обработки изображения и шумоподавления.\n\n#камеры #Fujifilm #фото",
@@ -1756,9 +1746,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.portkeys.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W49",
