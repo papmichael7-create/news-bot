@@ -1743,10 +1743,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1,
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W49",
