@@ -720,7 +720,8 @@
   "https://nofilmschool.com/canon-r7-used": "2026-12-14T18:01:18.397588+00:00",
   "https://www.diyphotography.net/oppo-1-inch-pocket-camera": "2026-12-14T18:01:18.397588+00:00",
   "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere": "2026-12-14T18:01:18.397588+00:00",
-  "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras": "2026-12-14T18:01:18.397588+00:00"
+  "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras": "2026-12-14T18:01:18.397588+00:00",
+  "https://www.provideocoalition.com/open-sky-roving-life-how-la-opera-aja-video-brought-carmen-beyond-the-opera-house": "2026-12-14T18:01:18.397588+00:00"
  },
  "posted": [
   {
@@ -1768,6 +1769,17 @@
     "https://shop.lomography.com/us/joseph-petzval-cine-lens-pl-mount-35-mm"
    ],
    "ts": "2026-12-14T19:30:02.291117+00:00"
+  },
+  {
+   "title": "Опыт видеопроизводства LA Opera с использованием оборудования AJA Video Systems",
+   "text": "Видеодепартамент LA Opera использует аппаратуру AJA Video Systems, включая рекордер Ki Pro Ultra 12G и накопители AJA Pak drives, для записи архивных материалов, маркетингового контента и прямых трансляций. Инфраструктура позволяет осуществлять многокамерный захват выступлений в разрешении до четырёх камер в 1080p или запись одного источника в 4K. Данная система обеспечивает гибкость рабочих процессов и бесшовный переход от съемок к постпроизводству.\n\n#опыт #сериал #видео",
+   "orig": "Open Sky, Roving Life – How LA Opera & AJA Video Brought Carmen Beyond the Opera House",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/carmen_2026_la_opera_credit_cory_weaver_c0a5534_pr-1024x683.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 247,
+   "url": "https://www.provideocoalition.com/open-sky-roving-life-how-la-opera-aja-video-brought-carmen-beyond-the-opera-house/",
+   "plink": null,
+   "ts": "2026-12-14T20:16:22.293153+00:00"
   }
  ],
  "fails": {},
@@ -1822,7 +1834,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 27,
+   "n": 28,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2582,7 +2594,7 @@
    ]
   }
  },
- "last_post_ts": 1797276602.2911067,
+ "last_post_ts": 1797279382.2931437,
  "nav_tg": 106,
  "nav_vk": 97
 }
