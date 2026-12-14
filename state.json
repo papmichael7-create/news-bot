@@ -691,7 +691,8 @@
   "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording": "2026-12-13T12:01:19.045409+00:00",
   "https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera": "2026-12-13T15:01:15.858656+00:00",
   "https://www.diyphotography.net/roman-telescopes-image-of-the-fornax-a-galaxy-a-deep-dive": "2026-12-14T03:01:18.911557+00:00",
-  "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat": "2026-12-14T03:01:18.911557+00:00"
+  "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat": "2026-12-14T03:01:18.911557+00:00",
+  "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount": "2026-12-14T03:01:18.911557+00:00"
  },
  "posted": [
   {
@@ -1689,6 +1690,17 @@
     "https://www.3dfilmparts.com/products/modular-hi-hat"
    ],
    "ts": "2026-12-14T04:06:55.765348+00:00"
+  },
+  {
+   "title": "Объектив 7Artisans FloralBloom 23mm T2.9 PL пополнил линейку спецэффектной оптики",
+   "text": "Компания 7Artisans анонсировала полнокадровый кинообъектив 7Artisans FloralBloom 23mm T2.9 с креплением PL, предназначенный для создания искажений и эффекта сна. Новинка дополняет существующие модели серии 37mm и 57mm, обеспечивая резкий центр кадров и закрученное боке. Стоимость объектива составляет 429 долларов США, а продажи начнутся в ближайшее время.\n\n#оптика #7Artisans #кино",
+   "orig": "7Artisans FloralBloom 23mm T2.9 PL-mount",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_2c5593f1.jpg",
+   "source": "Newsshooter",
+   "tg_id": 235,
+   "url": "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/",
+   "plink": null,
+   "ts": "2026-12-14T04:39:55.401528+00:00"
   }
  ],
  "fails": {},
@@ -2434,7 +2446,7 @@
    ]
   }
  },
- "last_post_ts": 1797221215.7653377,
+ "last_post_ts": 1797223195.4015183,
  "nav_tg": 106,
  "nav_vk": 97
 }
