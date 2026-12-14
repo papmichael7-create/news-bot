@@ -718,7 +718,8 @@
   "https://nofilmschool.com/viltrox-af-40mm-f1-2-pro": "2026-12-14T18:01:18.397588+00:00",
   "https://nofilmschool.com/goldgenie-pure-24k-gold-microphones": "2026-12-14T18:01:18.397588+00:00",
   "https://nofilmschool.com/canon-r7-used": "2026-12-14T18:01:18.397588+00:00",
-  "https://www.diyphotography.net/oppo-1-inch-pocket-camera": "2026-12-14T18:01:18.397588+00:00"
+  "https://www.diyphotography.net/oppo-1-inch-pocket-camera": "2026-12-14T18:01:18.397588+00:00",
+  "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere": "2026-12-14T18:01:18.397588+00:00"
  },
  "posted": [
   {
@@ -1738,6 +1739,20 @@
    "url": "https://www.diyphotography.net/oppo-1-inch-pocket-camera/",
    "plink": null,
    "ts": "2026-12-14T18:20:19.951974+00:00"
+  },
+  {
+   "title": "Компания OCTOPUS CINEMA выпустила приложение Colori для генерации видеоинструментов",
+   "text": "Компания OCTOPUS CINEMA выпустила приложение Colori, которое превращает текстовые запросы в инструменты обработки видео с помощью GPU. Программа доступна для macOS и Windows, а также работает в Adobe Premiere через бесплатный плагин, в то время как версии для DaVinci Resolve и NUKE появятся позже. Пользователям доступен бесплатный тариф с 8 кредиттами в месяц и PRO-план с расширенными возможностями экспорта.\n\n#ПО #OCTOPUS #видео",
+   "orig": "OCTOPUS CINEMA Colori Released – Build GPU Video Tools From a Text Prompt, Real-Time in Premiere",
+   "image": "https://www.cined.com/content/uploads/2026/12/octopus-colori-for-premiere-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 245,
+   "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/",
+   "plink": [
+    "Colori",
+    "https://www.octopuscinema.com/colori"
+   ],
+   "ts": "2026-12-14T18:58:48.449690+00:00"
   }
  ],
  "fails": {},
@@ -1959,9 +1974,10 @@
    ]
   },
   "octopuscinema.com": {
-   "n": 2,
+   "n": 7,
    "src": [
-    "Newsshooter"
+    "Newsshooter",
+    "CineD"
    ]
   },
   "deitymic.com": {
@@ -2542,9 +2558,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "colori.octopuscinema.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797272419.951963,
+ "last_post_ts": 1797274728.44968,
  "nav_tg": 106,
  "nav_vk": 97
 }
