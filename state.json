@@ -692,7 +692,8 @@
   "https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera": "2026-12-13T15:01:15.858656+00:00",
   "https://www.diyphotography.net/roman-telescopes-image-of-the-fornax-a-galaxy-a-deep-dive": "2026-12-14T03:01:18.911557+00:00",
   "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat": "2026-12-14T03:01:18.911557+00:00",
-  "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount": "2026-12-14T03:01:18.911557+00:00"
+  "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount": "2026-12-14T03:01:18.911557+00:00",
+  "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter": "2026-12-14T03:01:18.911557+00:00"
  },
  "posted": [
   {
@@ -1701,6 +1702,20 @@
    "url": "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/",
    "plink": null,
    "ts": "2026-12-14T04:39:55.401528+00:00"
+  },
+  {
+   "title": "Анонсирован фильтр H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL",
+   "text": "Компания H&Y представила комбинированный фильтр RevoRing Mark ll Dark Knight VND1.5-5+ CPL, объединяющий переменный ND с диапазоном от 1.5 до 5 стопов и поляризационный фильтр. Запатентованный механизм RevoRing с подпружиненными лепестками позволяет устанавливать устройство на объективы с диаметром резьбы от 67 до 82 мм. Конструкция поддерживает магнитное крепление дополнительных аксессуаров из экосистемы Swift и защищена 22-слойным нанопокрытием. Новинка уже поступила в продажу по цене 219 долларов США.\n\n#аксессуары #HY #съемка",
+   "orig": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_902a81bc.jpg",
+   "source": "Newsshooter",
+   "tg_id": 236,
+   "url": "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/",
+   "plink": [
+    "RevoRing Mark ll Dark Knight VND1.5-5+ CPL",
+    "https://hy-filter.com/products/h-y-revoring-markii-variable-neutral-density-circular-polarizer"
+   ],
+   "ts": "2026-12-14T05:08:21.486940+00:00"
   }
  ],
  "fails": {},
@@ -2444,9 +2459,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "hy-filter.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797223195.4015183,
+ "last_post_ts": 1797224901.486926,
  "nav_tg": 106,
  "nav_vk": 97
 }
