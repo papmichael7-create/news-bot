@@ -690,7 +690,8 @@
   "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing": "2026-12-13T12:01:19.045409+00:00",
   "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording": "2026-12-13T12:01:19.045409+00:00",
   "https://www.dpreview.com/opinion/gear-of-the-year-the-om-system-pen-made-me-rethink-what-i-need-from-a-camera": "2026-12-13T15:01:15.858656+00:00",
-  "https://www.diyphotography.net/roman-telescopes-image-of-the-fornax-a-galaxy-a-deep-dive": "2026-12-14T03:01:18.911557+00:00"
+  "https://www.diyphotography.net/roman-telescopes-image-of-the-fornax-a-galaxy-a-deep-dive": "2026-12-14T03:01:18.911557+00:00",
+  "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat": "2026-12-14T03:01:18.911557+00:00"
  },
  "posted": [
   {
@@ -1674,6 +1675,20 @@
    "url": "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording/",
    "plink": null,
    "ts": "2026-12-13T12:07:13.245045+00:00"
+  },
+  {
+   "title": "Обновленный Modular Hi Hat от 3D Film Parts",
+   "text": "Компания 3D Film Parts выпустила обновленную версию Modular Hi Hat для чашечных штативных голов диаметром 75 и 100 мм. Конструкция получила опциональные высокие ножки, поднимающие платформу на 15 мм для размещения длинных ручек. Стоимость обеих версий составляет 84 доллара США.\n\n#грип #3D #съемка",
+   "orig": "3D Film Parts Updated Modular Hi Hat",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/3D-Film-Parts.jpg",
+   "source": "Newsshooter",
+   "tg_id": 234,
+   "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
+   "plink": [
+    "Modular Hi Hat",
+    "https://www.3dfilmparts.com/products/modular-hi-hat"
+   ],
+   "ts": "2026-12-14T04:06:55.765348+00:00"
   }
  ],
  "fails": {},
@@ -2094,7 +2109,7 @@
    ]
   },
   "3dfilmparts.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "Newsshooter"
    ]
@@ -2419,7 +2434,7 @@
    ]
   }
  },
- "last_post_ts": 1797163633.2450335,
+ "last_post_ts": 1797221215.7653377,
  "nav_tg": 106,
  "nav_vk": 97
 }
