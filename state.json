@@ -707,7 +707,8 @@
   "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding": "2026-12-14T15:01:24.784804+00:00",
   "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties": "2026-12-14T15:01:24.784804+00:00",
   "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket": "2026-12-14T15:01:24.784804+00:00",
-  "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping": "2026-12-14T15:01:24.784804+00:00"
+  "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping": "2026-12-14T15:01:24.784804+00:00",
+  "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina": "2026-12-14T15:01:24.784804+00:00"
  },
  "posted": [
   {
@@ -1744,6 +1745,20 @@
    "url": "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping/",
    "plink": null,
    "ts": "2026-12-14T15:27:35.824195+00:00"
+  },
+  {
+   "title": "Джейсон Момоа и кинематографисты запустили маркетплейс Paetina",
+   "text": "Группа актеров, режиссеров и операторов запустила Paetina, новый специализированный маркетплейс для купли-продажи подержанных камер и объективов. Проект ориентирован на профессиональных фотографов и кинематографистов, предлагая защищенные сделки с проверенным оборудованием высокого класса. Возглавляет предприятие основатель Лео Джейкоб при участии таких звезд, как Джейсон Момоа, Тайка Вайтити и Джай Кортни.\n\n#индустрия #Paetina #кино",
+   "orig": "Jason Momoa and Other Stars Launch Used Camera and Lens Marketplace Paetina",
+   "image": "https://petapixel.com/assets/uploads/2026/12/paetina-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 242,
+   "url": "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina/",
+   "plink": [
+    "Paetina",
+    "https://www.paetina.com/"
+   ],
+   "ts": "2026-12-14T16:18:41.341243+00:00"
   }
  ],
  "fails": {},
@@ -2063,7 +2078,7 @@
    ]
   },
   "depositphotos.com": {
-   "n": 2,
+   "n": 3,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -2524,9 +2539,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "paetina.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1797262055.8241847,
+ "last_post_ts": 1797265121.341233,
  "nav_tg": 106,
  "nav_vk": 97
 }
