@@ -698,7 +698,8 @@
   "https://www.diyphotography.net/nikon-z70-delivery-delays": "2026-12-14T06:01:23.730165+00:00",
   "https://www.newsshooter.com/2026/12/13/save-350-usd-on-the-apple-14-macbook-pro-m5": "2026-12-14T06:01:23.730165+00:00",
   "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2": "2026-12-14T09:01:17.150168+00:00",
-  "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card": "2026-12-14T09:01:17.150168+00:00"
+  "https://www.newsshooter.com/2026/12/14/save-80-usd-on-the-delkin-devices-256gb-prime-uhs-ii-sdxc-memory-card": "2026-12-14T09:01:17.150168+00:00",
+  "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused": "2026-12-14T09:01:17.150168+00:00"
  },
  "posted": [
   {
@@ -1702,6 +1703,17 @@
     "https://www.motorizedprecision.com/mp-studio-pro"
    ],
    "ts": "2026-12-14T05:35:17.153612+00:00"
+  },
+  {
+   "title": "FUJIFILM предупреждает об аннулировании гарантии из-за измененных прошивок",
+   "text": "Компания FUJIFILM выпустила официальное предупреждение об использовании неофициальных прошивок и модифицирующих инструментов для цифровых камер. Использование стороннего ПО может привести к аннулированию ограниченной гарантии и отказу в проведении гарантийного ремонта. Ранее аналогичные заявления сделали компании Ricoh и Sony.\n\n#ПО #FUJIFILM #видео",
+   "orig": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
+   "image": "https://www.cined.com/content/uploads/2026/12/fujifilm-modified-firmware-warning-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 238,
+   "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
+   "plink": null,
+   "ts": "2026-12-14T10:04:51.521083+00:00"
   }
  ],
  "fails": {},
@@ -1892,9 +1904,10 @@
    ]
   },
   "sony.co.uk": {
-   "n": 1,
+   "n": 2,
    "src": [
-    "Y.M.Cinema Magazine"
+    "Y.M.Cinema Magazine",
+    "CineD"
    ]
   },
   "bhpho.to": {
@@ -2457,9 +2470,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "fujimod.com": {
+   "n": 3,
+   "src": [
+    "CineD"
+   ]
+  },
+  "fujihack.org": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "us.ricoh-imaging.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797226517.1536028,
+ "last_post_ts": 1797242691.5210717,
  "nav_tg": 106,
  "nav_vk": 97
 }
