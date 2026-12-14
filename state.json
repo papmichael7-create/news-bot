@@ -693,7 +693,8 @@
   "https://www.diyphotography.net/roman-telescopes-image-of-the-fornax-a-galaxy-a-deep-dive": "2026-12-14T03:01:18.911557+00:00",
   "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat": "2026-12-14T03:01:18.911557+00:00",
   "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount": "2026-12-14T03:01:18.911557+00:00",
-  "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter": "2026-12-14T03:01:18.911557+00:00"
+  "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter": "2026-12-14T03:01:18.911557+00:00",
+  "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6": "2026-12-14T03:01:18.911557+00:00"
  },
  "posted": [
   {
@@ -1716,6 +1717,20 @@
     "https://hy-filter.com/products/h-y-revoring-markii-variable-neutral-density-circular-polarizer"
    ],
    "ts": "2026-12-14T05:08:21.486940+00:00"
+  },
+  {
+   "title": "Вышло обновление ПО MP Studio 4.6 для кинороботов",
+   "text": "Компания Motorized Precision выпустила большую подборку обучающих видеоматериалов по своему ПО MP Studio 4.6 для управления кинематографическими роборуками, такими как Kira, Colossus, Mia и Kino. Новая версия получила функцию неразрушающего изменения скорости, улучшенные кривые движения, прямую поддержку управления камерами Sony и Blackmagic, а также оптимизированные инструменты для работы с VFX.\n\n#роботы #MotorizedPrecision #кино",
+   "orig": "Motorized Precision MP Studio 4.6",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_aa6f1939.jpg",
+   "source": "Newsshooter",
+   "tg_id": 237,
+   "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
+   "plink": [
+    "MP Studio 4.6",
+    "https://www.motorizedprecision.com/mp-studio-pro"
+   ],
+   "ts": "2026-12-14T05:35:17.153612+00:00"
   }
  ],
  "fails": {},
@@ -2465,9 +2480,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "motorizedprecision.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797224901.486926,
+ "last_post_ts": 1797226517.1536028,
  "nav_tg": 106,
  "nav_vk": 97
 }
