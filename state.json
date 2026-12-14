@@ -706,7 +706,8 @@
   "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice": "2026-12-14T12:01:35.200958+00:00",
   "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding": "2026-12-14T15:01:24.784804+00:00",
   "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties": "2026-12-14T15:01:24.784804+00:00",
-  "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket": "2026-12-14T15:01:24.784804+00:00"
+  "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket": "2026-12-14T15:01:24.784804+00:00",
+  "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping": "2026-12-14T15:01:24.784804+00:00"
  },
  "posted": [
   {
@@ -1732,6 +1733,17 @@
    "url": "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice/",
    "plink": null,
    "ts": "2026-12-14T14:08:23.668670+00:00"
+  },
+  {
+   "title": "Fujifilm начал поставки камеры GFX ETERNA 55 в Европе",
+   "text": "Компания Fujifilm начала европейские поставки кинокамеры GFX ETERNA 55 в версии без обвеса по цене 8749 евро без учета налогов. Комплект включает корпус камеры, адаптер байонета G-to-PL, аккумулятор и крышку байонета GF. Также производитель представил расширенный набор Plus Pack за 17499 евро без учета налогов, поставки которого начнутся в январе 2027 года.\n\n#камеры #Fujifilm #кино",
+   "orig": "Fujifilm’s IMAX-Certified GFX ETERNA 55 Is Now Shipping in Europe for €9,000",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Fujifilms-IMAX-Certified-GFX-ETERNA-55-Is-Now-Shipping-in-Europe-for-E9000.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 241,
+   "url": "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping/",
+   "plink": null,
+   "ts": "2026-12-14T15:27:35.824195+00:00"
   }
  ],
  "fails": {},
@@ -2514,7 +2526,7 @@
    ]
   }
  },
- "last_post_ts": 1797257303.66866,
+ "last_post_ts": 1797262055.8241847,
  "nav_tg": 106,
  "nav_vk": 97
 }
