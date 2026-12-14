@@ -703,20 +703,12 @@
   "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2": "2026-12-14T12:01:35.200958+00:00",
   "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only": "2026-12-14T12:01:35.200958+00:00",
   "https://britishcinematographer.co.uk/film-london-creative-zero-decarbonise-production": "2026-12-14T12:01:35.200958+00:00",
-  "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice": "2026-12-14T12:01:35.200958+00:00"
+  "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice": "2026-12-14T12:01:35.200958+00:00",
+  "https://www.provideocoalition.com/gpt-6-3-astra-audio-video-understanding": "2026-12-14T15:01:24.784804+00:00",
+  "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties": "2026-12-14T15:01:24.784804+00:00",
+  "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket": "2026-12-14T15:01:24.784804+00:00"
  },
  "posted": [
-  {
-   "title": "Объявлены номинанты на премию Film Independent Spirit Awards 2027",
-   "text": "Организация Film Independent объявила номинантов 42-й церемонии вручения премии Spirit Awards, включая категорию за лучшую операторскую работу. Награждение пройдет 6 марта в Hollywood Palladium. В этом году в списки номинантов вошли 76 фильмов и телевизионных шоу.\n\n#индустрия #фильм #кино",
-   "orig": "Film Independent announces nominees for 2027 Spirit Awards – including for Best Cinematography",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/07/backrooms-2.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 149,
-   "url": "https://britishcinematographer.co.uk/film-independent-2027-spirit-awards/",
-   "plink": null,
-   "ts": "2026-12-07T13:22:23.588387+00:00"
-  },
   {
    "title": "Камеры номинантов премии Golden Globes 2027",
    "text": "Опубликованы списки номинантов на 84-ю премию Golden Globes, где лидером по числу номинаций стала картина The Odyssey, снятая на формат 15-perf IMAX 65mm. Большинство номинантов в категории лучших художественных фильмов были сняты на цифровые камеры ARRI, включая популярную модель ALEXA 35, а также на кинопленку от 15-perf IMAX 65mm до 3-perf 35mm. Церемония вручения наград состоится 10 января 2027 года.\n\n#индустрия #ARRI #кино",
@@ -1744,9 +1736,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W50",
