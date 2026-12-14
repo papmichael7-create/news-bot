@@ -708,7 +708,8 @@
   "https://petapixel.com/2026/12/14/fujifilm-warns-vibe-coded-firmware-can-brick-cameras-and-void-warranties": "2026-12-14T15:01:24.784804+00:00",
   "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket": "2026-12-14T15:01:24.784804+00:00",
   "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping": "2026-12-14T15:01:24.784804+00:00",
-  "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina": "2026-12-14T15:01:24.784804+00:00"
+  "https://petapixel.com/2026/12/14/jason-momoa-and-other-stars-launch-used-camera-and-lens-marketplace-paetina": "2026-12-14T15:01:24.784804+00:00",
+  "https://www.provideocoalition.com/sony-camera-verify-pricing-compatible-cameras": "2026-12-14T15:01:24.784804+00:00"
  },
  "posted": [
   {
@@ -1759,6 +1760,17 @@
     "https://www.paetina.com/"
    ],
    "ts": "2026-12-14T16:18:41.341243+00:00"
+  },
+  {
+   "title": "Sony открыла доступ к системе Camera Verify для независимых фотографов",
+   "text": "Компания Sony открыла сервис Camera Verify для индивидуальных фотографов, внедрив технологию подтверждения подлинности снимков на базе C2PA. Лицензия Still Image Digital Signature Upgrade License обойдется в 24.99 доллара в год, а месячные тарифные планы варьируются от бесплатного до 19.99 доллара. Система поддерживает работу с популярными камерами бренда, включая модели Alpha 1 II, Alpha 1, Alpha 9 III, Alpha 7R VI, Alpha 7R V, Alpha 7S III, Alpha 7 V, Alpha 7 IV, FX3 и FX30.\n\n#ПО #Sony #фото",
+   "orig": "Sony Opens Camera Verify to Individual Photographers: Pricing and Compatible Cameras",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a23786.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 243,
+   "url": "https://www.provideocoalition.com/sony-camera-verify-pricing-compatible-cameras/",
+   "plink": null,
+   "ts": "2026-12-14T17:02:34.075848+00:00"
   }
  ],
  "fails": {},
@@ -1813,7 +1825,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 25,
+   "n": 27,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2545,9 +2557,27 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "alphauniverse.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "sony.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "sony.eu": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1797265121.341233,
+ "last_post_ts": 1797267754.0758388,
  "nav_tg": 106,
  "nav_vk": 97
 }
