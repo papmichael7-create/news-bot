@@ -702,7 +702,8 @@
   "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused": "2026-12-14T09:01:17.150168+00:00",
   "https://www.cined.com/sony-fx5-x-ocn-recording-times-how-much-16-bit-raw-fits-on-a-960gb-card-in-lt-c1-and-c2": "2026-12-14T12:01:35.200958+00:00",
   "https://www.cined.com/sony-camera-verify-individual-photographers-c2pa-authenticity-reports-3d-depth-stills-only": "2026-12-14T12:01:35.200958+00:00",
-  "https://britishcinematographer.co.uk/film-london-creative-zero-decarbonise-production": "2026-12-14T12:01:35.200958+00:00"
+  "https://britishcinematographer.co.uk/film-london-creative-zero-decarbonise-production": "2026-12-14T12:01:35.200958+00:00",
+  "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice": "2026-12-14T12:01:35.200958+00:00"
  },
  "posted": [
   {
@@ -1728,6 +1729,17 @@
    "url": "https://britishcinematographer.co.uk/film-london-creative-zero-decarbonise-production/",
    "plink": null,
    "ts": "2026-12-14T12:22:22.079439+00:00"
+  },
+  {
+   "title": "Шведская короткометражка Your Voice снята на полнокадровую камеру Sony FX6",
+   "text": "Студенческая короткометражная лента Your Voice режиссера Александры Сухановой была снята с минимальным бюджетом в Швеции. В качестве основной съемочной техники оператор Эдвин Хаддадиан использовал полнокадровую камеру Sony FX6 в паре с винтажными объективами Type SK и опорной системой EasyRig Minimax. Международная премьера фильма на фестивалях запланирована на 2027 год.\n\n#опыт #фильм #кино",
+   "orig": "Alexandra Sukhanova / Your Voice",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/your-voice.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 240,
+   "url": "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice/",
+   "plink": null,
+   "ts": "2026-12-14T14:08:23.668670+00:00"
   }
  ],
  "fails": {},
@@ -2512,7 +2524,7 @@
    ]
   }
  },
- "last_post_ts": 1797250942.079429,
+ "last_post_ts": 1797257303.66866,
  "nav_tg": 106,
  "nav_vk": 97
 }
