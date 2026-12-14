@@ -719,7 +719,8 @@
   "https://nofilmschool.com/goldgenie-pure-24k-gold-microphones": "2026-12-14T18:01:18.397588+00:00",
   "https://nofilmschool.com/canon-r7-used": "2026-12-14T18:01:18.397588+00:00",
   "https://www.diyphotography.net/oppo-1-inch-pocket-camera": "2026-12-14T18:01:18.397588+00:00",
-  "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere": "2026-12-14T18:01:18.397588+00:00"
+  "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere": "2026-12-14T18:01:18.397588+00:00",
+  "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras": "2026-12-14T18:01:18.397588+00:00"
  },
  "posted": [
   {
@@ -1753,6 +1754,20 @@
     "https://www.octopuscinema.com/colori"
    ],
    "ts": "2026-12-14T18:58:48.449690+00:00"
+  },
+  {
+   "title": "Lomography анонсировала кинообъектив Joseph Petzval 35 T1.7 с регулировкой боке",
+   "text": "Компания Lomography представила киноверсию объектива Joseph Petzval 35 T1.7 Bokeh Control Cine Lens с креплением PL, которая позволяет регулировать закручивание боке прямо во время съёмки без смещения фокуса. Новинка оснащена кольцом управления боке с семью уровнями интенсивности, 13-лепестковой диафрагмой с диапазоном от T1.7 до T22 и стандартными зубьями MOD 0.8 для работы с фоллоу-фокусом. Модель вошла в лимитированную серию, поставки запланированы на период с декабря 2026 по февраль 2027 года.\n\n#оптика #Lomography #кино",
+   "orig": "Lomography Brings Its Swirly Petzval Look to PL-Mount Cinema Cameras",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Lomography-Joseph-Petzval-Lens-35-T1.7-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 246,
+   "url": "https://petapixel.com/2026/12/14/lomography-brings-its-swirly-petzval-look-to-pl-mount-cinema-cameras/",
+   "plink": [
+    "Joseph Petzval 35 T1.7 Bokeh Control Cine Lens",
+    "https://shop.lomography.com/us/joseph-petzval-cine-lens-pl-mount-35-mm"
+   ],
+   "ts": "2026-12-14T19:30:02.291117+00:00"
   }
  ],
  "fails": {},
@@ -2067,9 +2082,10 @@
    ]
   },
   "shop.lomography.com": {
-   "n": 2,
+   "n": 3,
    "src": [
-    "DIY Photography"
+    "DIY Photography",
+    "Equipment | PetaPixel"
    ]
   },
   "depositphotos.com": {
@@ -2566,7 +2582,7 @@
    ]
   }
  },
- "last_post_ts": 1797274728.44968,
+ "last_post_ts": 1797276602.2911067,
  "nav_tg": 106,
  "nav_vk": 97
 }
