@@ -747,7 +747,8 @@
   "https://britishcinematographer.co.uk/2027-sundance-film-festival-announces-short-film-programme": "2026-12-15T12:01:19.000513+00:00",
   "https://britishcinematographer.co.uk/fujifilm-expanding-gfx-eterna-55": "2026-12-15T12:01:19.000513+00:00",
   "https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box": "2026-12-15T12:01:19.000513+00:00",
-  "https://www.provideocoalition.com/lomography-reveals-new-petzval-cine-lens-in-pl-mount": "2026-12-15T12:01:19.000513+00:00"
+  "https://www.provideocoalition.com/lomography-reveals-new-petzval-cine-lens-in-pl-mount": "2026-12-15T12:01:19.000513+00:00",
+  "https://britishcinematographer.co.uk/emmy-ren-the-belladonna": "2026-12-15T12:01:19.000513+00:00"
  },
  "posted": [
   {
@@ -1776,6 +1777,17 @@
     "https://github.com/wlxz-v/lumix-s9-mod"
    ],
    "ts": "2026-12-15T10:50:42.263520+00:00"
+  },
+  {
+   "title": "Оператор Emmy Ren рассказала о съемках фильма The Belladonna",
+   "text": "Оператор Emmy Ren поделилась опытом работы над короткометражным фильмом The Belladonna. Для создания ностальгической и атмосферной картинки съемочная группа использовала камеру ARRI Alexa 35 в паре с анаморфотной оптикой Hawk V-Lite 2x. Особое внимание уделялось работе с отражениями, сценическим светом и внутрикадровыми оптическими эффектами.\n\n#опыт #фильм #кино",
+   "orig": "Emmy Ren / The Belladonna",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/Belladonna.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 255,
+   "url": "https://britishcinematographer.co.uk/emmy-ren-the-belladonna/",
+   "plink": null,
+   "ts": "2026-12-15T12:43:05.531089+00:00"
   }
  ],
  "fails": {},
@@ -2604,7 +2616,7 @@
    ]
   }
  },
- "last_post_ts": 1797331842.2634983,
+ "last_post_ts": 1797338585.531059,
  "nav_tg": 106,
  "nav_vk": 97
 }
