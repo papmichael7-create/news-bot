@@ -752,7 +752,8 @@
   "https://www.provideocoalition.com/davinci-resolve-21-2-2-update": "2026-12-15T15:01:31.876878+00:00",
   "https://www.provideocoalition.com/insta360-toast-price-specs-battery-life": "2026-12-15T15:01:31.876878+00:00",
   "https://www.diyphotography.net/hera-photographs-dimorphos-casting-its-shadow-on-didymos": "2026-12-15T15:01:31.876878+00:00",
-  "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion": "2026-12-15T15:01:31.876878+00:00"
+  "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion": "2026-12-15T15:01:31.876878+00:00",
+  "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long": "2026-12-15T15:01:31.876878+00:00"
  },
  "posted": [
   {
@@ -1770,6 +1771,17 @@
    "url": "https://britishcinematographer.co.uk/emmy-ren-the-belladonna/",
    "plink": null,
    "ts": "2026-12-15T12:43:05.531089+00:00"
+  },
+  {
+   "title": "Анонсирован компактный объектив Voigtländer Septon 40mm f/2 Aspherical для VM mount",
+   "text": "Компания Cosina представила объектив Voigtländer Septon 40mm f/2 Aspherical для байонета VM с дизайном в винтажном стиле. Новинка получила длину менее дюйма, вес 120 граммов и оптическую схему из семи элементов в шести группах. Выход объектива на рынок запланирован на январь 2027 года по цене около 493 долларов США (79 920 иен) на японском рынке.\n\n#оптика #Voigtländer #фото",
+   "orig": "The Voigtländer Septon 40mm f/2 for M-Mount Is Under an Inch Long",
+   "image": "https://petapixel.com/assets/uploads/2026/12/VM-40_20-web01-ujhsd.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 256,
+   "url": "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long/",
+   "plink": null,
+   "ts": "2026-12-15T17:03:42.090671+00:00"
   }
  ],
  "fails": {
@@ -2601,7 +2613,7 @@
    ]
   }
  },
- "last_post_ts": 1797338585.531059,
+ "last_post_ts": 1797354222.0906634,
  "nav_tg": 106,
  "nav_vk": 97
 }
