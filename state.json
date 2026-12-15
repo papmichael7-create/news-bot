@@ -735,7 +735,8 @@
   "https://www.diyphotography.net/roman-telescopes-image-of-the-orion-nebula-a-deep-dive": "2026-12-15T03:01:21.565369+00:00",
   "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027": "2026-12-15T03:01:21.565369+00:00",
   "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings": "2026-12-15T03:01:21.565369+00:00",
-  "https://www.provideocoalition.com/kencast-lolara-ls-live-streaming": "2026-12-15T03:01:21.565369+00:00"
+  "https://www.provideocoalition.com/kencast-lolara-ls-live-streaming": "2026-12-15T03:01:21.565369+00:00",
+  "https://www.dpreview.com/news/jason-momoa-and-other-celebrities-launch-paetina-a-used-camera-and-lens-marketpl": "2026-12-15T03:01:21.565369+00:00"
  },
  "posted": [
   {
@@ -1819,6 +1820,20 @@
     "https://www.kencast.com/products/lolara"
    ],
    "ts": "2026-12-15T05:09:32.985422+00:00"
+  },
+  {
+   "title": "Джейсон Момоа и Тайка Вайтити вошли в совет директоров маркетплейса Paetina",
+   "text": "Актер Джейсон Момоа и режиссер Тайка Вайтити вошли в консультативный совет нового однорангового маркетплейса Paetina, ориентированного на продажу подержанной фото- и видеотехники. Платформа требует от продавцов подтверждения личности по реальному имени и ведет учет истории владения каждым устройством. Комиссия сервиса составляет 10 процентов для частных лиц и 8 процентов для компаний, а для совершения покупок пока требуется американский платежный адрес.\n\n#индустрия #Paetina #фото",
+   "orig": "Jason Momoa collects Leicas. Now he’s advising a marketplace for used cameras",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/GN-paetina-website-screenshots-02-16x9-Lead-1.jpg",
+   "source": "DPReview",
+   "tg_id": 251,
+   "url": "https://www.dpreview.com/news/jason-momoa-and-other-celebrities-launch-paetina-a-used-camera-and-lens-marketpl/",
+   "plink": [
+    "Paetina",
+    "https://go.skimresources.com?id=31959X1726082&url=https%3A%2F%2Fwww.paetina.com%2F&sref=https%3A%2F%2Fwww.dpreview.com%2Fnews%2Fjason-momoa-and-other-celebrities-launch-paetina-a-used-camera-and-lens-marketpl%2F&xcust=%5Bcontent_id%7C%5Brefdomain%7Cwww.dpreview.com%5Bcontent_product_id%7C%5Bproduct_retailer_id%7C"
+   ],
+   "ts": "2026-12-15T05:24:25.563895+00:00"
   }
  ],
  "fails": {},
@@ -2028,7 +2043,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 49,
+   "n": 55,
    "src": [
     "DPReview"
    ]
@@ -2645,7 +2660,7 @@
    ]
   }
  },
- "last_post_ts": 1797311372.9854128,
+ "last_post_ts": 1797312265.5638864,
  "nav_tg": 106,
  "nav_vk": 97
 }
