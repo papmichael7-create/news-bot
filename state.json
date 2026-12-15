@@ -761,7 +761,8 @@
   "https://nofilmschool.com/davinci-resolve-update-21-2-2": "2026-12-15T18:01:32.642537+00:00",
   "https://nofilmschool.com/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit": "2026-12-15T18:01:32.642537+00:00",
   "https://www.diyphotography.net/7artisans-23mm-floral-bloom-lens-announced": "2026-12-15T18:01:32.642537+00:00",
-  "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens": "2026-12-15T18:01:32.642537+00:00"
+  "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens": "2026-12-15T18:01:32.642537+00:00",
+  "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00"
  },
  "posted": [
   {
@@ -1757,6 +1758,17 @@
    "url": "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long/",
    "plink": null,
    "ts": "2026-12-15T17:03:42.090671+00:00"
+  },
+  {
+   "title": "Анонсирован картридер OWC Atlas Dual Reader для CFexpress Type A и SD",
+   "text": "Компания OWC представила картридер Atlas Dual Reader для одновременной выгрузки данных с карт памяти CFexpress Type A и SD. Устройство использует интерфейс USB4 с пропускной способностью 40 Гб/с, обеспечивая скорость комбинированной передачи до 1980 МБ/с. Новинка поступила в продажу по цене 150 долларов, а первые поставки запланированы на конец 2026 года.\n\n#накопители #OWC #съемка",
+   "orig": "OWC’s New Card Reader Can Quickly Offload Both Sony Memory Card Formats Simultaneously",
+   "image": "https://petapixel.com/assets/uploads/2026/12/OWCs-New-Card-Reader-Can-Quickly-Offload-Both-Sony-Memory-Card-Formats-Simultaneously.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 257,
+   "url": "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously/",
+   "plink": null,
+   "ts": "2026-12-15T18:16:38.163038+00:00"
   }
  ],
  "fails": {},
@@ -2581,9 +2593,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "shop.progradedigital.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1797354222.0906634,
+ "last_post_ts": 1797358598.163028,
  "nav_tg": 106,
  "nav_vk": 97
 }
