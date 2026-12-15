@@ -748,31 +748,13 @@
   "https://britishcinematographer.co.uk/fujifilm-expanding-gfx-eterna-55": "2026-12-15T12:01:19.000513+00:00",
   "https://www.cined.com/fujifilm-gfx-eterna-55-plus-kit-announced-two-gf-power-zooms-and-vf-gfxc2-viewfinder-in-one-box": "2026-12-15T12:01:19.000513+00:00",
   "https://www.provideocoalition.com/lomography-reveals-new-petzval-cine-lens-in-pl-mount": "2026-12-15T12:01:19.000513+00:00",
-  "https://britishcinematographer.co.uk/emmy-ren-the-belladonna": "2026-12-15T12:01:19.000513+00:00"
+  "https://britishcinematographer.co.uk/emmy-ren-the-belladonna": "2026-12-15T12:01:19.000513+00:00",
+  "https://www.provideocoalition.com/davinci-resolve-21-2-2-update": "2026-12-15T15:01:31.876878+00:00",
+  "https://www.provideocoalition.com/insta360-toast-price-specs-battery-life": "2026-12-15T15:01:31.876878+00:00",
+  "https://www.diyphotography.net/hera-photographs-dimorphos-casting-its-shadow-on-didymos": "2026-12-15T15:01:31.876878+00:00",
+  "https://www.provideocoalition.com/appear-x-platform-frame-rate-conversion": "2026-12-15T15:01:31.876878+00:00"
  },
  "posted": [
-  {
-   "title": "Объявлены лауреаты премии British Independent Film Awards 2026",
-   "text": "В Великобритании назвали победителей премии British Independent Film Awards. Лидером по количеству наград стала драма I See Buildings Fall Like Lightning, забравшая пять призов, включая категории за лучший независимый фильм и лучшую режиссуру (Клио Барнард). За операторскую работу в картине A Long Winter был отмечен Андре Турпин.\n\n#индустрия #BIFA #кино",
-   "orig": "Winners of British Independent Film Awards 2026 revealed – I See Buildings Fall Like Lightning leads",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/buildings.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 164,
-   "url": "https://britishcinematographer.co.uk/winners-of-british-independent-film-awards-2026-revealed/",
-   "plink": null,
-   "ts": "2026-12-08T12:10:14.300701+00:00"
-  },
-  {
-   "title": "Создатели Godzilla Minus Zero рассказали о работе над VFX",
-   "text": "Режиссер Такаси Ямадзаки поделился подробностями производства фильма Godzilla Minus Zero. Команда из 41 специалиста по визуальным эффектам тесно сотрудничала с оператором Кодзо Сибасаки и художником-постановщиком Анри Дзёдзё на протяжении всей подготовки и съемок. Благодаря тесной коммуникации каждый созданный кадр вошел в финальную версию картины.\n\n#опыт #фильм #кино",
-   "orig": "O.G.s: Gnarliness, Godzillas & gatherings",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/godzilla.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 165,
-   "url": "https://britishcinematographer.co.uk/o-g-s-gnarliness-godzillas-gatherings/",
-   "plink": null,
-   "ts": "2026-12-08T13:32:56.487781+00:00"
-  },
   {
    "title": "Оператор Джексон Монтемайор о съемках документального фильма Seized",
    "text": "Оператор документального фильма Seized Джексон Монтемайор рассказал об особенностях визуального решения картины. Для съемок использовались камера Sony FX6 с переменной системой ND-фильтров, винтажные объективы Contax Zeiss и световые приборы LiteMat 8. Проект создавался на протяжении двух с половиной лет.\n\n#опыт #документалка #кино",
@@ -1793,7 +1775,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://www.litepanels.com/en/feed/": 3
+   "https://www.litepanels.com/en/feed/": 4,
+   "https://deitymic.com/feed/": 1
   },
   "gemini": 0
  },
