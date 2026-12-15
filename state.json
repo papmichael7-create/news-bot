@@ -764,7 +764,8 @@
   "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens": "2026-12-15T18:01:32.642537+00:00",
   "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00",
   "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter": "2026-12-15T18:01:32.642537+00:00",
-  "https://www.diyphotography.net/sony-33mp-stacked-sensor": "2026-12-15T18:01:32.642537+00:00"
+  "https://www.diyphotography.net/sony-33mp-stacked-sensor": "2026-12-15T18:01:32.642537+00:00",
+  "https://www.diyphotography.net/canon-ds127010-camera-registration": "2026-12-15T18:01:32.642537+00:00"
  },
  "posted": [
   {
@@ -1793,6 +1794,17 @@
    "url": "https://www.diyphotography.net/sony-33mp-stacked-sensor/",
    "plink": null,
    "ts": "2026-12-15T19:27:33.055605+00:00"
+  },
+  {
+   "title": "Canon зарегистрировала новую неанонсированную камеру под кодом DS127010",
+   "text": "Компания Canon зарегистрировала новое устройство с индексом DS127010 в базе данных министерства промышленности и информационных технологий Китая. В документации упоминается поддержка беспроводных сетей Wi-Fi на частотах 5.1GHz и 2.4GHz, а также Bluetooth. Ожидается, что официальный анонс этой модели может состояться в период с конца февраля по май 2027 года.\n\n#камеры #Canon #видео",
+   "orig": "A Mystery Canon Camera Has Appeared Ahead of a Possible 2027 Launch",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2025/12/canon-logo.jpg",
+   "source": "DIY Photography",
+   "tg_id": 260,
+   "url": "https://www.diyphotography.net/canon-ds127010-camera-registration/",
+   "plink": null,
+   "ts": "2026-12-15T20:19:29.015448+00:00"
   }
  ],
  "fails": {},
@@ -1990,7 +2002,7 @@
    ]
   },
   "bhpho.to": {
-   "n": 1,
+   "n": 2,
    "src": [
     "DIY Photography"
    ]
@@ -2637,13 +2649,13 @@
    ]
   },
   "photorumors.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "DIY Photography"
    ]
   }
  },
- "last_post_ts": 1797362853.0555935,
+ "last_post_ts": 1797365969.0154374,
  "nav_tg": 106,
  "nav_vk": 97
 }
