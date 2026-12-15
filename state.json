@@ -1772,7 +1772,9 @@
    "ts": "2026-12-15T12:43:05.531089+00:00"
   }
  ],
- "fails": {},
+ "fails": {
+  "https://www.cined.com/flying-with-batteries-2027-iata-power-banks-100-wh-18-spare-batteries": 1
+ },
  "health": {
   "feeds": {
    "https://www.litepanels.com/en/feed/": 4,
