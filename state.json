@@ -765,42 +765,13 @@
   "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00",
   "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter": "2026-12-15T18:01:32.642537+00:00",
   "https://www.diyphotography.net/sony-33mp-stacked-sensor": "2026-12-15T18:01:32.642537+00:00",
-  "https://www.diyphotography.net/canon-ds127010-camera-registration": "2026-12-15T18:01:32.642537+00:00"
+  "https://www.diyphotography.net/canon-ds127010-camera-registration": "2026-12-15T18:01:32.642537+00:00",
+  "https://www.dpreview.com/articles/nikons-snapbridge-app-tested-how-well-does-it-actually-work": "2026-12-15T21:01:59.149399+00:00",
+  "https://nofilmschool.com/heat-quote": "2026-12-15T21:01:59.149399+00:00",
+  "https://nofilmschool.com/the-rule-of-three-escalations": "2026-12-15T21:01:59.149399+00:00",
+  "https://nofilmschool.com/nikon-nikkor-z-28-400mm-f-4-8-vr-lens-2678738871": "2026-12-15T21:01:59.149399+00:00"
  },
  "posted": [
-  {
-   "title": "Кадровые перестановки в руководстве Panavision",
-   "text": "Компания Panavision объявила о назначении новых управляющих директоров для своих подразделений. Адриан Бургер возглавил операции по аренде камер и оптики в Азиатско-Тихоокеанском регионе, сменив Пола Джексона. В свою очередь, Руди Схеперс занял пост управляющего директора южноафриканского филиала компании в Кейптауне.\n\n#индустрия #Panavision #кино",
-   "orig": "Panavision appoints new managing directors for Asia Pacific and South Africa rental operations",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/panavision.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 169,
-   "url": "https://britishcinematographer.co.uk/panavision-appoints-new-managing-directors/",
-   "plink": null,
-   "ts": "2026-12-08T18:04:04.207333+00:00"
-  },
-  {
-   "title": "Объявлены лауреаты премии RTS Craft and Design Awards 2026",
-   "text": "Royal Television Society назвала победителей премии RTS Craft & Design Awards 2026 в области телевизионного ремесла и дизайна. В категории постановочной операторской работы награду получил Марк Вульф за сериал Lord of the Flies, а в категории непостановочного видео отмечена команда проекта Secrets of the Bees. Всего BBC завоевала 15 наград в различных номинациях.\n\n#индустрия #BBC #кино",
-   "orig": "Royal Television Society crowns RTS Craft & Design Awards 2026 photography winners",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/06/lord-of-the-flies-3.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 170,
-   "url": "https://britishcinematographer.co.uk/rts-craft-design-awards-2026-photography-winners/",
-   "plink": null,
-   "ts": "2026-12-08T19:31:29.134355+00:00"
-  },
-  {
-   "title": "Оператор Джонатан МакКормак о съемках триллера Games We Play",
-   "text": "Оператор Джонатан E. МакКормак рассказал об особенностях визуального языка триллера Games We Play режиссера Рэйчел Даль. Для работы в условиях низкой освещенности на локации использовалась камера Sony Venice с двойным ISO в сочетании с пересобранными объективами Olympus OM. Эволюция световой схемы фильма отражает нарастающее напряжение: картина переходит от мягкого романтического освещения к контрастной эстетике в стиле Караваджо.\n\n#опыт #фильм #кино",
-   "orig": "Using Cinematography to Capture a Person's Psychological Unraveling",
-   "image": "https://nofilmschool.com/media-library/using-cinematography-to-capture-a-person-s-psychological-unraveling.jpg?id=68825480&width=980",
-   "source": "No Film School",
-   "tg_id": 171,
-   "url": "https://nofilmschool.com/jonathan-mccormack-games-we-play",
-   "plink": null,
-   "ts": "2026-12-08T20:22:54.858878+00:00"
-  },
   {
    "title": "Aputure анонсировала всепогодный прожектор VEGA",
    "text": "Компания Aputure представила VEGA, который стал первым устройством в новой линейке театральных осветительных приборов и решений для живых мероприятий. Полноцветный эллипсоидальный прожектор оснащен световым движком BLAIR-CG с расширенным красным спектром, защитой IP65 и поддерживает широкий набор проводных и беспроводных интерфейсов управления. Новинка поступит в продажу в начале 2027 года, а ее запуск дополнен линейкой фирменных опциональных объективов VEGA Gazen с фиксированным фокусным расстоянием и зумом.\n\n#свет #Aputure #съемка",
@@ -1809,7 +1780,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W50",
