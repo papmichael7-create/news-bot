@@ -734,7 +734,8 @@
   "https://www.newsshooter.com/2026/12/14/nikon-ndv-6m8dc-dual-vision-camera": "2026-12-15T03:01:21.565369+00:00",
   "https://www.diyphotography.net/roman-telescopes-image-of-the-orion-nebula-a-deep-dive": "2026-12-15T03:01:21.565369+00:00",
   "https://www.newsshooter.com/2026/12/14/changes-to-rules-for-carrying-batteries-on-airplanes-effective-january-2027": "2026-12-15T03:01:21.565369+00:00",
-  "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings": "2026-12-15T03:01:21.565369+00:00"
+  "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings": "2026-12-15T03:01:21.565369+00:00",
+  "https://www.provideocoalition.com/kencast-lolara-ls-live-streaming": "2026-12-15T03:01:21.565369+00:00"
  },
  "posted": [
   {
@@ -1804,6 +1805,20 @@
    "url": "https://petapixel.com/2026/12/14/fujifilms-new-two-lens-gfx-eterna-kit-delivers-nearly-10000-in-savings/",
    "plink": null,
    "ts": "2026-12-15T04:29:05.573921+00:00"
+  },
+  {
+   "title": "KenCast выпустила в коммерческую продажу софт Lolara LS",
+   "text": "Компания KenCast сделала программное обеспечение Lolara LS доступным для конечных пользователей, системных интеграторов и технологических провайдеров. Софт предназначен для организации прямых трансляций в условиях ограниченных или перегруженных сетей с возможностью контроля задержки и восстановления пакетов данных. Система поддерживает мультипатовое бондирование, приоритизацию линков и интеграцию через API с существующей инфраструктурой.\n\n#трансляции #KenCast #видео",
+   "orig": "KenCast Makes Lolara LS Live-Streaming Software Commercially Available",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a27608.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 250,
+   "url": "https://www.provideocoalition.com/kencast-lolara-ls-live-streaming/",
+   "plink": [
+    "Lolara LS",
+    "https://www.kencast.com/products/lolara"
+   ],
+   "ts": "2026-12-15T05:09:32.985422+00:00"
   }
  ],
  "fails": {},
@@ -1858,7 +1873,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 28,
+   "n": 29,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2622,9 +2637,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "kencast.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1797308945.5739121,
+ "last_post_ts": 1797311372.9854128,
  "nav_tg": 106,
  "nav_vk": 97
 }
