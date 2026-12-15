@@ -763,7 +763,8 @@
   "https://www.diyphotography.net/7artisans-23mm-floral-bloom-lens-announced": "2026-12-15T18:01:32.642537+00:00",
   "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens": "2026-12-15T18:01:32.642537+00:00",
   "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00",
-  "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter": "2026-12-15T18:01:32.642537+00:00"
+  "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter": "2026-12-15T18:01:32.642537+00:00",
+  "https://www.diyphotography.net/sony-33mp-stacked-sensor": "2026-12-15T18:01:32.642537+00:00"
  },
  "posted": [
   {
@@ -1781,6 +1782,17 @@
    "url": "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter/",
    "plink": null,
    "ts": "2026-12-15T18:52:26.377821+00:00"
+  },
+  {
+   "title": "Sony разрабатывает новые сенсоры, включая 33MP полнокадровый чип",
+   "text": "Появилась информация о разработке новых сенсоров Sony, в том числе 33-мегапиксельного полнокадрового CMOS-чипа с поддержкой считывания до 120 кадров в секунду при 14-битном кодировании. Конструкция с полной стопкой должна обеспечить высокую скорость считывания, снижение эффекта роллинг-шаттера и улучшение производительности. Данные спецификации пока не получили официального подтверждения от производителя.\n\n#камеры #Sony #видео",
+   "orig": "Sony Reportedly Has a 33MP Sensor That Could Make Cameras Much Faster",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Sony-logo-scaled.png",
+   "source": "DIY Photography",
+   "tg_id": 259,
+   "url": "https://www.diyphotography.net/sony-33mp-stacked-sensor/",
+   "plink": null,
+   "ts": "2026-12-15T19:27:33.055605+00:00"
   }
  ],
  "fails": {},
@@ -2623,9 +2635,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "photorumors.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1797360746.3778064,
+ "last_post_ts": 1797362853.0555935,
  "nav_tg": 106,
  "nav_vk": 97
 }
