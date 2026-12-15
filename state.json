@@ -762,7 +762,8 @@
   "https://nofilmschool.com/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit": "2026-12-15T18:01:32.642537+00:00",
   "https://www.diyphotography.net/7artisans-23mm-floral-bloom-lens-announced": "2026-12-15T18:01:32.642537+00:00",
   "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens": "2026-12-15T18:01:32.642537+00:00",
-  "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00"
+  "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously": "2026-12-15T18:01:32.642537+00:00",
+  "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter": "2026-12-15T18:01:32.642537+00:00"
  },
  "posted": [
   {
@@ -1769,6 +1770,17 @@
    "url": "https://petapixel.com/2026/12/15/owcs-new-card-reader-can-quickly-offload-both-sony-memory-card-formats-simultaneously/",
    "plink": null,
    "ts": "2026-12-15T18:16:38.163038+00:00"
+  },
+  {
+   "title": "Mr. Ding Studio анонсировала адаптер Contax G для байонета Panasonic L",
+   "text": "Компания Mr. Ding Studio завершает тестирование электронного адаптера для установки объективов Contax G на камеры с байонетом Panasonic L. Новинка поддерживает передачу EXIF, пикинг фокуса и ограниченное подтверждение фокусировки. Устройство находится на стадии финального контроля качества после двухмесячной задержки производства.\n\n#аксессуары #Panasonic #съемка",
+   "orig": "Mr. Ding Teases Contax G to Panasonic L-Mount Adapter",
+   "image": "https://petapixel.com/assets/uploads/2026/12/mr-ding-g-to-l-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 258,
+   "url": "https://petapixel.com/2026/12/15/mr-ding-teases-contax-g-to-panasonic-l-mount-adapter/",
+   "plink": null,
+   "ts": "2026-12-15T18:52:26.377821+00:00"
   }
  ],
  "fails": {},
@@ -2599,9 +2611,21 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "asobinet.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
+  },
+  "kipon.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1797358598.163028,
+ "last_post_ts": 1797360746.3778064,
  "nav_tg": 106,
  "nav_vk": 97
 }
