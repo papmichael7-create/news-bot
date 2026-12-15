@@ -1,5 +1,20 @@
 [
  {
+  "title": "Новый мод для Panasonic Lumix S9 добавляет ProRes и 6K",
+  "text": "Для камеры Panasonic Lumix S9 выпустили неофициальную модификацию прошивки, которая добавляет внутреннюю запись в Apple ProRes 422 HQ, а также режимы 6K CinemaScope и Open Gate с частотой до 100 кадров в секунду. Проект распространяется с открытым исходным кодом на GitHub и работает за счет изменения данных в оперативной памяти устройства. Изменения носят экспериментальный характер и могут влиять на стабильность работы камеры.\n\n#ПО #Panasonic #видео",
+  "orig": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
+  "source": "Y.M.Cinema Magazine",
+  "ts": "2026-12-15T10:50:42.263520+00:00",
+  "image": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
+  "url": "https://ymcinema.com/2026/12/15/panasonic-lumix-s9-firmware-hack-prores/",
+  "plink": [
+   "GitHub",
+   "https://github.com/wlxz-v/lumix-s9-mod"
+  ],
+  "tg_id": 254,
+  "slug": "2026-12-15-novyy-mod-dlya-panasonic-lumix-s9-dobavlyaet-prores-i-6k-24589"
+ },
+ {
   "title": "Blackmagic Design выпустила обновление DaVinci Resolve 21.2.2",
   "text": "Компания Blackmagic Design выпустила обновление DaVinci Resolve 21.2.2, добавившее поддержку Blackmagic RAW 6.1 SDK и управление отдельными камерами Nikon. Также в новом релизе реализована поддержка декодирования и кодирования упакованных DCDM-файлов и улучшен API скриптинга.\n\n#ПО #Blackmagic #видео",
   "orig": "Blackmagic Design DaVinci Resolve 21.2.2",
