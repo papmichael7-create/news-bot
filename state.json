@@ -782,45 +782,14 @@
   "https://www.diyphotography.net/askar-introduces-uf300-a-300mm-f-1-6-reflector-for-deep-sky-imaging": "2026-12-16T03:01:49.781783+00:00",
   "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios": "2026-12-16T03:01:49.781783+00:00",
   "https://nofilmschool.com/you-can-see-everything-cinematography": "2026-12-16T03:01:49.781783+00:00",
-  "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking": "2026-12-16T03:01:49.781783+00:00"
+  "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking": "2026-12-16T03:01:49.781783+00:00",
+  "https://www.venuslens.net/lens-coatings-explained": "2026-12-16T06:02:04.977033+00:00",
+  "https://www.venuslens.net/how-to-check-lens-decentering": "2026-12-16T06:02:04.977033+00:00",
+  "https://www.venuslens.net/manual-focus-wildlife-photography": "2026-12-16T06:02:04.977033+00:00",
+  "https://www.venuslens.net/focus-shift-photography": "2026-12-16T06:02:04.977033+00:00",
+  "https://www.venuslens.net/pcb-macro-photography": "2026-12-16T06:02:04.977033+00:00"
  },
  "posted": [
-  {
-   "title": "Представлен складной бесшумный зарядный блок SHAPE V-Mount Silent Foldable Pyramidal Charger",
-   "text": "Компания SHAPE выпустила компактное зарядное устройство для аккумуляторов V-Mount на базе GaN-технологии с пассивным охлаждением. Модель оснащена входом USB-C PD мощностью 100W и способна заряжать две батареи ёмкостью 99Wh примерно за 2,5 часа. Новинка весит 780 граммов, имеет складную конструкцию и уже поступила в продажу по цене 306,90 долларов.\n\n#аккумуляторы #SHAPE #съемка",
-   "orig": "SHAPE V-Mount Silent Foldable Pyramidal Charger",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_144fcd28.jpg",
-   "source": "Newsshooter",
-   "tg_id": 180,
-   "url": "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger/",
-   "plink": null,
-   "ts": "2026-12-09T03:24:11.002838+00:00"
-  },
-  {
-   "title": "Состоялся бета-релиз программного обеспечения ModStream",
-   "text": "Приложение ModStream превращает веб-камеру в инструмент для создания трехмерного видеоконтента в виртуальной студии на базе Unreal Engine. Программа поддерживает кинематографические движения камеры, импорт мультимедиа и работу на macOS и Windows без использования облачного рендеринга. Стоимость полной бета-версии составляет 199 долларов США при единовременной покупке, а выход версии 1.0 запланирован на 19 января 2027 года.\n\n#ПО #ModStream #видео",
-   "orig": "ModStream Spatial Webcam",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-11.57.16.jpeg",
-   "source": "Newsshooter",
-   "tg_id": 181,
-   "url": "https://www.newsshooter.com/2026/12/08/modstream-spatial-webcam/",
-   "plink": [
-    "ModStream",
-    "https://modstream.io/"
-   ],
-   "ts": "2026-12-09T04:25:11.811981+00:00"
-  },
-  {
-   "title": "Анонсирован портативный хаб OWC USB4 Portable Dock",
-   "text": "Компания OWC представила компактный хаб OWC USB4 Portable Dock с поддержкой подключения двух мониторов до 4K120 и сквозной зарядки до 75 Вт. Устройство оснащено двумя портами HDMI 2.1, разъемом 2.5Gb Ethernet и четырьмя портами USB со скоростью до 10 Гбит/с. Новинка уже поступила в продажу по цене 109.99 долларов США.\n\n#аксессуары #OWC #видео",
-   "orig": "OWC USB4 Portable Dock",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-9.40.10.jpeg",
-   "source": "Newsshooter",
-   "tg_id": 182,
-   "url": "https://www.newsshooter.com/2026/12/08/owc-usb4-portable-dock/",
-   "plink": null,
-   "ts": "2026-12-09T05:20:01.633426+00:00"
-  },
   {
    "title": "Вышло обновление Blackmagic Video Assist 3.24",
    "text": "Компания Blackmagic Design выпустила обновление Blackmagic Video Assist 3.24 для своей линейки мониторов-рекордеров. Свежий релиз доступен в официальном центре поддержки производителя. Новая версия ПО направлена на улучшение стабильности работы устройств.\n\n#ПО #Blackmagic #видео",
