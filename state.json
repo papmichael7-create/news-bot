@@ -790,23 +790,12 @@
   "https://www.venuslens.net/pcb-macro-photography": "2026-12-16T06:02:04.977033+00:00",
   "https://www.venuslens.net/cine-lens-metadata": "2026-12-16T06:02:04.977033+00:00",
   "https://www.blackmagicdesign.com/products/blackmagiccamera": "2026-12-16T09:01:21.647364+00:00",
-  "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages": "2026-12-16T09:01:21.647364+00:00"
+  "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages": "2026-12-16T09:01:21.647364+00:00",
+  "https://www.cined.com/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p": "2026-12-16T12:01:26.171831+00:00",
+  "https://www.provideocoalition.com/review-supercharged-pwa-for-rolling-weeks-proton-calendar-extension-goes-beyond-my-requests-to-the-developer": "2026-12-16T12:01:26.171831+00:00",
+  "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos": "2026-12-16T12:01:26.171831+00:00"
  },
  "posted": [
-  {
-   "title": "Анонс таймкод-конвертера и аудиоинтерфейса KLOX One",
-   "text": "Компания Phazed Logic анонсировала устройство KLOX One, совмещающее функции таймкод-конвертера и аудиоинтерфейса 4x4 USB для живых выступлений. Прибор обеспечивает два источника таймкода с автоматическим переключением и поддерживает одновременный вывод пяти форматов через один кабель USB-C.\n\n#звук #PhazedLogic",
-   "orig": "PHAZED LOGIC KLOX One– timecode converter & 4×4 USB audio interface",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_1ab1ffa2.jpg",
-   "source": "Newsshooter",
-   "tg_id": 185,
-   "url": "https://www.newsshooter.com/2026/12/09/phazed-logic-klox-one-timecode-converter-4x4-usb-audio-interface/",
-   "plink": [
-    "KLOX One",
-    "https://www.phazedlogik.com/"
-   ],
-   "ts": "2026-12-09T09:51:42.548905+00:00"
-  },
   {
    "title": "Blackmagic Design выпустила Blackmagic RAW Player 6.1 SDK",
    "text": "Компания Blackmagic Design выпустила Blackmagic RAW Player 6.1 SDK с поддержкой клипов Blackmagic RAW для камер Sony FX6 и Panasonic SHX1. Обновление также добавляет совместимость с Apple Media Extensions. Новая версия доступна для скачивания на сайте разработчика.\n\n#ПО #Blackmagic #видео",
