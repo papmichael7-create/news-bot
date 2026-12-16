@@ -797,7 +797,8 @@
   "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50": "2026-12-16T12:01:26.171831+00:00",
   "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6": "2026-12-16T12:01:26.171831+00:00",
   "https://britishcinematographer.co.uk/aimici-production-guild-uk-bafta-ai-disclosure": "2026-12-16T12:01:26.171831+00:00",
-  "https://britishcinematographer.co.uk/2027-oscars-shortlist-for-cinematography": "2026-12-16T12:01:26.171831+00:00"
+  "https://britishcinematographer.co.uk/2027-oscars-shortlist-for-cinematography": "2026-12-16T12:01:26.171831+00:00",
+  "https://britishcinematographer.co.uk/ewa-puszczynska-2027-eurimages-international-co-production-award": "2026-12-16T12:01:26.171831+00:00"
  },
  "posted": [
   {
@@ -1726,6 +1727,17 @@
    "url": "https://britishcinematographer.co.uk/aimici-production-guild-uk-bafta-ai-disclosure/",
    "plink": null,
    "ts": "2026-12-16T13:07:20.943534+00:00"
+  },
+  {
+   "title": "Продюсер Эва Пущинская получит награду Eurimages в 2027 году",
+   "text": "Продюсер Эва Пущинская удостоена международной награды Eurimages International Co-Production Award за вклад в развитие копродукции и поддержку новых продюсеров. Вручение премии состоится на 39-й церемонии вручения Европейской кинопремии в Афинах 16 января 2027 года. Среди ее известных проектов такие картины, как Ida, Cold War и The Zone of Interest.\n\n#индустрия #Eurimages #кино",
+   "orig": "Ewa Puszczyńska to receive 2027 Eurimages International Co-Production Award",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/efa.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 269,
+   "url": "https://britishcinematographer.co.uk/ewa-puszczynska-2027-eurimages-international-co-production-award/",
+   "plink": null,
+   "ts": "2026-12-16T13:57:01.857465+00:00"
   }
  ],
  "fails": {},
@@ -2634,7 +2646,7 @@
    ]
   }
  },
- "last_post_ts": 1797426440.9435265,
+ "last_post_ts": 1797429421.857458,
  "nav_tg": 106,
  "nav_vk": 97
 }
