@@ -795,7 +795,8 @@
   "https://www.provideocoalition.com/review-supercharged-pwa-for-rolling-weeks-proton-calendar-extension-goes-beyond-my-requests-to-the-developer": "2026-12-16T12:01:26.171831+00:00",
   "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos": "2026-12-16T12:01:26.171831+00:00",
   "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50": "2026-12-16T12:01:26.171831+00:00",
-  "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6": "2026-12-16T12:01:26.171831+00:00"
+  "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6": "2026-12-16T12:01:26.171831+00:00",
+  "https://britishcinematographer.co.uk/aimici-production-guild-uk-bafta-ai-disclosure": "2026-12-16T12:01:26.171831+00:00"
  },
  "posted": [
   {
@@ -1713,6 +1714,17 @@
    "url": "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
    "plink": null,
    "ts": "2026-12-16T12:44:36.208602+00:00"
+  },
+  {
+   "title": "AIMICI, Production Guild UK и BAFTA создадут стандарт раскрытия данных об ИИ",
+   "text": "Организация AIMICI запускает проект по разработке первого в Великобритании стандарта и системы раскрытия информации об использовании искусственного интеллекта в кино и телепроизводстве. Инициатива реализуется при поддержке Innovate UK в партнерстве с Production Guild UK, BAFTA и BAFTA Albert. Новый стандарт должен упорядочить учет применения ИИ на всех этапах от превизуализации до постпродакшна.\n\n#индустрия #AIMICI #кино",
+   "orig": "AIMICI, Production Guild UK and BAFTA to create “first industry-led responsible AI disclosure approach” for screen",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/AIMICI.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 268,
+   "url": "https://britishcinematographer.co.uk/aimici-production-guild-uk-bafta-ai-disclosure/",
+   "plink": null,
+   "ts": "2026-12-16T13:07:20.943534+00:00"
   }
  ],
  "fails": {},
@@ -2621,7 +2633,7 @@
    ]
   }
  },
- "last_post_ts": 1797425076.2085931,
+ "last_post_ts": 1797426440.9435265,
  "nav_tg": 106,
  "nav_vk": 97
 }
