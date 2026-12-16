@@ -1756,7 +1756,8 @@
   }
  ],
  "fails": {
-  "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": 1
+  "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": 1,
+  "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen": 1
  },
  "health": {
   "feeds": {},
