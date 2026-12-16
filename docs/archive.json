@@ -1,5 +1,20 @@
 [
  {
+  "title": "Lomography анонсировала объектив Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
+  "text": "Компания Lomography представила кинообъектив Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens с кольцом регулировки интенсивности закрученного боке на семь уровней. Новинка разработана для профессиональных кинокамер с креплением PL и пленочных 35-мм кинокамер, имеет максимальную светосилу T1.7 и покрывает круг изображения 44.5 мм. Оптическая конструкция включает фокус-связанную технологию управления боке, предотвращающую смещение фокуса при изменении эффекта. Начало поставок запланировано на февраль 2027 года, цена не указана.\n\n#оптика #Lomography #кино",
+  "orig": "Lomography’s New Cine Lens Lets You Dial Up the Swirly Bokeh",
+  "source": "DIY Photography",
+  "ts": "2026-12-16T20:13:22.763494+00:00",
+  "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/640x427x2.jpg",
+  "url": "https://www.diyphotography.net/lomography-petzval-35mm-cine-lens/",
+  "plink": [
+   "Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
+   "http://shop.lomography.com/eu/joseph-petzval-cine-lens-pl-mount-35-mm?srsltid=AY6E960nZ1pN-1PNGiW8yYCJOZaPFXnaLzCMGTcPf6PCK2RWLQZN8q_u"
+  ],
+  "tg_id": 274,
+  "slug": "2026-12-16-lomography-anonsirovala-obektiv-joseph-petzval-35-t-1-7-bokeh-control-8bd0a"
+ },
+ {
   "title": "Уязвимость в Sony a7 IV позволяет извлекать ключи аутентификации C2PA",
   "text": "Исследователь безопасности обнаружил уязвимость в камере Sony a7 IV, позволяющую извлечь ключи подписи C2PA за считанные секунды с помощью физического доступа к устройству. Поскольку уязвимость затрагивает встроенную память и ROM, ее нельзя устранить обычным обновлением прошивки.\n\n#ПО #Sony #съемка",
   "orig": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",

@@ -819,7 +819,8 @@
   "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more": "2026-12-16T18:01:31.615858+00:00",
   "https://www.diyphotography.net/adobe-turn-off-all-generative-ai-in-photoshop-and-lightroom": "2026-12-16T18:01:31.615858+00:00",
   "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": "2026-12-16T18:01:31.615858+00:00",
-  "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen": "2026-12-16T18:01:31.615858+00:00"
+  "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen": "2026-12-16T18:01:31.615858+00:00",
+  "https://www.diyphotography.net/lomography-petzval-35mm-cine-lens": "2026-12-16T18:01:31.615858+00:00"
  },
  "posted": [
   {
@@ -1742,6 +1743,20 @@
    "url": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
    "plink": null,
    "ts": "2026-12-16T19:32:38.207891+00:00"
+  },
+  {
+   "title": "Lomography анонсировала объектив Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
+   "text": "Компания Lomography представила кинообъектив Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens с кольцом регулировки интенсивности закрученного боке на семь уровней. Новинка разработана для профессиональных кинокамер с креплением PL и пленочных 35-мм кинокамер, имеет максимальную светосилу T1.7 и покрывает круг изображения 44.5 мм. Оптическая конструкция включает фокус-связанную технологию управления боке, предотвращающую смещение фокуса при изменении эффекта. Начало поставок запланировано на февраль 2027 года, цена не указана.\n\n#оптика #Lomography #кино",
+   "orig": "Lomography’s New Cine Lens Lets You Dial Up the Swirly Bokeh",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/640x427x2.jpg",
+   "source": "DIY Photography",
+   "tg_id": 274,
+   "url": "https://www.diyphotography.net/lomography-petzval-35mm-cine-lens/",
+   "plink": [
+    "Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens",
+    "http://shop.lomography.com/eu/joseph-petzval-cine-lens-pl-mount-35-mm?srsltid=AY6E960nZ1pN-1PNGiW8yYCJOZaPFXnaLzCMGTcPf6PCK2RWLQZN8q_u"
+   ],
+   "ts": "2026-12-16T20:13:22.763494+00:00"
   }
  ],
  "fails": {},
@@ -2059,7 +2074,7 @@
    ]
   },
   "shop.lomography.com": {
-   "n": 3,
+   "n": 4,
    "src": [
     "DIY Photography",
     "Equipment | PetaPixel"
@@ -2723,7 +2738,7 @@
    ]
   }
  },
- "last_post_ts": 1797449558.2078803,
+ "last_post_ts": 1797452002.7634838,
  "nav_tg": 106,
  "nav_vk": 97
 }
