@@ -780,7 +780,8 @@
   "https://www.newsshooter.com/2026/12/15/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards": "2026-12-16T03:01:49.781783+00:00",
   "https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips": "2026-12-16T03:01:49.781783+00:00",
   "https://www.diyphotography.net/askar-introduces-uf300-a-300mm-f-1-6-reflector-for-deep-sky-imaging": "2026-12-16T03:01:49.781783+00:00",
-  "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios": "2026-12-16T03:01:49.781783+00:00"
+  "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios": "2026-12-16T03:01:49.781783+00:00",
+  "https://nofilmschool.com/you-can-see-everything-cinematography": "2026-12-16T03:01:49.781783+00:00"
  },
  "posted": [
   {
@@ -1704,6 +1705,17 @@
    "url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
    "plink": null,
    "ts": "2026-12-16T04:16:25.899529+00:00"
+  },
+  {
+   "title": "Особенности съемки документального фильма You Can See Everything",
+   "text": "Создатели документального фильма You Can See Everything отказались от анаморфотных объективов уже на первый день съемок из-за динамики происходящего. Съемочная группа перешла на три камеры на штативах в формате 4:3, чтобы оперативно фиксировать реакции героев в реальном времени. Два оператора использовали зум-объективы диапазона 25-250mm, а третья камера оставалась на общих планах дома. Для освещения сцен задействовались доступные источники света.\n\n#опыт #документалка #кино",
+   "orig": "'You Can See Everything' Ditched Cinema Lenses to Catch... Everything",
+   "image": "https://nofilmschool.com/media-library/close-up-of-a-dark-haired-man-smiling-softly-at-a-woman-in-the-foreground.jpg?id=68935183&width=980",
+   "source": "No Film School",
+   "tg_id": 262,
+   "url": "https://nofilmschool.com/you-can-see-everything-cinematography",
+   "plink": null,
+   "ts": "2026-12-16T04:43:06.339752+00:00"
   }
  ],
  "fails": {},
@@ -1746,9 +1758,10 @@
    ]
   },
   "variety.com": {
-   "n": 1,
+   "n": 4,
    "src": [
-    "CineD"
+    "CineD",
+    "No Film School"
    ]
   },
   "mzed.com": {
@@ -1998,16 +2011,18 @@
    ]
   },
   "theasc.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "CineD",
-    "British Cinematographer"
+    "British Cinematographer",
+    "No Film School"
    ]
   },
   "keslowcamera.com": {
-   "n": 1,
+   "n": 2,
    "src": [
-    "CineD"
+    "CineD",
+    "No Film School"
    ]
   },
   "arri.com": {
@@ -2079,9 +2094,10 @@
    ]
   },
   "indiewire.com": {
-   "n": 3,
+   "n": 4,
    "src": [
-    "CineD"
+    "CineD",
+    "No Film School"
    ]
   },
   "panavision.com": {
@@ -2552,9 +2568,21 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "cined.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "fdtimes.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1797394585.8995192,
+ "last_post_ts": 1797396186.3397427,
  "nav_tg": 106,
  "nav_vk": 97
 }
