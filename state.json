@@ -798,7 +798,8 @@
   "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6": "2026-12-16T12:01:26.171831+00:00",
   "https://britishcinematographer.co.uk/aimici-production-guild-uk-bafta-ai-disclosure": "2026-12-16T12:01:26.171831+00:00",
   "https://britishcinematographer.co.uk/2027-oscars-shortlist-for-cinematography": "2026-12-16T12:01:26.171831+00:00",
-  "https://britishcinematographer.co.uk/ewa-puszczynska-2027-eurimages-international-co-production-award": "2026-12-16T12:01:26.171831+00:00"
+  "https://britishcinematographer.co.uk/ewa-puszczynska-2027-eurimages-international-co-production-award": "2026-12-16T12:01:26.171831+00:00",
+  "https://ymcinema.com/2026/12/16/the-odyssey-puppy-scene-nolan-universal": "2026-12-16T12:01:26.171831+00:00"
  },
  "posted": [
   {
@@ -1738,6 +1739,17 @@
    "url": "https://britishcinematographer.co.uk/ewa-puszczynska-2027-eurimages-international-co-production-award/",
    "plink": null,
    "ts": "2026-12-16T13:57:01.857465+00:00"
+  },
+  {
+   "title": "Спорные кадры с животными на съемках фильма The Odyssey",
+   "text": "Актер Джон Легуизамо опроверг свои ранние заявления о том, что на съемках фильма The Odyssey режиссера Кристофера Нолана с обрыва сбрасывали реальных щенков. Позднее он уточнил, что в сценах сбрасывания использовались пластиковые муляжи и компьютерная графика, а живые животные привлекались только для крупных планов. Представители студии Universal Pictures и сам режиссер пока не дали официальных комментариев по поводу методов съемки этого эпизода.\n\n#индустрия #Universal #кино",
+   "orig": "Were Real Puppies Thrown Off a Cliff in The Odyssey? Nolan and Universal Owe the Public an Answer",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Were-Real-Puppies-Thrown-Off-a-Cliff-in-The-Odyssey-Nolan-and-Universal-Owe-the-Public-an-Answer.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 270,
+   "url": "https://ymcinema.com/2026/12/16/the-odyssey-puppy-scene-nolan-universal/",
+   "plink": null,
+   "ts": "2026-12-16T14:23:27.789373+00:00"
   }
  ],
  "fails": {},
@@ -2644,9 +2656,63 @@
    "src": [
     "CineD"
    ]
+  },
+  "dailymotion.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "afp.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "au.variety.com": {
+   "n": 2,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "people.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "nme.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "ew.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "latimes.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "cinemablend.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
+  },
+  "americanhumane.org": {
+   "n": 3,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
   }
  },
- "last_post_ts": 1797429421.857458,
+ "last_post_ts": 1797431007.7893662,
  "nav_tg": 106,
  "nav_vk": 97
 }
