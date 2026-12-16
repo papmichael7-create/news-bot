@@ -817,7 +817,8 @@
   "https://nofilmschool.com/blackmagic-camera-for-ios-update-3-6": "2026-12-16T18:01:31.615858+00:00",
   "https://nofilmschool.com/adobe-generative-ai-choice": "2026-12-16T18:01:31.615858+00:00",
   "https://petapixel.com/2026/12/16/godoxs-compact-49-thermal-printer-prints-stickers-labels-and-more": "2026-12-16T18:01:31.615858+00:00",
-  "https://www.diyphotography.net/adobe-turn-off-all-generative-ai-in-photoshop-and-lightroom": "2026-12-16T18:01:31.615858+00:00"
+  "https://www.diyphotography.net/adobe-turn-off-all-generative-ai-in-photoshop-and-lightroom": "2026-12-16T18:01:31.615858+00:00",
+  "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": "2026-12-16T18:01:31.615858+00:00"
  },
  "posted": [
   {
@@ -1718,10 +1719,20 @@
    "url": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
    "plink": null,
    "ts": "2026-12-16T15:56:53.791330+00:00"
+  },
+  {
+   "title": "Обзор портативной колесной платформы Cartoni HyperRoll",
+   "text": "Компания Cartoni представила компактную колесную платформу HyperRoll для плавных динамичных кадров, которая крепится к клетке камеры через рельсы NATO. Конструкция включает три независимо регулируемые колеса с герметичными подшипниками и поддерживает десять различных конфигураций съемки. Устройство уже поступило в продажу по цене 554,44 евро без учета налогов.\n\n#грип #Cartoni #съемка",
+   "orig": "Cartoni HyperRoll Review – A Compact & Versatile Wheeled Camera Platform",
+   "image": "https://www.cined.com/content/uploads/2026/07/Cartoni-hyperroll-featured3-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 272,
+   "url": "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform/",
+   "plink": null,
+   "ts": "2026-12-16T18:27:33.047349+00:00"
   }
  ],
  "fails": {
-  "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": 1,
   "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen": 1
  },
  "health": {
@@ -1800,7 +1811,7 @@
    ]
   },
   "cvp.com": {
-   "n": 8,
+   "n": 9,
    "src": [
     "CineD"
    ]
@@ -2681,9 +2692,15 @@
    "src": [
     "Y.M.Cinema Magazine"
    ]
+  },
+  "hyperroll.cartoni.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797436613.7913218,
+ "last_post_ts": 1797445653.0473392,
  "nav_tg": 106,
  "nav_vk": 97
 }
