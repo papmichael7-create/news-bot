@@ -781,7 +781,8 @@
   "https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips": "2026-12-16T03:01:49.781783+00:00",
   "https://www.diyphotography.net/askar-introduces-uf300-a-300mm-f-1-6-reflector-for-deep-sky-imaging": "2026-12-16T03:01:49.781783+00:00",
   "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios": "2026-12-16T03:01:49.781783+00:00",
-  "https://nofilmschool.com/you-can-see-everything-cinematography": "2026-12-16T03:01:49.781783+00:00"
+  "https://nofilmschool.com/you-can-see-everything-cinematography": "2026-12-16T03:01:49.781783+00:00",
+  "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking": "2026-12-16T03:01:49.781783+00:00"
  },
  "posted": [
   {
@@ -1716,6 +1717,17 @@
    "url": "https://nofilmschool.com/you-can-see-everything-cinematography",
    "plink": null,
    "ts": "2026-12-16T04:43:06.339752+00:00"
+  },
+  {
+   "title": "Предупреждение FUJIFILM об использовании модифицированных прошивок",
+   "text": "Компания FUJIFILM выпустила официальное предупреждение об использовании неофициальных прошивок и сторонних инструментов для изменения функций цифровых камер. Производитель заявляет, что подобные модификации могут привести к сбоям в работе оборудования, потере данных и аннулированию гарантии на устройство. Ранее на рынке также появлялись неофициальные решения для расширения возможностей других популярных систем, включая программные дополнения для Canon EOS 5D Mark II.\n\n#ПО #Fujifilm #видео",
+   "orig": "FUJIFILM Issues Warning About Modified Firmware & my thoughts on camera hacking",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_b7335ab8.jpg",
+   "source": "Newsshooter",
+   "tg_id": 263,
+   "url": "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking/",
+   "plink": null,
+   "ts": "2026-12-16T05:14:42.751733+00:00"
   }
  ],
  "fails": {},
@@ -2580,9 +2592,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "track2.co.uk": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797396186.3397427,
+ "last_post_ts": 1797398082.7517242,
  "nav_tg": 106,
  "nav_vk": 97
 }
