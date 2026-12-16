@@ -779,7 +779,8 @@
   "https://www.dpreview.com/news/davinci-resolve-is-now-an-even-more-powerful-photo-tool-for-nikon-shooters": "2026-12-16T03:01:49.781783+00:00",
   "https://www.newsshooter.com/2026/12/15/owc-atlas-dual-reader-for-cfexpress-type-a-sd-cards": "2026-12-16T03:01:49.781783+00:00",
   "https://www.newsshooter.com/2026/12/15/save-505-80-usd-on-the-shape-compact-revolt-shoulder-baseplate-kit-with-follow-focus-matte-box-handgrips": "2026-12-16T03:01:49.781783+00:00",
-  "https://www.diyphotography.net/askar-introduces-uf300-a-300mm-f-1-6-reflector-for-deep-sky-imaging": "2026-12-16T03:01:49.781783+00:00"
+  "https://www.diyphotography.net/askar-introduces-uf300-a-300mm-f-1-6-reflector-for-deep-sky-imaging": "2026-12-16T03:01:49.781783+00:00",
+  "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios": "2026-12-16T03:01:49.781783+00:00"
  },
  "posted": [
   {
@@ -1692,6 +1693,17 @@
    "url": "https://www.diyphotography.net/canon-ds127010-camera-registration/",
    "plink": null,
    "ts": "2026-12-15T20:19:29.015448+00:00"
+  },
+  {
+   "title": "Вышло обновление Blackmagic Camera 3.6 для iOS",
+   "text": "Компания Blackmagic Design выпустила обновление Blackmagic Camera 3.6 для iOS. Новая версия добавляет поддержку Blackmagic Ambisonic Microphone, запись пространственного аудио со встроенного микрофона iPhone и прямые трансляции на такие платформы, как Facebook и Instagram. Также в приложение вошли поиск по настройкам камеры, поддержка метаданных кинематографических клипов iPhone 18 Pro и раздельный ползунок управления глубиной резкости для Cinematic Video.\n\n#ПО #Blackmagic #видео",
+   "orig": "Blackmagic Camera 3.6 for iOS",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_7785de70.jpg",
+   "source": "Newsshooter",
+   "tg_id": 261,
+   "url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
+   "plink": null,
+   "ts": "2026-12-16T04:16:25.899529+00:00"
   }
  ],
  "fails": {},
@@ -2542,7 +2554,7 @@
    ]
   }
  },
- "last_post_ts": 1797365969.0154374,
+ "last_post_ts": 1797394585.8995192,
  "nav_tg": 106,
  "nav_vk": 97
 }
