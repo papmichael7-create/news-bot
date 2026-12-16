@@ -1,5 +1,17 @@
 [
  {
+  "title": "Уязвимость в Sony a7 IV позволяет извлекать ключи аутентификации C2PA",
+  "text": "Исследователь безопасности обнаружил уязвимость в камере Sony a7 IV, позволяющую извлечь ключи подписи C2PA за считанные секунды с помощью физического доступа к устройству. Поскольку уязвимость затрагивает встроенную память и ROM, ее нельзя устранить обычным обновлением прошивки.\n\n#ПО #Sony #съемка",
+  "orig": "Sony a7 IV Has a Security Flaw That Could Allow Camera Authentication Keys to Be Stolen",
+  "source": "Equipment | PetaPixel",
+  "ts": "2026-12-16T19:32:38.207891+00:00",
+  "image": "https://petapixel.com/assets/uploads/2026/12/Sony-a7-iv.jpg",
+  "url": "https://petapixel.com/2026/12/16/sony-a7-iv-has-a-security-flaw-that-could-allow-camera-authentication-keys-to-be-stolen/",
+  "plink": null,
+  "tg_id": 273,
+  "slug": "2026-12-16-uyazvimost-v-sony-a7-iv-pozvolyaet-izvlekat-klyuchi-autentifikatsii-c2-20f5b"
+ },
+ {
   "title": "Обзор портативной колесной платформы Cartoni HyperRoll",
   "text": "Компания Cartoni представила компактную колесную платформу HyperRoll для плавных динамичных кадров, которая крепится к клетке камеры через рельсы NATO. Конструкция включает три независимо регулируемые колеса с герметичными подшипниками и поддерживает десять различных конфигураций съемки. Устройство уже поступило в продажу по цене 554,44 евро без учета налогов.\n\n#грип #Cartoni #съемка",
   "orig": "Cartoni HyperRoll Review – A Compact & Versatile Wheeled Camera Platform",
