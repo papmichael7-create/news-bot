@@ -787,7 +787,8 @@
   "https://www.venuslens.net/how-to-check-lens-decentering": "2026-12-16T06:02:04.977033+00:00",
   "https://www.venuslens.net/manual-focus-wildlife-photography": "2026-12-16T06:02:04.977033+00:00",
   "https://www.venuslens.net/focus-shift-photography": "2026-12-16T06:02:04.977033+00:00",
-  "https://www.venuslens.net/pcb-macro-photography": "2026-12-16T06:02:04.977033+00:00"
+  "https://www.venuslens.net/pcb-macro-photography": "2026-12-16T06:02:04.977033+00:00",
+  "https://www.venuslens.net/cine-lens-metadata": "2026-12-16T06:02:04.977033+00:00"
  },
  "posted": [
   {
@@ -1697,6 +1698,17 @@
    "url": "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking/",
    "plink": null,
    "ts": "2026-12-16T05:14:42.751733+00:00"
+  },
+  {
+   "title": "Гид по метаданным кинообъективов от фиксации на сэте до VFX",
+   "text": "Компания LAOWA Camera Lenses опубликовала подробный разбор того, как передаются и используются метаданные кинообъективов в современных и ручных съемочных процессах. В материале описаны протоколы Cooke /i и ARRI LDS, влияние данных о фокусном расстоянии и T-stop на монтаж и визуальные эффекты, а также альтернативные способы сбора информации с мануальной оптикой.\n\n#индустрия #LAOWA #кино",
+   "orig": "Cine Lens Metadata Explained: Focus Distance, T-Stops, and VFX Data",
+   "image": null,
+   "source": "LAOWA Camera Lenses",
+   "tg_id": 264,
+   "url": "https://www.venuslens.net/cine-lens-metadata/",
+   "plink": null,
+   "ts": "2026-12-16T06:31:39.152040+00:00"
   }
  ],
  "fails": {},
@@ -2569,7 +2581,7 @@
    ]
   }
  },
- "last_post_ts": 1797398082.7517242,
+ "last_post_ts": 1797402699.1520286,
  "nav_tg": 106,
  "nav_vk": 97
 }
