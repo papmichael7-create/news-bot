@@ -1,5 +1,20 @@
 [
  {
+  "title": "Вышел релиз Kling 4.5 Preview с генерацией видео до 45 секунд",
+  "text": "Компания Kling AI выпустила предварительную версию модели Kling 4.5 Preview, позволяющую создавать видеоролики со звуком длиной до 45 секунд за один проход. Обновление также включает бюджетный режим 480p Draft Mode для предварительной оценки идей, поддержку промптов до 16 000 токенов и диалоги на 18 новых языках. Новая версия уже доступна платным подписчикам сервиса.\n\n#ПО #Kling #видео",
+  "orig": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
+  "source": "CineD",
+  "ts": "2026-12-16T09:54:47.338037+00:00",
+  "image": "https://www.cined.com/content/uploads/2026/12/kling-4-5-preview-featured-dominoes-kling-300x169.jpg",
+  "url": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/",
+  "plink": [
+   "Kling 4.5 Preview",
+   "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+  ],
+  "tg_id": 265,
+  "slug": "2026-12-16-vyshel-reliz-kling-4-5-preview-s-generatsiey-video-do-45-sekund-30563"
+ },
+ {
   "title": "Гид по метаданным кинообъективов от фиксации на сэте до VFX",
   "text": "Компания LAOWA Camera Lenses опубликовала подробный разбор того, как передаются и используются метаданные кинообъективов в современных и ручных съемочных процессах. В материале описаны протоколы Cooke /i и ARRI LDS, влияние данных о фокусном расстоянии и T-stop на монтаж и визуальные эффекты, а также альтернативные способы сбора информации с мануальной оптикой.\n\n#индустрия #LAOWA #кино",
   "orig": "Cine Lens Metadata Explained: Focus Distance, T-Stops, and VFX Data",

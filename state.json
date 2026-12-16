@@ -789,7 +789,8 @@
   "https://www.venuslens.net/focus-shift-photography": "2026-12-16T06:02:04.977033+00:00",
   "https://www.venuslens.net/pcb-macro-photography": "2026-12-16T06:02:04.977033+00:00",
   "https://www.venuslens.net/cine-lens-metadata": "2026-12-16T06:02:04.977033+00:00",
-  "https://www.blackmagicdesign.com/products/blackmagiccamera": "2026-12-16T09:01:21.647364+00:00"
+  "https://www.blackmagicdesign.com/products/blackmagiccamera": "2026-12-16T09:01:21.647364+00:00",
+  "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages": "2026-12-16T09:01:21.647364+00:00"
  },
  "posted": [
   {
@@ -1685,6 +1686,20 @@
    "url": "https://www.venuslens.net/cine-lens-metadata/",
    "plink": null,
    "ts": "2026-12-16T06:31:39.152040+00:00"
+  },
+  {
+   "title": "Вышел релиз Kling 4.5 Preview с генерацией видео до 45 секунд",
+   "text": "Компания Kling AI выпустила предварительную версию модели Kling 4.5 Preview, позволяющую создавать видеоролики со звуком длиной до 45 секунд за один проход. Обновление также включает бюджетный режим 480p Draft Mode для предварительной оценки идей, поддержку промптов до 16 000 токенов и диалоги на 18 новых языках. Новая версия уже доступна платным подписчикам сервиса.\n\n#ПО #Kling #видео",
+   "orig": "Kling 4.5 Preview Released – 45-Second Generations, 480p Draft Mode, and 18 New Dialogue Languages",
+   "image": "https://www.cined.com/content/uploads/2026/12/kling-4-5-preview-featured-dominoes-kling-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 265,
+   "url": "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/",
+   "plink": [
+    "Kling 4.5 Preview",
+    "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+   ],
+   "ts": "2026-12-16T09:54:47.338037+00:00"
   }
  ],
  "fails": {},
@@ -1734,7 +1749,7 @@
    ]
   },
   "mzed.com": {
-   "n": 7,
+   "n": 8,
    "src": [
     "CineD"
    ]
@@ -2555,9 +2570,45 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "kling.ai": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
+  },
+  "techcrunch.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "hokai.io": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "deadline.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "screendaily.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "t.co": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797402699.1520286,
+ "last_post_ts": 1797414887.3380249,
  "nav_tg": 106,
  "nav_vk": 97
 }
