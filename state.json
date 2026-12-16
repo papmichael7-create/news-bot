@@ -794,7 +794,8 @@
   "https://www.cined.com/lumix-s9-firmware-mod-adds-internal-prores-and-full-frame-open-gate-at-100p": "2026-12-16T12:01:26.171831+00:00",
   "https://www.provideocoalition.com/review-supercharged-pwa-for-rolling-weeks-proton-calendar-extension-goes-beyond-my-requests-to-the-developer": "2026-12-16T12:01:26.171831+00:00",
   "https://www.cined.com/nanlux-be-mount-projection-attachment-25-50-introduced-zoom-b-size-gobos": "2026-12-16T12:01:26.171831+00:00",
-  "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50": "2026-12-16T12:01:26.171831+00:00"
+  "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50": "2026-12-16T12:01:26.171831+00:00",
+  "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6": "2026-12-16T12:01:26.171831+00:00"
  },
  "posted": [
   {
@@ -1701,6 +1702,17 @@
    "url": "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50/",
    "plink": null,
    "ts": "2026-12-16T12:17:55.769777+00:00"
+  },
+  {
+   "title": "Вышло обновление прошивки 1.10 для четырёх объективов FUJIFILM XF",
+   "text": "Компания FUJIFILM выпустила обновление прошивки версии 1.10 для объективов XF150-600mmF5.6-8 R LM OIS WR, XF56mmF1.2 R WR, XF50mmF1.0 R WR и XF23mmF2.8 R WR. Новое ПО улучшает поведение кольца фокусировки в линейном режиме при работе с камерой X-T6. Обновление доступно бесплатно на сайте поддержки FUJIFILM.\n\n#ПО #FUJIFILM #видео",
+   "orig": "FUJIFILM XF Lens Firmware 1.10 Released – Smoother Linear Focus Ring on the X-T6",
+   "image": "https://www.cined.com/content/uploads/2026/12/fujifilm-lens-firmware-1-10-x-t6-linear-focus-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 267,
+   "url": "https://www.cined.com/fujifilm-xf-lens-firmware-1-10-released-smoother-linear-focus-ring-on-the-x-t6/",
+   "plink": null,
+   "ts": "2026-12-16T12:44:36.208602+00:00"
   }
  ],
  "fails": {},
@@ -2609,7 +2621,7 @@
    ]
   }
  },
- "last_post_ts": 1797423475.769769,
+ "last_post_ts": 1797425076.2085931,
  "nav_tg": 106,
  "nav_vk": 97
 }
