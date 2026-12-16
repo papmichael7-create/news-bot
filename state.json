@@ -1743,7 +1743,9 @@
    "ts": "2026-12-16T14:23:27.789373+00:00"
   }
  ],
- "fails": {},
+ "fails": {
+  "https://www.cined.com/cartoni-hyperroll-review-a-compact-versatile-wheeled-camera-platform": 1
+ },
  "health": {
   "feeds": {},
   "gemini": 0
