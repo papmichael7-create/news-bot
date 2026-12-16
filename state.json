@@ -804,7 +804,8 @@
   "https://www.provideocoalition.com/septon-40mm-f2-aspherical-v-a-120g-pancake-for-your-leica": "2026-12-16T15:01:25.253451+00:00",
   "https://www.dpreview.com/news/we-dug-into-fujifilm-x-t6-autofocus-with-over-2000-shots-and-think-weve-discovered-why-reviews-disagree": "2026-12-16T15:01:25.253451+00:00",
   "https://www.diyphotography.net/roman-telescope-captures-2-million-stars-in-carina-a-deep-dive": "2026-12-16T15:01:25.253451+00:00",
-  "https://britishcinematographer.co.uk/bfi-announces-islands-in-the-light": "2026-12-16T15:01:25.253451+00:00"
+  "https://britishcinematographer.co.uk/bfi-announces-islands-in-the-light": "2026-12-16T15:01:25.253451+00:00",
+  "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle": "2026-12-16T15:01:25.253451+00:00"
  },
  "posted": [
   {
@@ -1741,6 +1742,17 @@
    "url": "https://ymcinema.com/2026/12/16/the-odyssey-puppy-scene-nolan-universal/",
    "plink": null,
    "ts": "2026-12-16T14:23:27.789373+00:00"
+  },
+  {
+   "title": "Adobe добавляет переключатель для отключения функций генеративного ИИ в ПО",
+   "text": "Компания Adobe объявила о добавлении единой настройки в Photoshop и Lightroom, позволяющей в один клик отключить все функции на базе генеративного искусственного интеллекта. Новая опция станет доступна после обновления приложений до версий Photoshop 28.1, Lightroom Classic 16.1 и Lightroom 10.1 через приложение Creative Cloud. В будущем компания планирует внедрить аналогичный переключатель в другие свои программы, включая Premiere и After Effects.\n\n#ПО #Adobe #фото",
+   "orig": "Adobe will let you turn off Photoshop and Lightroom’s generative AI features with a single click",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m_gi_the_blue_logos_for_adobe_lightroom_and_photoshop_are_on_a_blue_gradient_background.jpeg",
+   "source": "DPReview",
+   "tg_id": 271,
+   "url": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
+   "plink": null,
+   "ts": "2026-12-16T15:56:53.791330+00:00"
   }
  ],
  "fails": {
@@ -1953,7 +1965,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 55,
+   "n": 58,
    "src": [
     "DPReview"
    ]
@@ -2705,7 +2717,7 @@
    ]
   }
  },
- "last_post_ts": 1797431007.7893662,
+ "last_post_ts": 1797436613.7913218,
  "nav_tg": 106,
  "nav_vk": 97
 }
