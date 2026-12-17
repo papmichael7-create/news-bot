@@ -834,7 +834,8 @@
   "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00",
   "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00",
   "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00",
-  "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00"
+  "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00",
+  "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0": "2026-12-17T06:01:23.303452+00:00"
  },
  "posted": [
   {
@@ -1671,6 +1672,20 @@
    "url": "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/",
    "plink": null,
    "ts": "2026-12-17T06:10:47.723302+00:00"
+  },
+  {
+   "title": "Вышло обновление LPS-1 Software Update Package SUP 1.6.0 для систем ARRI LPS-1",
+   "text": "Компания ARRI выпустила обновление LPS-1 Software Update Package SUP 1.6.0 для системы LPS-1. Новая версия добавляет поддержку TSL tally по TCP/IP, индикаторы уровней аудио и питания в веб-интерфейсе, а также улучшает работу с внешним питанием и диагностическими логами. Обновление уже доступно для загрузки на официальном сайте производителя.\n\n#ПО #ARRI #видео",
+   "orig": "ARRI Live Production System LPS-1 SUP 1.6.0",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_5728f81e.jpg",
+   "source": "Newsshooter",
+   "tg_id": 278,
+   "url": "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/",
+   "plink": [
+    "LPS-1 Software Update Package SUP 1.6.0",
+    "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1"
+   ],
+   "ts": "2026-12-17T06:48:33.111489+00:00"
   }
  ],
  "fails": {},
@@ -1981,10 +1996,11 @@
    ]
   },
   "arri.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "CineD",
-    "No Film School"
+    "No Film School",
+    "Newsshooter"
    ]
   },
   "shop.lomography.com": {
@@ -2653,7 +2669,7 @@
    ]
   }
  },
- "last_post_ts": 1797487847.7232914,
+ "last_post_ts": 1797490113.1114798,
  "nav_tg": 106,
  "nav_vk": 97
 }
