@@ -1,5 +1,20 @@
 [
  {
+  "title": "Meta представила модель Muse Video 2 для генерации видео",
+  "text": "Компания Meta выпустила новую генеративную модель Muse Video 2, способную создавать ролики длиной до 30 секунд с синхронизированным звуком. Система поддерживает многокадровую генерацию с монтажом и редактирование существующего материала по текстовым инструкциям в разрешении 720p. Официальная стоимость использования через Meta Model API составляет 0,08 доллара за секунду видео.\n\n#ПО #Meta #видео",
+  "orig": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+  "source": "CineD",
+  "ts": "2026-12-17T09:35:20.112753+00:00",
+  "image": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline-300x169.jpg",
+  "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
+  "plink": [
+   "Muse Video 2",
+   "https://dev.meta.ai/models/muse-video"
+  ],
+  "tg_id": 282,
+  "slug": "2026-12-17-meta-predstavila-model-muse-video-2-dlya-generatsii-video-d61a8"
+ },
+ {
   "title": "Вышло обновление Video Assist 2.4 с поддержкой многокамерной съемки",
   "text": "Приложение Video Assist 2.4 получило поддержку одновременного мониторинга, записи и воспроизведения с двух камер на одном iPad. Обновление добавляет режимы Dual и Quad View, синхронизацию управления, инструментов и метаданных. Базовая подписка стоит 129.99 долларов в год, а версия Pro доступна за 199.99 долларов в год.\n\n#ПО #VideoAssist #видео",
   "orig": "Video Assist 2.4",

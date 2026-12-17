@@ -842,7 +842,8 @@
   "https://petapixel.com/2026/12/16/apple-vision-pro-labeled-a-dead-product-as-inventory-runs-lows": "2026-12-17T09:01:28.994210+00:00",
   "https://www.newsshooter.com/2026/12/16/save-2000-usd-on-the-smallhd-ultra-10-4k-portable-production-monitor": "2026-12-17T09:01:28.994210+00:00",
   "https://www.cined.com/owc-atlas-dual-reader-introduced-cfexpress-type-a-and-sd-at-once-via-usb4": "2026-12-17T09:01:28.994210+00:00",
-  "https://ymcinema.com/2026/12/17/sony-fx5-used-price-above-retail-amazon": "2026-12-17T09:01:28.994210+00:00"
+  "https://ymcinema.com/2026/12/17/sony-fx5-used-price-above-retail-amazon": "2026-12-17T09:01:28.994210+00:00",
+  "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings": "2026-12-17T09:01:28.994210+00:00"
  },
  "posted": [
   {
@@ -1735,6 +1736,20 @@
     "https://apps.apple.com/us/app/video-assist/id6464140279"
    ],
    "ts": "2026-12-17T08:29:57.533896+00:00"
+  },
+  {
+   "title": "Meta представила модель Muse Video 2 для генерации видео",
+   "text": "Компания Meta выпустила новую генеративную модель Muse Video 2, способную создавать ролики длиной до 30 секунд с синхронизированным звуком. Система поддерживает многокадровую генерацию с монтажом и редактирование существующего материала по текстовым инструкциям в разрешении 720p. Официальная стоимость использования через Meta Model API составляет 0,08 доллара за секунду видео.\n\n#ПО #Meta #видео",
+   "orig": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+   "image": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 282,
+   "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
+   "plink": [
+    "Muse Video 2",
+    "https://dev.meta.ai/models/muse-video"
+   ],
+   "ts": "2026-12-17T09:35:20.112753+00:00"
   }
  ],
  "fails": {},
@@ -1784,7 +1799,7 @@
    ]
   },
   "mzed.com": {
-   "n": 8,
+   "n": 9,
    "src": [
     "CineD"
    ]
@@ -2640,7 +2655,7 @@
    ]
   },
   "t.co": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -2728,9 +2743,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "research.meta.ai": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "dev.meta.ai": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "higgsfield.ai": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797496197.5338871,
+ "last_post_ts": 1797500120.1127422,
  "nav_tg": 106,
  "nav_vk": 97
 }
