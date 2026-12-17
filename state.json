@@ -826,34 +826,14 @@
   "https://www.dpreview.com/archive/readers-choice-awards-2026-voting-opens": "2026-12-16T21:01:37.318143+00:00",
   "https://www.dpreview.com/articles/what-2026-photography-gear-excited-you-most": "2026-12-16T21:01:37.318143+00:00",
   "https://britishcinematographer.co.uk/nanlux-introduces-be-mount-projection-attachment-with-25-50-zoom-range": "2026-12-16T21:01:37.318143+00:00",
-  "https://petapixel.com/2026/12/16/modular-power-bank-lets-you-choose-between-power-and-portability": "2026-12-16T21:01:37.318143+00:00"
+  "https://petapixel.com/2026/12/16/modular-power-bank-lets-you-choose-between-power-and-portability": "2026-12-16T21:01:37.318143+00:00",
+  "https://nofilmschool.com/owc-atlas-dual-reader": "2026-12-17T00:01:40.597679+00:00",
+  "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial": "2026-12-17T00:01:40.597679+00:00",
+  "https://nofilmschool.com/screenwriting-lessons-from-shane-black": "2026-12-17T00:01:40.597679+00:00",
+  "https://www.diyphotography.net/hubble-telescope-captures-the-dark-side-of-star-formation": "2026-12-17T00:01:40.597679+00:00",
+  "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00"
  },
  "posted": [
-  {
-   "title": "Aputure анонсировала полноцветный профильный прибор VEGA",
-   "text": "Компания Aputure представила VEGA, свой первый полноцветный эллипсоидный прожектор для театра, живых мероприятий и вещания. Устройство работает на базе светового движка BLAIR-CG с расширенным красным спектром и поддерживает управление по протоколам DMX, Art-Net, sACN и CRMX. На старте продаж в начале нового года будут доступны четыре фиксированных объектива и два зум-объектива из линейки Aputure VEGA Gazen. Стоимость прибора производитель не раскрывает.\n\n#свет #Aputure #видео",
-   "orig": "A First Look at VEGA, Aputure’s First Product in Its New Theatrical and Live Event Line",
-   "image": "https://nofilmschool.com/media-library/aputure-vega-stage-spotlight-shines-a-bright-beam-against-a-golden-background.jpg?id=68880696&width=980",
-   "source": "No Film School",
-   "tg_id": 195,
-   "url": "https://nofilmschool.com/aputure-vega-introduced",
-   "plink": [
-    "VEGA",
-    "https://aputure.com/en-US/products/vega?Title=Default+Title"
-   ],
-   "ts": "2026-12-09T21:27:29.146643+00:00"
-  },
-  {
-   "title": "Вышло обновление прошивки 1.20 для кинокамеры Fujifilm GFX Eterna 55",
-   "text": "Компания Fujifilm выпустила прошивку версии 1.20 для кинокамеры GFX Eterna 55, которая добавляет воспроизведение файлов MXF внутри камеры и поддержку приложения Eterna ProRemote. Обновление также обеспечивает совместимость с электронным видоискателем VF-GFXC2 стоимостью 1649,95 долларов. Кроме того, производитель анонсировал будущую прошивку версии 1.30 с уменьшением задержки видео и поддержкой LANC.\n\n#ПО #Fujifilm #кино",
-   "orig": "New GFX Eterna 55 Firmware Adds Support for Fujifilm’s Latest Filmmaking Products",
-   "image": "https://petapixel.com/assets/uploads/2026/12/gfx-eterna-55-firmware.jpg",
-   "source": "Equipment | PetaPixel",
-   "tg_id": 196,
-   "url": "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products/",
-   "plink": null,
-   "ts": "2026-12-09T23:15:38.673390+00:00"
-  },
   {
    "title": "Анонс картридера Codex CompactDrive Reader XTS",
    "text": "Компания Codex выпустила новый ридер CompactDrive Reader XTS для DIT и дата-менеджеров с поддержкой интерфейсов USB4 80Gbps и 40Gbps и совместимостью с хостами Thunderbolt 4 и 5. Устройство оснащено активным охлаждением, резьбовыми креплениями для монтажа и обеспечивает скорость передачи данных до 64 Гбит/с. Новинка совместима с носителями CompactDrive и CompactDrive Express, а ее стоимость составляет 1299 долларов.\n\n#накопители #Codex #кино",
@@ -1734,7 +1714,10 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1,
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W50",
