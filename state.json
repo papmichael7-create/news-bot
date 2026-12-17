@@ -835,7 +835,8 @@
   "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00",
   "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00",
   "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00",
-  "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0": "2026-12-17T06:01:23.303452+00:00"
+  "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0": "2026-12-17T06:01:23.303452+00:00",
+  "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0": "2026-12-17T06:01:23.303452+00:00"
  },
  "posted": [
   {
@@ -1686,6 +1687,20 @@
     "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1"
    ],
    "ts": "2026-12-17T06:48:33.111489+00:00"
+  },
+  {
+   "title": "Анонс модульных разделителей CRDBAG Grid Divide 2.0 для жестких кейсов",
+   "text": "Компания CRDBAG анонсировала модульную систему разделителей GRID DIVIDE 2.0, созданную под конкретные модели жестких кейсов. Новая версия получила поддержку крупных кейсов, серый цвет для лучшей видимости мелкого оборудования и гибкие стенки для нестабильной геометрии аппаратуры. Поставки охватывают пять стартовых моделей кейсов, а версия для Nanuk 935 ожидается в начале 2027 года.\n\n#сумки #CRDBAG #кино",
+   "orig": "CRDBAG Grid Divide 2.0",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/crdbag_grid-divide-2.0_00001.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 279,
+   "url": "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0/",
+   "plink": [
+    "GRID DIVIDE 2.0",
+    "https://crdbag.com/products/grid-divide-2-0"
+   ],
+   "ts": "2026-12-17T07:19:43.963355+00:00"
   }
  ],
  "fails": {},
@@ -2667,9 +2682,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "crdbag.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797490113.1114798,
+ "last_post_ts": 1797491983.963341,
  "nav_tg": 106,
  "nav_vk": 97
 }
