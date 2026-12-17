@@ -866,7 +866,8 @@
   "https://petapixel.com/2026/12/17/dji-osmo-mobile-9-smartphone-gimbal-upgrades-tracking-360-degree-rotation-and-usability": "2026-12-17T15:01:20.961249+00:00",
   "https://britishcinematographer.co.uk/39th-european-film-awards-ceremony": "2026-12-17T15:01:20.961249+00:00",
   "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147": "2026-12-17T15:01:20.961249+00:00",
-  "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive": "2026-12-17T15:01:20.961249+00:00"
+  "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive": "2026-12-17T15:01:20.961249+00:00",
+  "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner": "2026-12-17T15:01:20.961249+00:00"
  },
  "posted": [
   {
@@ -1809,6 +1810,17 @@
    "url": "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive/",
    "plink": null,
    "ts": "2026-12-17T15:43:24.931927+00:00"
+  },
+  {
+   "title": "Анонс зум-объектива Samyang AF 28-135mm f/2.8 VCM FE для Sony E",
+   "text": "Компания Samyang раскрыла новые детали об объективе AF 28-135mm f/2.8 VCM FE с постоянной светосилой f/2.8, премьера которого состоится в феврале 2027 года на выставке CP+. Оптика весит 858 граммов, оснащена мотором VCM и защитой от непогоды, а ее оптическая схема включает 20 элементов в 16 группах. Точная стоимость пока не объявлена, а релиз ожидается на байонете Sony E.\n\n#оптика #Samyang #видео",
+   "orig": "Samyang’s One-of-a-Kind AF 28-135mm f/2.8 Lens Could Be a Head-Turner",
+   "image": "https://petapixel.com/assets/uploads/2026/12/samyang-af-28-135-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 288,
+   "url": "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner/",
+   "plink": null,
+   "ts": "2026-12-17T17:14:20.621153+00:00"
   }
  ],
  "fails": {},
@@ -2829,7 +2841,7 @@
    ]
   }
  },
- "last_post_ts": 1797522204.9319198,
+ "last_post_ts": 1797527660.6211464,
  "nav_tg": 106,
  "nav_vk": 97
 }
