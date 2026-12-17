@@ -878,7 +878,8 @@
   "https://nofilmschool.com/contained-single-location-writing-prompts": "2026-12-17T18:01:19.016106+00:00",
   "https://www.diyphotography.net/affinity-on-ipad-photo-editing-vector-design-and-more-on-the-free-app": "2026-12-17T18:01:19.016106+00:00",
   "https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566": "2026-12-17T18:01:19.016106+00:00",
-  "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter": "2026-12-17T18:01:19.016106+00:00"
+  "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter": "2026-12-17T18:01:19.016106+00:00",
+  "https://nofilmschool.com/blackmagic-camera-for-android-update-3-6": "2026-12-17T18:01:19.016106+00:00"
  },
  "posted": [
   {
@@ -1774,6 +1775,20 @@
    "url": "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/",
    "plink": null,
    "ts": "2026-12-17T18:25:17.642832+00:00"
+  },
+  {
+   "title": "Вышло обновление приложения Blackmagic Camera for Android версии 3.6",
+   "text": "Компания Blackmagic Design выпустила обновление Blackmagic Camera for Android 3.6. Новая версия получила улучшенный звук для удаленной работы, мониторинг с меньшей задержкой и более точное управление зумом через Tilta Nucleus. Также в приложении оптимизировали работу с устройствами серии Honor Magic 9 и добавили общие улучшения производительности.\n\n#ПО #Blackmagic #видео",
+   "orig": "Blackmagic Camera for Android Adds More Precise Tilta Nucleus Zoom Control and Other Updates",
+   "image": "https://nofilmschool.com/media-library/camera-monitor-displaying-a-skier-carving-through-snow-with-a-black-wireless-focus-controller-in-front.jpg?id=68951742&width=980",
+   "source": "No Film School",
+   "tg_id": 290,
+   "url": "https://nofilmschool.com/blackmagic-camera-for-android-update-3-6",
+   "plink": [
+    "Blackmagic Camera for Android",
+    "https://www.blackmagicdesign.com/products/blackmagiccamera"
+   ],
+   "ts": "2026-12-17T19:16:56.033793+00:00"
   }
  ],
  "fails": {},
@@ -1947,10 +1962,11 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 8,
+   "n": 9,
    "src": [
     "Newsshooter",
-    "CineD"
+    "CineD",
+    "No Film School"
    ]
   },
   "c-tape.de": {
@@ -2794,7 +2810,7 @@
    ]
   }
  },
- "last_post_ts": 1797531917.6428246,
+ "last_post_ts": 1797535016.033784,
  "nav_tg": 106,
  "nav_vk": 97
 }
