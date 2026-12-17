@@ -850,7 +850,8 @@
   "https://britishcinematographer.co.uk/cybel-martin-asc-honoured-women-in-media-annual-holiday-toast": "2026-12-17T12:01:28.657783+00:00",
   "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover": "2026-12-17T12:01:28.657783+00:00",
   "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography": "2026-12-17T12:01:28.657783+00:00",
-  "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana": "2026-12-17T12:01:28.657783+00:00"
+  "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana": "2026-12-17T12:01:28.657783+00:00",
+  "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case": "2026-12-17T12:01:28.657783+00:00"
  },
  "posted": [
   {
@@ -1771,6 +1772,17 @@
    "url": "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana/",
    "plink": null,
    "ts": "2026-12-17T12:45:14.902846+00:00"
+  },
+  {
+   "title": "SmallRig выпускает литиевые аккумуляторы формата AA и AAA с поддержкой 1.5V",
+   "text": "Компания SmallRig представила новые перезаряжаемые литиевые аккумуляторы форматов AA и AAA со стабильным выходным напряжением 1.5V. Линейка включает набор из восьми элементов питания с зарядным кейсом за 34.99 доллара, а также версии со встроенным портом USB-C в комплектах по четыре штуки за 29.99 и 21.99 доллара. Новинки уже доступны в продаже.\n\n#аккумуляторы #SmallRig #съемка",
+   "orig": "SmallRig AA and AAA Rechargeable Lithium Batteries Released – Stable 1.5V Output, USB-C Charging, 8-Slot Charging Case",
+   "image": "https://www.cined.com/content/uploads/2026/12/smallrig-aa-aaa-rechargeable-lithium-batteries-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 285,
+   "url": "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/",
+   "plink": null,
+   "ts": "2026-12-17T13:23:13.680951+00:00"
   }
  ],
  "fails": {},
@@ -1783,9 +1795,10 @@
  "discover_month": "2026-12",
  "link_domains": {
   "smallrig.com": {
-   "n": 3,
+   "n": 6,
    "src": [
-    "Newsshooter"
+    "Newsshooter",
+    "CineD"
    ]
   },
   "theringer.com": {
@@ -2790,7 +2803,7 @@
    ]
   }
  },
- "last_post_ts": 1797511514.9028373,
+ "last_post_ts": 1797513793.6809428,
  "nav_tg": 106,
  "nav_vk": 97
 }
