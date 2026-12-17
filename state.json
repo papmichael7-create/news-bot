@@ -849,7 +849,8 @@
   "https://britishcinematographer.co.uk/european-film-promotion-shooting-stars-2027": "2026-12-17T12:01:28.657783+00:00",
   "https://britishcinematographer.co.uk/cybel-martin-asc-honoured-women-in-media-annual-holiday-toast": "2026-12-17T12:01:28.657783+00:00",
   "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover": "2026-12-17T12:01:28.657783+00:00",
-  "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography": "2026-12-17T12:01:28.657783+00:00"
+  "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography": "2026-12-17T12:01:28.657783+00:00",
+  "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana": "2026-12-17T12:01:28.657783+00:00"
  },
  "posted": [
   {
@@ -1759,6 +1760,17 @@
     "https://www.cpplus.jp/"
    ],
    "ts": "2026-12-17T12:27:05.143188+00:00"
+  },
+  {
+   "title": "Оператор Дэвид Кортасар о съемках фильма Fiesta Pagäna",
+   "text": "Кинооператор Дэвид Кортасар рассказал об особенностях освещения и работы на съемочной площадке фильма Fiesta Pagäna режиссера Альваро Брехнера. Для съемок картины использовались камеры ARRI Alexa 35 и RED V-Raptor в паре с анаморфотными объективами Atlas Orion.\n\n#опыт #фильм #кино",
+   "orig": "David Cortázar / Fiesta Pagäna",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/fiesta.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 284,
+   "url": "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana/",
+   "plink": null,
+   "ts": "2026-12-17T12:45:14.902846+00:00"
   }
  ],
  "fails": {},
@@ -2778,7 +2790,7 @@
    ]
   }
  },
- "last_post_ts": 1797510425.143178,
+ "last_post_ts": 1797511514.9028373,
  "nav_tg": 106,
  "nav_vk": 97
 }
