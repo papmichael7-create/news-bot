@@ -877,7 +877,8 @@
   "https://www.diyphotography.net/iconic-voigtlander-septon-40mm-f-2-now-available-in-leica-m-mount": "2026-12-17T18:01:19.016106+00:00",
   "https://nofilmschool.com/contained-single-location-writing-prompts": "2026-12-17T18:01:19.016106+00:00",
   "https://www.diyphotography.net/affinity-on-ipad-photo-editing-vector-design-and-more-on-the-free-app": "2026-12-17T18:01:19.016106+00:00",
-  "https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566": "2026-12-17T18:01:19.016106+00:00"
+  "https://nofilmschool.com/hasselblad-xcd-65mm-f-1-7-e-lens-2678763566": "2026-12-17T18:01:19.016106+00:00",
+  "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter": "2026-12-17T18:01:19.016106+00:00"
  },
  "posted": [
   {
@@ -1762,6 +1763,17 @@
    "url": "https://petapixel.com/2026/12/17/samyangs-one-of-a-kind-af-28-135mm-f-2-8-lens-could-be-a-head-turner/",
    "plink": null,
    "ts": "2026-12-17T17:14:20.621153+00:00"
+  },
+  {
+   "title": "Вышли обновления прошивок для камер Canon Cinema EOS",
+   "text": "Компания Canon выпустила новые бесплатные прошивки для кинокамер Canon EOS C400, Canon EOS C80, Canon EOS C50 и гибридной модели Canon EOS R5 C. Обновления добавляют функцию Multi Matrix для настройки цвета, расширяют возможности автофокуса в режиме Slow & Fast Motion для C400 и C80, а также повышают общую стабильность работы устройств (при этом модель EOS R5 C не получает функцию Multi Matrix).\n\n#ПО #Canon #кино",
+   "orig": "Canon C400, C80, C50 & R5 C Firmware Out Now: Multi Matrix, New Slow-Motion AF, 1/8000 Shutter",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Canon_Cinema_EOS_Firmware_Dec_2026_16x9.jpg",
+   "source": "Newsshooter",
+   "tg_id": 289,
+   "url": "https://www.newsshooter.com/2026/12/17/canon-c400-c80-c50-r5-c-firmware-out-now-multi-matrix-new-slow-motion-af-1-8000-shutter/",
+   "plink": null,
+   "ts": "2026-12-17T18:25:17.642832+00:00"
   }
  ],
  "fails": {},
@@ -2782,7 +2794,7 @@
    ]
   }
  },
- "last_post_ts": 1797527660.6211464,
+ "last_post_ts": 1797531917.6428246,
  "nav_tg": 106,
  "nav_vk": 97
 }
