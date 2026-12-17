@@ -836,7 +836,8 @@
   "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00",
   "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00",
   "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0": "2026-12-17T06:01:23.303452+00:00",
-  "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0": "2026-12-17T06:01:23.303452+00:00"
+  "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0": "2026-12-17T06:01:23.303452+00:00",
+  "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro": "2026-12-17T06:01:23.303452+00:00"
  },
  "posted": [
   {
@@ -1701,6 +1702,20 @@
     "https://crdbag.com/products/grid-divide-2-0"
    ],
    "ts": "2026-12-17T07:19:43.963355+00:00"
+  },
+  {
+   "title": "Вышли плагины цветокоррекции Shitsukan Tools для DaVinci Resolve Studio и Final Cut Pro",
+   "text": "Немецкий оператор и колорист Штефан Вагнер выпустил пакет плагинов Shitsukan Tools, предназначенный для работы со сцено-линейным светом на базе расчетов негатива и печати вместо LUT. Набор включает пять инструментов с базовым и расширенным режимами, поддержкой SDR и HDR, а также работой в цветовых пространствах DaVinci Wide Gamut и ACEScct. Стоимость пакета Complete для DaVinci Resolve составляет 169 евро, для Final Cut Pro — 99 евро, а бесплатные инструменты Hakari и Kijun уже доступны для загрузки.\n\n#ПО #Shitsukan #видео",
+   "orig": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-14.42.48.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 280,
+   "url": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
+   "plink": [
+    "Shitsukan Tools",
+    "https://shitsukan.de/tools/"
+   ],
+   "ts": "2026-12-17T07:44:54.589079+00:00"
   }
  ],
  "fails": {},
@@ -2688,9 +2703,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "shitsukan.de": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797491983.963341,
+ "last_post_ts": 1797493494.5890687,
  "nav_tg": 106,
  "nav_vk": 97
 }
