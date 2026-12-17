@@ -837,7 +837,8 @@
   "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00",
   "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0": "2026-12-17T06:01:23.303452+00:00",
   "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0": "2026-12-17T06:01:23.303452+00:00",
-  "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro": "2026-12-17T06:01:23.303452+00:00"
+  "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro": "2026-12-17T06:01:23.303452+00:00",
+  "https://www.newsshooter.com/2026/12/16/video-assist-2-4": "2026-12-17T06:01:23.303452+00:00"
  },
  "posted": [
   {
@@ -1716,6 +1717,20 @@
     "https://shitsukan.de/tools/"
    ],
    "ts": "2026-12-17T07:44:54.589079+00:00"
+  },
+  {
+   "title": "Вышло обновление Video Assist 2.4 с поддержкой многокамерной съемки",
+   "text": "Приложение Video Assist 2.4 получило поддержку одновременного мониторинга, записи и воспроизведения с двух камер на одном iPad. Обновление добавляет режимы Dual и Quad View, синхронизацию управления, инструментов и метаданных. Базовая подписка стоит 129.99 долларов в год, а версия Pro доступна за 199.99 долларов в год.\n\n#ПО #VideoAssist #видео",
+   "orig": "Video Assist 2.4",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_fbc49f7e.jpg",
+   "source": "Newsshooter",
+   "tg_id": 281,
+   "url": "https://www.newsshooter.com/2026/12/16/video-assist-2-4/",
+   "plink": [
+    "Video Assist 2.4",
+    "https://apps.apple.com/us/app/video-assist/id6464140279"
+   ],
+   "ts": "2026-12-17T08:29:57.533896+00:00"
   }
  ],
  "fails": {},
@@ -2711,7 +2726,7 @@
    ]
   }
  },
- "last_post_ts": 1797493494.5890687,
+ "last_post_ts": 1797496197.5338871,
  "nav_tg": 106,
  "nav_vk": 97
 }
