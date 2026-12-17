@@ -832,7 +832,8 @@
   "https://nofilmschool.com/screenwriting-lessons-from-shane-black": "2026-12-17T00:01:40.597679+00:00",
   "https://www.diyphotography.net/hubble-telescope-captures-the-dark-side-of-star-formation": "2026-12-17T00:01:40.597679+00:00",
   "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00",
-  "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00"
+  "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00",
+  "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00"
  },
  "posted": [
   {
@@ -1711,6 +1712,17 @@
     "http://shop.lomography.com/eu/joseph-petzval-cine-lens-pl-mount-35-mm?srsltid=AY6E960nZ1pN-1PNGiW8yYCJOZaPFXnaLzCMGTcPf6PCK2RWLQZN8q_u"
    ],
    "ts": "2026-12-16T20:13:22.763494+00:00"
+  },
+  {
+   "title": "Samsung представила ультратонкий портативный накопитель P7 Wanderer",
+   "text": "Компания Samsung анонсировала внешний накопитель P7 Wanderer толщиной с порт USB4, оснащенный магнитным кольцом для крепления к смартфонам и ноутбукам. Устройство поддерживает передачу данных через интерфейс USB4 со скоростью 40 Гбит/с и защиту от падений. Модель P7 Wanderer оценена в 299 долларов за версию на 1ТБ и 549 долларов за вариант на 2ТБ, а выход модификации на 4ТБ запланирован позднее.\n\n#накопители #Samsung #съемка",
+   "orig": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m-pi-samsung-p7-wanderer-on-laptop-16x9-Lead-1-e1797472540957.jpg",
+   "source": "DPReview",
+   "tg_id": 275,
+   "url": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
+   "plink": null,
+   "ts": "2026-12-17T04:42:50.309464+00:00"
   }
  ],
  "fails": {},
@@ -1921,7 +1933,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 58,
+   "n": 61,
    "src": [
     "DPReview"
    ]
@@ -2692,7 +2704,7 @@
    ]
   }
  },
- "last_post_ts": 1797452002.7634838,
+ "last_post_ts": 1797482570.3094525,
  "nav_tg": 106,
  "nav_vk": 97
 }
