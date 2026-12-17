@@ -848,7 +848,8 @@
   "https://britishcinematographer.co.uk/propstore-supports-medicinema-with-winter-collectible-poster-auction": "2026-12-17T12:01:28.657783+00:00",
   "https://britishcinematographer.co.uk/european-film-promotion-shooting-stars-2027": "2026-12-17T12:01:28.657783+00:00",
   "https://britishcinematographer.co.uk/cybel-martin-asc-honoured-women-in-media-annual-holiday-toast": "2026-12-17T12:01:28.657783+00:00",
-  "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover": "2026-12-17T12:01:28.657783+00:00"
+  "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover": "2026-12-17T12:01:28.657783+00:00",
+  "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography": "2026-12-17T12:01:28.657783+00:00"
  },
  "posted": [
   {
@@ -1744,6 +1745,20 @@
     "https://dev.meta.ai/models/muse-video"
    ],
    "ts": "2026-12-17T09:35:20.112753+00:00"
+  },
+  {
+   "title": "Анонсирована программа выставки CP+ 2027",
+   "text": "Организаторы японской выставки CP+ 2027 опубликовали полную программу масштабного мероприятия. Событие пройдет в Иокогаме с 25 по 28 февраля 2027 года и включит более тысячи стендов, около 800 экспертных сессий и историческую экспозицию к двухвековому юбилею фотографии. Посещение площадки в PACIFICO Yokohama бесплатное при условии предварительной регистрации.\n\n#выставки #CP #видео",
+   "orig": "CP+ 2027 Detailed – Largest Edition Yet, Video Talks and 200 Years of Photography",
+   "image": "https://www.cined.com/content/uploads/2026/12/cp-plus-2027-camera-imaging-show-yokohama-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 283,
+   "url": "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography/",
+   "plink": [
+    "CP+ 2027",
+    "https://www.cpplus.jp/"
+   ],
+   "ts": "2026-12-17T12:27:05.143188+00:00"
   }
  ],
  "fails": {},
@@ -2755,9 +2770,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "cpplus.jp": {
+   "n": 6,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797500120.1127422,
+ "last_post_ts": 1797510425.143178,
  "nav_tg": 106,
  "nav_vk": 97
 }
