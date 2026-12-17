@@ -851,7 +851,8 @@
   "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover": "2026-12-17T12:01:28.657783+00:00",
   "https://www.cined.com/cp-2027-detailed-largest-edition-yet-video-talks-and-200-years-of-photography": "2026-12-17T12:01:28.657783+00:00",
   "https://britishcinematographer.co.uk/david-cortazar-fiesta-pagana": "2026-12-17T12:01:28.657783+00:00",
-  "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case": "2026-12-17T12:01:28.657783+00:00"
+  "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case": "2026-12-17T12:01:28.657783+00:00",
+  "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e": "2026-12-17T12:01:28.657783+00:00"
  },
  "posted": [
   {
@@ -1783,6 +1784,17 @@
    "url": "https://www.cined.com/smallrig-aa-aaa-rechargeable-lithium-batteries-stable-1-5v-usb-c-charging-case/",
    "plink": null,
    "ts": "2026-12-17T13:23:13.680951+00:00"
+  },
+  {
+   "title": "Hasselblad анонсировала светосильный объектив XCD 65mm f/1.7 E",
+   "text": "Компания Hasselblad представила стандартный объектив XCD 65mm f/1.7 E для средноформатных беззеркальных камер. Новинка оснащена системой автофокуса на базе линейного мотора VCM, лепестковым затвором с поддержкой выдержек до 1/4000 с и весит примерно 778 граммов. Модель уже поступила в продажу по цене 5199 долларов США.\n\n#оптика #Hasselblad #фото",
+   "orig": "Hasselblad Unveils Its Fastest Prime Yet, the XCD 65mm f/1.7 E",
+   "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-65-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 286,
+   "url": "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e/",
+   "plink": null,
+   "ts": "2026-12-17T14:17:36.695107+00:00"
   }
  ],
  "fails": {},
@@ -2803,7 +2815,7 @@
    ]
   }
  },
- "last_post_ts": 1797513793.6809428,
+ "last_post_ts": 1797517056.6950989,
  "nav_tg": 106,
  "nav_vk": 97
 }
