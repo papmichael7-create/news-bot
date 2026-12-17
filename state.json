@@ -833,7 +833,8 @@
   "https://www.diyphotography.net/hubble-telescope-captures-the-dark-side-of-star-formation": "2026-12-17T00:01:40.597679+00:00",
   "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00",
   "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00",
-  "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00"
+  "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price": "2026-12-17T03:01:24.246860+00:00",
+  "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film": "2026-12-17T06:01:23.303452+00:00"
  },
  "posted": [
   {
@@ -1659,6 +1660,17 @@
    "url": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
    "plink": null,
    "ts": "2026-12-17T04:42:50.309464+00:00"
+  },
+  {
+   "title": "Создатели фильма Дюна: Часть третья выбрали для съемок формат 65mm",
+   "text": "Режиссер Дени Вильнев и оператор Линус Сандгрен объяснили выбор 65mm пленки для съемок третьей части Дюны. Основным соотношением сторон выбрали 2.20:1 с использованием камер Panavision System 65. Для отдельных сцен также применялся формат IMAX 15-perf 65mm.\n\n#опыт #фильм #кино",
+   "orig": "Why Dune: Part Three Needed to be Shot on 65mm Film",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_d38e53bc.jpg",
+   "source": "Newsshooter",
+   "tg_id": 277,
+   "url": "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/",
+   "plink": null,
+   "ts": "2026-12-17T06:10:47.723302+00:00"
   }
  ],
  "fails": {},
@@ -2044,9 +2056,10 @@
    ]
   },
   "panavision.com": {
-   "n": 3,
+   "n": 4,
    "src": [
-    "CineD"
+    "CineD",
+    "Newsshooter"
    ]
   },
   "sundance.org": {
@@ -2640,7 +2653,7 @@
    ]
   }
  },
- "last_post_ts": 1797482570.3094525,
+ "last_post_ts": 1797487847.7232914,
  "nav_tg": 106,
  "nav_vk": 97
 }
