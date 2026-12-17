@@ -865,7 +865,8 @@
   "https://www.dpreview.com/opinion/wheres-the-joystick-what-the-nikon-z50ii-taught-me-about-a-tiny-control": "2026-12-17T15:01:20.961249+00:00",
   "https://petapixel.com/2026/12/17/dji-osmo-mobile-9-smartphone-gimbal-upgrades-tracking-360-degree-rotation-and-usability": "2026-12-17T15:01:20.961249+00:00",
   "https://britishcinematographer.co.uk/39th-european-film-awards-ceremony": "2026-12-17T15:01:20.961249+00:00",
-  "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147": "2026-12-17T15:01:20.961249+00:00"
+  "https://www.cined.com/our-5-cameras-of-the-year-2026-sony-fx5-dji-osmo-pocket-4p-more-focus-check-ep147": "2026-12-17T15:01:20.961249+00:00",
+  "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive": "2026-12-17T15:01:20.961249+00:00"
  },
  "posted": [
   {
@@ -1797,6 +1798,17 @@
    "url": "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e/",
    "plink": null,
    "ts": "2026-12-17T14:17:36.695107+00:00"
+  },
+  {
+   "title": "Hasselblad анонсировала объектив XCD 65mm f/1.7 E",
+   "text": "Компания Hasselblad представила объектив XCD 65mm f/1.7 E серии E, обеспечивающий эквивалентное фокусное расстояние 50 мм для среднеформатных камер. Новинка оснащена встроенным центральным затвором с выдержкой до 1/4000 секунды и новым голосовым приводным мотором автофокуса. Розничная цена устройства составляет 5200 долларов.\n\n#оптика #Hasselblad #фото",
+   "orig": "Hasselblad XCD 65mm f/1.7 E Review: Super Fast, Super Good, Super Expensive",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Hasselblad-XCD-65mm-f1.7-E-Review-Super-Fast-Super-Good-Super-Expensive.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 287,
+   "url": "https://petapixel.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e-review-super-fast-super-good-super-expensive/",
+   "plink": null,
+   "ts": "2026-12-17T15:43:24.931927+00:00"
   }
  ],
  "fails": {},
@@ -2817,7 +2829,7 @@
    ]
   }
  },
- "last_post_ts": 1797517056.6950989,
+ "last_post_ts": 1797522204.9319198,
  "nav_tg": 106,
  "nav_vk": 97
 }
