@@ -831,7 +831,8 @@
   "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial": "2026-12-17T00:01:40.597679+00:00",
   "https://nofilmschool.com/screenwriting-lessons-from-shane-black": "2026-12-17T00:01:40.597679+00:00",
   "https://www.diyphotography.net/hubble-telescope-captures-the-dark-side-of-star-formation": "2026-12-17T00:01:40.597679+00:00",
-  "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00"
+  "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices": "2026-12-17T00:01:40.597679+00:00",
+  "https://petapixel.com/2026/12/16/shoten-kobos-new-leica-m-to-fujifilm-x-and-gfx-adapters-look-premium": "2026-12-17T03:01:24.246860+00:00"
  },
  "posted": [
   {
@@ -1714,10 +1715,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://ymcinema.com/feed/": 1,
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W50",
