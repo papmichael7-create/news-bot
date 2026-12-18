@@ -890,7 +890,12 @@
   "https://www.newsshooter.com/2026/12/17/sony-fx5-in-stock-at-bh": "2026-12-18T00:01:39.037289+00:00",
   "https://www.diyphotography.net/nasas-hubble-photographs-a-supernova-in-an-edge-on-spiral-galaxy": "2026-12-18T03:01:53.559703+00:00",
   "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system": "2026-12-18T03:01:53.559703+00:00",
-  "https://www.newsshooter.com/2026/12/17/nextorage-nx-dkt08pro-14-in-1-docking-station-with-thunderbolt-5": "2026-12-18T03:01:53.559703+00:00"
+  "https://www.newsshooter.com/2026/12/17/nextorage-nx-dkt08pro-14-in-1-docking-station-with-thunderbolt-5": "2026-12-18T03:01:53.559703+00:00",
+  "https://www.newsshooter.com/2026/12/17/fomito-bb-03-back-panel": "2026-12-18T06:01:21.840464+00:00",
+  "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production": "2026-12-18T06:01:21.840464+00:00",
+  "https://www.newsshooter.com/2026/12/17/hasselblad-xcd-65mm-f-1-7-e": "2026-12-18T06:01:21.840464+00:00",
+  "https://www.newsshooter.com/2026/12/17/save-400-usd-on-the-sachtler-aktiv8t-flowtech75-gs-tripod-system": "2026-12-18T06:01:21.840464+00:00",
+  "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd": "2026-12-18T06:01:21.840464+00:00"
  },
  "posted": [
   {
@@ -1771,9 +1776,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W50",
