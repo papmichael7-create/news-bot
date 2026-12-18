@@ -910,7 +910,8 @@
   "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration": "2026-12-18T18:01:28.649902+00:00",
   "https://nofilmschool.com/ideophones-for-writers": "2026-12-18T18:01:28.649902+00:00",
   "https://nofilmschool.com/arrive-late-leave-early": "2026-12-18T18:01:28.649902+00:00",
-  "https://nofilmschool.com/canon-firmware-updates-download": "2026-12-18T18:01:28.649902+00:00"
+  "https://nofilmschool.com/canon-firmware-updates-download": "2026-12-18T18:01:28.649902+00:00",
+  "https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction": "2026-12-18T18:01:28.649902+00:00"
  },
  "posted": [
   {
@@ -1793,6 +1794,20 @@
     "https://www.canon.com.au/support/sims-content?pid=33b5a9786e8e4f97a3d1f941fb8265b8&cid=492231A200FB4630B751B24B6D72DA16&ctype=fa"
    ],
    "ts": "2026-12-18T18:34:59.083202+00:00"
+  },
+  {
+   "title": "Редкий объектив Zeiss Planar 50mm f/0.7 выставлен на аукцион Bonhams",
+   "text": "На аукцион выставили один из редчайших объективов Carl Zeiss Planar 50mm f/0.7, которые использовались режиссером Стэнли Кубриком на съемках фильма Барри Линдон. Ожидается, что стоимость лота составит около 192 тысяч долларов США. Торги в рамках коллекции Стэнли Кубрика пройдут на аукционе Bonhams.\n\n#оптика #Zeiss #кино",
+   "orig": "One of Kubrick’s Ultra-Rare Zeiss 50mm f/0.7 Lenses Could Fetch Nearly $200K at Auction",
+   "image": "https://petapixel.com/assets/uploads/2026/12/zeiss-50-f07-kubrick-bonhams-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 299,
+   "url": "https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction/",
+   "plink": [
+    "Carl Zeiss Planar 50mm f/0.7",
+    "https://www.bonhams.com/auction/32714/lot/96/barry-lyndon-an-extremely-rare-zeiss-planar-50mm-f07-camera-lens-german-1966/"
+   ],
+   "ts": "2026-12-18T19:16:00.214436+00:00"
   }
  ],
  "fails": {},
@@ -2867,9 +2882,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "bonhams.com": {
+   "n": 2,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1797618899.0831923,
+ "last_post_ts": 1797621360.21441,
  "nav_tg": 106,
  "nav_vk": 97
 }
