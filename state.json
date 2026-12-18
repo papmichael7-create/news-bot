@@ -900,7 +900,8 @@
   "https://ymcinema.com/2026/12/18/amazons-most-popular-mirrorless-cameras-right-now": "2026-12-18T12:01:57.493755+00:00",
   "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts": "2026-12-18T12:01:57.493755+00:00",
   "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g": "2026-12-18T12:01:57.493755+00:00",
-  "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more": "2026-12-18T12:01:57.493755+00:00"
+  "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more": "2026-12-18T12:01:57.493755+00:00",
+  "https://britishcinematographer.co.uk/best-cinematography-at-astra-creative-arts-awards": "2026-12-18T12:01:57.493755+00:00"
  },
  "posted": [
   {
@@ -1816,6 +1817,17 @@
    "url": "https://www.cined.com/lumatouch-afterparty-released-platform-prep-app-turns-one-edit-into-versions-for-youtube-instagram-tiktok-and-more/",
    "plink": null,
    "ts": "2026-12-18T13:23:11.862813+00:00"
+  },
+  {
+   "title": "Объявлены победители в категории операторского искусства на Astra Creative Arts Awards",
+   "text": "Эммануэль Любецки и Хойте ван Хойтема разделили победу за лучшую операторскую работу в полнометражном кино на премии Astra Creative Arts Awards за фильмы Digger и The Odyssey. В телевизионной категории награду за лучшую операторскую работу получил сериал Spider-Noir, снятый Дарраном Тирнаном и Питером Демингом.\n\n#индустрия #Astra #кино",
+   "orig": "Digger, The Odyssey and Spider-Noir win Best Cinematography at Astra Creative Arts Awards",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/digger-14.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 297,
+   "url": "https://britishcinematographer.co.uk/best-cinematography-at-astra-creative-arts-awards/",
+   "plink": null,
+   "ts": "2026-12-18T14:14:20.118876+00:00"
   }
  ],
  "fails": {},
@@ -2878,9 +2890,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "theastras.com": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1797600191.862806,
+ "last_post_ts": 1797603260.1188679,
  "nav_tg": 106,
  "nav_vk": 97
 }
