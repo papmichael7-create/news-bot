@@ -897,7 +897,8 @@
   "https://www.newsshooter.com/2026/12/17/save-400-usd-on-the-sachtler-aktiv8t-flowtech75-gs-tripod-system": "2026-12-18T06:01:21.840464+00:00",
   "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd": "2026-12-18T06:01:21.840464+00:00",
   "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing": "2026-12-18T12:01:57.493755+00:00",
-  "https://ymcinema.com/2026/12/18/amazons-most-popular-mirrorless-cameras-right-now": "2026-12-18T12:01:57.493755+00:00"
+  "https://ymcinema.com/2026/12/18/amazons-most-popular-mirrorless-cameras-right-now": "2026-12-18T12:01:57.493755+00:00",
+  "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts": "2026-12-18T12:01:57.493755+00:00"
  },
  "posted": [
   {
@@ -1774,6 +1775,20 @@
    "url": "https://www.newsshooter.com/2026/12/17/nextorage-nx-dkt08pro-14-in-1-docking-station-with-thunderbolt-5/",
    "plink": null,
    "ts": "2026-12-18T05:23:36.390731+00:00"
+  },
+  {
+   "title": "Опорная пластина NIX Professional Base Plate для DJI Ronin 4D",
+   "text": "Оператор Ник Плацер разработал специальную опорную пластину NIX Professional Base Plate для камеры DJI Ronin 4D, которая оставляет открытыми датчики ToF и позволяет вынести микрофоны вперед. Изделие из алюминия весит 250 г и совместимо с моделями Ronin 4D-6K и Ronin 4D-8K. Новинка доступна по предзаказу по цене 299 евро без учета НДС для первых 35 пластин.\n\n#аксессуары #NIX #кино",
+   "orig": "NIX Ronin 4D Base Plate – Clear ToF Sensors and Forward Mic Mounts",
+   "image": "https://www.cined.com/content/uploads/2026/12/nix-ronin-4d-base-plate-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 294,
+   "url": "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts/",
+   "plink": [
+    "Professional Base Plate",
+    "https://shop.nix-film.com/products/professional-base-plate"
+   ],
+   "ts": "2026-12-18T12:16:33.436324+00:00"
   }
  ],
  "fails": {},
@@ -2811,9 +2826,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "shop.nix-film.com": {
+   "n": 3,
+   "src": [
+    "CineD"
+   ]
+  },
+  "dji.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "nix-film.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797571416.3907228,
+ "last_post_ts": 1797596193.4363139,
  "nav_tg": 106,
  "nav_vk": 97
 }
