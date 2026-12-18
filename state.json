@@ -883,31 +883,13 @@
   "https://www.diyphotography.net/hasselblad-xcd-65mm-f1-7-review": "2026-12-17T18:01:19.016106+00:00",
   "https://nofilmschool.com/vimeo-best-of-the-year-staff-picks-2026": "2026-12-17T21:01:35.353534+00:00",
   "https://nofilmschool.com/rotk-character-archetypes": "2026-12-17T21:01:35.353534+00:00",
-  "https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45": "2026-12-17T21:01:35.353534+00:00"
+  "https://petapixel.com/2026/12/17/pgytechs-take-on-the-smartphone-selfie-monitor-is-here-and-costs-45": "2026-12-17T21:01:35.353534+00:00",
+  "https://nofilmschool.com/build-a-look-library-you-can-reuse-in-premiere": "2026-12-18T00:01:39.037289+00:00",
+  "https://www.newsshooter.com/2026/12/17/blackmagic-camera-for-android-3-6": "2026-12-18T00:01:39.037289+00:00",
+  "https://www.newsshooter.com/2026/12/17/save-168-usd-on-the-dji-osmo-360-action-camera-adventure-combo": "2026-12-18T00:01:39.037289+00:00",
+  "https://www.newsshooter.com/2026/12/17/sony-fx5-in-stock-at-bh": "2026-12-18T00:01:39.037289+00:00"
  },
  "posted": [
-  {
-   "title": "Fujifilm анонсировала новый сенсор с разрешением 180 мегапикселей",
-   "text": "Компания Fujifilm представила новый среднеформатный сенсор с разрешением 180 мегапикселей. Анонс состоялся в рамках мероприятия X Summit в Париже. Технические характеристики и сроки появления потенциальной кинокамеры на базе этого сенсора пока не раскрываются.\n\n#камеры #Fujifilm #кино",
-   "orig": "Fujifilm’s New 180MP Sensor Could Pave the Way for a 12K GFX ETERNA",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Fujifilms-New-180MP-Sensor-Could-Pave-the-Way-for-a-12K-GFX-ETERNA.001.webp",
-   "source": "Y.M.Cinema Magazine",
-   "tg_id": 212,
-   "url": "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna/",
-   "plink": null,
-   "ts": "2026-12-10T21:24:47.784935+00:00"
-  },
-  {
-   "title": "Создатели короткометражки DISC рассказали об особенностях съемок в одном номере",
-   "text": "Режиссер Блейк Уинстон Райс поделился опытом работы над короткометражным фильмом DISC, который претендует на премию Оскар. Съемочный процесс картины прошел всего за один день в тесном номере отеля в Пасадене с участием Виктории Ратерманис и Джима Каммингса. Команда тщательно репетировала физическую хореографию актеров в ограниченном пространстве и столкнулась с необходимостью устранять лишние тени на стенах при помощи визуальных эффектов на этапе постпродакшна.\n\n#опыт #фильм #кино",
-   "orig": "How 'DISC' Shot an Oscar-Contending Short in One Hotel Room",
-   "image": "https://nofilmschool.com/media-library/a-man-and-woman-smile-at-each-other-in-a-close-intimate-moment.png?id=68884568&width=980",
-   "source": "No Film School",
-   "tg_id": 213,
-   "url": "https://nofilmschool.com/blake-winston-rice-disc",
-   "plink": null,
-   "ts": "2026-12-10T22:23:59.923399+00:00"
-  },
   {
    "title": "Новое рабочее пространство Color Mode в Premiere 27.0",
    "text": "В Premiere 27.0 появилось рабочее пространство Color Mode, в котором вместо Lift, Gamma, Gain используются зоны на основе кривых. Система заменяет традиционные слои и ноды на операции и предлагает настраиваемые стили вместо жестких LUT. Инструмент функционирует на основе новой математики цветового пространства и поддерживает цветокоррекцию лог и raw материалов.\n\n#ПО #Adobe #видео",
