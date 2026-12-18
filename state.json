@@ -888,7 +888,8 @@
   "https://www.newsshooter.com/2026/12/17/blackmagic-camera-for-android-3-6": "2026-12-18T00:01:39.037289+00:00",
   "https://www.newsshooter.com/2026/12/17/save-168-usd-on-the-dji-osmo-360-action-camera-adventure-combo": "2026-12-18T00:01:39.037289+00:00",
   "https://www.newsshooter.com/2026/12/17/sony-fx5-in-stock-at-bh": "2026-12-18T00:01:39.037289+00:00",
-  "https://www.diyphotography.net/nasas-hubble-photographs-a-supernova-in-an-edge-on-spiral-galaxy": "2026-12-18T03:01:53.559703+00:00"
+  "https://www.diyphotography.net/nasas-hubble-photographs-a-supernova-in-an-edge-on-spiral-galaxy": "2026-12-18T03:01:53.559703+00:00",
+  "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system": "2026-12-18T03:01:53.559703+00:00"
  },
  "posted": [
   {
@@ -1740,6 +1741,20 @@
     "http://www.hasselblad.com/"
    ],
    "ts": "2026-12-17T20:11:51.774746+00:00"
+  },
+  {
+   "title": "Анонсирована беспроводная система VideoSys Broadcast CL-GO",
+   "text": "Компания VideoSys Broadcast представила беспроводную систему CL-GO для организации видеосвязи и управления камерами на съемочных площадках любого масштаба. Устройство поддерживает передачу HD HDR 10-bit 4:2:2 видео, двухдиапазонное радио и интеграцию с камерами основных производителей. Стоимость и точная дата начала продаж пока не объявлены, релиз ожидается в начале следующего года.\n\n#трансляции #VideoSys #видео",
+   "orig": "VideoSys Broadcast CL-GO Single Camera Wireless System",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_a4abc5ec.jpg",
+   "source": "Newsshooter",
+   "tg_id": 292,
+   "url": "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system/",
+   "plink": [
+    "VideoSys Broadcast",
+    "https://videosys.tv/"
+   ],
+   "ts": "2026-12-18T04:30:34.372160+00:00"
   }
  ],
  "fails": {},
@@ -2767,9 +2782,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "videosys.tv": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797538311.7747386,
+ "last_post_ts": 1797568234.37215,
  "nav_tg": 106,
  "nav_vk": 97
 }
