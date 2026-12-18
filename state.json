@@ -898,7 +898,8 @@
   "https://www.newsshooter.com/2026/12/17/seagate-12tb-expansion-desktop-usb-3-0-external-hard-drive-on-sale-for-319-99-usd": "2026-12-18T06:01:21.840464+00:00",
   "https://www.cined.com/google-flow-agent-makes-60-second-multi-shot-videos-lyria-4-adds-song-editing": "2026-12-18T12:01:57.493755+00:00",
   "https://ymcinema.com/2026/12/18/amazons-most-popular-mirrorless-cameras-right-now": "2026-12-18T12:01:57.493755+00:00",
-  "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts": "2026-12-18T12:01:57.493755+00:00"
+  "https://www.cined.com/nix-ronin-4d-base-plate-tof-sensors-forward-mic-mounts": "2026-12-18T12:01:57.493755+00:00",
+  "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g": "2026-12-18T12:01:57.493755+00:00"
  },
  "posted": [
   {
@@ -1789,6 +1790,20 @@
     "https://shop.nix-film.com/products/professional-base-plate"
    ],
    "ts": "2026-12-18T12:16:33.436324+00:00"
+  },
+  {
+   "title": "Анонсирован компактный объектив Voigtländer SEPTON 40mm F2 Aspherical VM",
+   "text": "Компания Cosina представила объектив Voigtländer SEPTON 40mm F2 Aspherical VM с байонетом Leica M. Длина новинки составляет 23.2 мм, вес — 120 г, а оптическая схема включает семь элементов в шести группах. Релиз запланирован на январь 2027 года по цене 90 000 иен без учета налогов.\n\n#оптика #Cosina #кино",
+   "orig": "Voigtländer SEPTON 40mm F2 for Leica M Announced – 23.2mm Short, 120g",
+   "image": "https://www.cined.com/content/uploads/2026/12/voigtlander-septon-40mm-f2-vm-side-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 295,
+   "url": "https://www.cined.com/voigtlander-septon-40mm-f2-for-leica-m-announced-23-2mm-short-120g/",
+   "plink": [
+    "Voigtländer SEPTON 40mm F2 Aspherical VM",
+    "https://www.cosina.co.jp/voigtlander/en/vm-mount/septon-40mm-f2-aspherical/"
+   ],
+   "ts": "2026-12-18T12:49:48.561221+00:00"
   }
  ],
  "fails": {},
@@ -2844,9 +2859,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "cosina.co.jp": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797596193.4363139,
+ "last_post_ts": 1797598188.561213,
  "nav_tg": 106,
  "nav_vk": 97
 }
