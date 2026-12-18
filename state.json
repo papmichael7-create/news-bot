@@ -911,7 +911,8 @@
   "https://nofilmschool.com/ideophones-for-writers": "2026-12-18T18:01:28.649902+00:00",
   "https://nofilmschool.com/arrive-late-leave-early": "2026-12-18T18:01:28.649902+00:00",
   "https://nofilmschool.com/canon-firmware-updates-download": "2026-12-18T18:01:28.649902+00:00",
-  "https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction": "2026-12-18T18:01:28.649902+00:00"
+  "https://petapixel.com/2026/12/18/one-of-kubricks-ultra-rare-zeiss-50mm-f-0-7-lenses-could-fetch-nearly-200k-at-auction": "2026-12-18T18:01:28.649902+00:00",
+  "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai": "2026-12-18T18:01:28.649902+00:00"
  },
  "posted": [
   {
@@ -1808,6 +1809,17 @@
     "https://www.bonhams.com/auction/32714/lot/96/barry-lyndon-an-extremely-rare-zeiss-planar-50mm-f07-camera-lens-german-1966/"
    ],
    "ts": "2026-12-18T19:16:00.214436+00:00"
+  },
+  {
+   "title": "Вышло обновление приложения Halide 3.5 для iPhone",
+   "text": "Разработчики выпустили версию 3.5 приложения Halide, сосредоточившись на скорости обработки и новых инструментах съёмки без использования искусственного интеллекта. Обновление ускоряет сохранение снимков в форматах Process Zero и ProRAW, а также добавляет новые визуальные профили и функции фильтрации кадров. Стоимость подписки составляет 19.99 долларов в год с возможностью единоразовой покупки.\n\n#ПО #Halide #фото",
+   "orig": "Halide 3.5 for iPhone: new release built without any AI",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 300,
+   "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
+   "plink": null,
+   "ts": "2026-12-18T19:55:00.189357+00:00"
   }
  ],
  "fails": {},
@@ -1864,7 +1876,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 29,
+   "n": 30,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2888,9 +2900,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "lux.camera": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1797621360.21441,
+ "last_post_ts": 1797623700.1893485,
  "nav_tg": 106,
  "nav_vk": 97
 }
