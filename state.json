@@ -1808,7 +1808,9 @@
    "ts": "2026-12-18T14:14:20.118876+00:00"
   }
  ],
- "fails": {},
+ "fails": {
+  "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches": 1
+ },
  "health": {
   "feeds": {
    "https://deitymic.com/feed/": 1
