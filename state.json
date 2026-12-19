@@ -934,7 +934,8 @@
   "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle": "2026-12-19T03:01:25.798466+00:00",
   "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2": "2026-12-19T03:01:25.798466+00:00",
   "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds": "2026-12-19T03:01:25.798466+00:00",
-  "https://www.newsshooter.com/2026/12/18/beeble-agent": "2026-12-19T03:01:25.798466+00:00"
+  "https://www.newsshooter.com/2026/12/18/beeble-agent": "2026-12-19T03:01:25.798466+00:00",
+  "https://www.provideocoalition.com/sony-fx5-stock-availability": "2026-12-19T06:01:21.881546+00:00"
  },
  "posted": [
   {
@@ -1859,6 +1860,17 @@
     "https://beeble.ai/"
    ],
    "ts": "2026-12-19T05:44:06.828258+00:00"
+  },
+  {
+   "title": "Sony планирует добавить запись 4K 240p X-OCN в FX5",
+   "text": "Компания Sony планирует выпустить обновление прошивки для FX5 в августе 2027 года или позже, которое добавит запись в формате 4K с частотой 240 кадров в секунду в X-OCN. Камера стоит 4898 долларов США и оснащена полнокадровым многослойным сенсором на 16,6 мегапикселя в паре с процессором BIONZ XR2. Также обновление версии 2.0 добавит поддержку 3:2 Open Gate в XAVC-I, интерфейс для вертикальной съемки и функцию Frame Grab.\n\n#камеры #Sony #кино",
+   "orig": "Sony Plans 4K 240p X-OCN for the FX5 in August 2027 or Later",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a28af5.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 308,
+   "url": "https://www.provideocoalition.com/sony-fx5-stock-availability/",
+   "plink": null,
+   "ts": "2026-12-19T06:21:33.929038+00:00"
   }
  ],
  "fails": {},
@@ -1916,7 +1928,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 30,
+   "n": 33,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2966,7 +2978,7 @@
    ]
   }
  },
- "last_post_ts": 1797659046.8282464,
+ "last_post_ts": 1797661293.9290302,
  "nav_tg": 106,
  "nav_vk": 97
 }
