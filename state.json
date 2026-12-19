@@ -933,7 +933,8 @@
   "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit": "2026-12-19T03:01:25.798466+00:00",
   "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle": "2026-12-19T03:01:25.798466+00:00",
   "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2": "2026-12-19T03:01:25.798466+00:00",
-  "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds": "2026-12-19T03:01:25.798466+00:00"
+  "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds": "2026-12-19T03:01:25.798466+00:00",
+  "https://www.newsshooter.com/2026/12/18/beeble-agent": "2026-12-19T03:01:25.798466+00:00"
  },
  "posted": [
   {
@@ -1869,6 +1870,20 @@
     "https://www.smallrig.com/2-in-1-camera-quick-release-shoulder-strap-wrist-strap-70kg-load-one-handed-length-adjustment.html"
    ],
    "ts": "2026-12-19T05:23:26.534166+00:00"
+  },
+  {
+   "title": "Представлена среда Beeble Agent для VFX и монтажа с ИИ",
+   "text": "Платформа Beeble Agent объединяет специализированные ИИ-модели для визуальных эффектов с инструментами монтажа, композитинга и работы с 3D. Система интегрируется с Nuke, DaVinci Resolve, Blender, Adobe Premiere Pro, Final Cut Pro и CapCut на платформах macOS и Windows. Продукт использует подписки Claude или ChatGPT, а также предлагает бесплатный тариф для задач, не требующих облачной генерации.\n\n#ПО #Beeble #видео",
+   "orig": "Beeble Agent",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Beeble-Agent-01-ui-workflow-hybrid-filmmaking.jpeg",
+   "source": "Newsshooter",
+   "tg_id": 306,
+   "url": "https://www.newsshooter.com/2026/12/18/beeble-agent/",
+   "plink": [
+    "Beeble Agent",
+    "https://beeble.ai/"
+   ],
+   "ts": "2026-12-19T05:44:06.828258+00:00"
   }
  ],
  "fails": {},
@@ -2962,9 +2977,21 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "beeble.ai": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "docs.beeble.ai": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797657806.534158,
+ "last_post_ts": 1797659046.8282464,
  "nav_tg": 106,
  "nav_vk": 97
 }
