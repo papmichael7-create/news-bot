@@ -932,7 +932,8 @@
   "https://www.newsshooter.com/2026/12/18/fxlion-bp-7s500-26v-489wh-high-power-v-mount-battery": "2026-12-19T03:01:25.798466+00:00",
   "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit": "2026-12-19T03:01:25.798466+00:00",
   "https://www.newsshooter.com/2026/12/18/knuckle-puck-ergonomic-camera-handle": "2026-12-19T03:01:25.798466+00:00",
-  "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2": "2026-12-19T03:01:25.798466+00:00"
+  "https://www.newsshooter.com/2026/12/18/stc-laser-shielding-sony-aps-c-v-2": "2026-12-19T03:01:25.798466+00:00",
+  "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds": "2026-12-19T03:01:25.798466+00:00"
  },
  "posted": [
   {
@@ -1854,6 +1855,20 @@
     "https://www.stcoptics.com/products/reflective-laser-shielding-clip-filter-sony-aps-c-v2?variant=67626725572761"
    ],
    "ts": "2026-12-19T05:07:13.367990+00:00"
+  },
+  {
+   "title": "Анонсирован ремешок SmallRig 2-in-1 Camera Quick Release Shoulder Strap",
+   "text": "Компания SmallRig представила ремешок SmallRig 2-in-1 Camera Quick Release Shoulder Strap с функцией трансформации из наплечного в кистевой. Система быстрой фиксации выдерживает нагрузку до 90 килограммов, а длина ремня регулируется одной рукой в пределах от 92 до 145 сантиметров. В комплект входит площадка стандарта Arca-type для установки на штатив. Стоимость новинки составляет 40 долларов.\n\n#аксессуары #SmallRig #съемка",
+   "orig": "SmallRig Says Its New 2-in-1 Camera Strap Holds 198 Pounds",
+   "image": "https://petapixel.com/assets/uploads/2026/12/SmallRig-2n1-Camera-Strap-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 305,
+   "url": "https://petapixel.com/2026/12/18/smallrig-says-its-new-2-in-1-camera-strap-holds-198-pounds/",
+   "plink": [
+    "SmallRig 2-in-1 Camera Quick Release Shoulder Strap",
+    "https://www.smallrig.com/2-in-1-camera-quick-release-shoulder-strap-wrist-strap-70kg-load-one-handed-length-adjustment.html"
+   ],
+   "ts": "2026-12-19T05:23:26.534166+00:00"
   }
  ],
  "fails": {},
@@ -1866,10 +1881,11 @@
  "discover_month": "2026-12",
  "link_domains": {
   "smallrig.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "Newsshooter",
-    "CineD"
+    "CineD",
+    "Equipment | PetaPixel"
    ]
   },
   "theringer.com": {
@@ -2948,7 +2964,7 @@
    ]
   }
  },
- "last_post_ts": 1797656833.3679817,
+ "last_post_ts": 1797657806.534158,
  "nav_tg": 106,
  "nav_vk": 97
 }
