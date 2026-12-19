@@ -941,7 +941,8 @@
   "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make": "2026-12-19T15:01:23.433222+00:00",
   "https://www.diyphotography.net/james-webb-detects-universes-first-stars-in-an-ancient-galaxy": "2026-12-19T15:01:23.433222+00:00",
   "https://www.diyphotography.net/nikon-z6iii-review": "2026-12-19T15:01:23.433222+00:00",
-  "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off": "2026-12-19T15:01:23.433222+00:00"
+  "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off": "2026-12-19T15:01:23.433222+00:00",
+  "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook": "2026-12-19T15:01:23.433222+00:00"
  },
  "posted": [
   {
@@ -1877,6 +1878,17 @@
    "url": "https://www.provideocoalition.com/sony-fx5-stock-availability/",
    "plink": null,
    "ts": "2026-12-19T06:21:33.929038+00:00"
+  },
+  {
+   "title": "Фотограф Клей Кук провел масштабную студийную съемку кампании Tempur-Pedic",
+   "text": "Луисвильский фотограф Клей Кук завершил крупную 12-дневную студийную производственную кампанию для матрасного бренда Tempur-Pedic с бюджетом в шесть цифр. Для эффективного создания тысяч кадров без использования искусственного интеллекта команда применила необычную схему из пяти одновременно работающих камер. Проект потребовал сложной предварительной подготовки, включая детальную документацию световых схем и выстраивание фиксированных позиций для съемки в двух декорированных интерьерах.\n\n#опыт #реклама #съемка",
+   "orig": "Photographer’s Journal: Creating Tempur-Pedic’s Massive Campaign With No AI",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Tempur-Pedic32.jpg",
+   "source": "DIY Photography",
+   "tg_id": 309,
+   "url": "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook/",
+   "plink": null,
+   "ts": "2026-12-19T16:00:07.096187+00:00"
   }
  ],
  "fails": {},
@@ -2982,9 +2994,63 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "wonderfulmachine.com": {
+   "n": 3,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "clay-cook.com": {
+   "n": 2,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "nadusfilms.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "ryangrantphoto.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "11elevenpro.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "photographerssidekick.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "jordanhartley.ca": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "lukefranke.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "claycookphoto.com": {
+   "n": 2,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1797661293.9290302,
+ "last_post_ts": 1797696007.0961764,
  "nav_tg": 106,
  "nav_vk": 97
 }
