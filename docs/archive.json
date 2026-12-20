@@ -1,5 +1,17 @@
 [
  {
+  "title": "Nikon запатентовала четырехслойный сенсор для работы на разных частотах кадров",
+  "text": "Компания Nikon опубликовала патент на четырехслойный стековый CMOS-сенсор, способный обрабатывать разные группы пикселей на нескольких частотах кадров одновременно. Технология позволяет анализировать выбранные участки изображения с повышенной частотой, независимо регулировать экспозицию и выполнять вычислительные задачи прямо на уровне датчика. Новая архитектура может найти применение в будущих беззеркальных и кинокамерах бренда.\n\n#камеры #Nikon #видео",
+  "orig": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
+  "source": "Y.M.Cinema Magazine",
+  "ts": "2026-12-20T12:41:28.297118+00:00",
+  "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Patents-a-Four-Layer-Image-Sensor-for-Multiple-Frame-Rates-Simultaneously.001.webp",
+  "url": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
+  "plink": null,
+  "tg_id": 316,
+  "slug": "2026-12-20-nikon-zapatentovala-chetyrehsloynyy-sensor-dlya-raboty-na-raznyh-chast-13072"
+ },
+ {
   "title": "Релиз плагина кинематографической эмуляции плёнки EMUL8 V4",
   "text": "Компания CINEM8 представила плагин **EMUL8 V4** для DaVinci Resolve и Final Cut Pro, переписанный в виде нативных OFX-модулей для повышения скорости рендеринга. Новая версия расширяет библиотеку с 15 устаревших образов до 37, включая 20 реальных типов киноплёнки вроде Kodak Vision3 500T. Стоимость лицензии Creator начинается от 149 евро при разовой покупке с пожизненными обновлениями.\n\n#ПО #EMUL8 #видео",
   "orig": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
