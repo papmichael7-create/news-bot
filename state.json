@@ -944,7 +944,8 @@
   "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off": "2026-12-19T15:01:23.433222+00:00",
   "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook": "2026-12-19T15:01:23.433222+00:00",
   "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026": "2026-12-19T18:01:25.056851+00:00",
-  "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart": "2026-12-20T03:01:30.224167+00:00"
+  "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart": "2026-12-20T03:01:30.224167+00:00",
+  "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery": "2026-12-20T03:01:30.224167+00:00"
  },
  "posted": [
   {
@@ -1872,6 +1873,17 @@
     "https://shop.fookuspookus.ee/products/lazycart/"
    ],
    "ts": "2026-12-20T04:08:08.514776+00:00"
+  },
+  {
+   "title": "Анонс компактного аккумулятора DigitalFoto x Photoolex VB79 V-Mount",
+   "text": "Компании DigitalFoto и Photoolex выпустили карманный аккумулятор VB79 V-Mount емкостью 79 Втч с общей выходной мощностью 500 Вт. Новинка оснащена портом USB-C с поддержкой 100 Вт, разъемами D-Tap, USB-A и DC-выходами, а также цветным 1,54-дюймовым дисплеем и встроенным светом. Устройство доступно по цене 109 долларов США.\n\n#аккумуляторы #DigitalFoto #съемка",
+   "orig": "DigitalFoto × Photoolex VB79 V-Mount Battery",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/battery-6.jpg",
+   "source": "Newsshooter",
+   "tg_id": 311,
+   "url": "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/",
+   "plink": null,
+   "ts": "2026-12-20T04:29:37.506473+00:00"
   }
  ],
  "fails": {},
@@ -3039,7 +3051,7 @@
    ]
   }
  },
- "last_post_ts": 1797739688.5147667,
+ "last_post_ts": 1797740977.5064628,
  "nav_tg": 106,
  "nav_vk": 97
 }
