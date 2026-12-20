@@ -954,7 +954,8 @@
   "https://www.dpreview.com/samples/hasselblads-65mm-f1-7-medium-format-lens-is-beautiful-with-a-quirk": "2026-12-20T15:01:52.680510+00:00",
   "https://www.dpreview.com/opinion/my-photo-of-the-year-richard-butler": "2026-12-20T15:01:52.680510+00:00",
   "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry": "2026-12-20T15:01:52.680510+00:00",
-  "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c": "2026-12-20T18:01:46.668365+00:00"
+  "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c": "2026-12-20T18:01:46.668365+00:00",
+  "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal": "2026-12-20T18:01:46.668365+00:00"
  },
  "posted": [
   {
@@ -1935,6 +1936,20 @@
    "url": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
    "plink": null,
    "ts": "2026-12-20T12:41:28.297118+00:00"
+  },
+  {
+   "title": "Приложение AaronFilm для iPhone симулирует физику пленки на уровне кристаллов",
+   "text": "Разработчик Аарон Расмуссен выпустил бесплатное приложение AaronFilm для iPhone, которое вместо применения фильтров симулирует физический процесс экспонирования и проявки 35мм негатива на основе RAW-данных. Программа рассчитывает структуру каждого кристалла и слоя пленки, что требует значительных вычислительных ресурсов и времени на обработку одного кадра. Стоимость разового апгрейда до версии Pro составляет 5 долларов или 6 евро в немецком App Store.\n\n#ПО #AaronFilm #фото",
+   "orig": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
+   "image": "https://www.cined.com/content/uploads/2026/12/aanalog-aaronfilm-iphone-app-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 318,
+   "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+   "plink": [
+    "AaronFilm",
+    "https://apps.apple.com/us/app/aaronfilm/id6834455803"
+   ],
+   "ts": "2026-12-20T18:33:14.341811+00:00"
   }
  ],
  "fails": {},
@@ -3112,9 +3127,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "aanalog.co": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797770488.2971106,
+ "last_post_ts": 1797791594.3417997,
  "nav_tg": 106,
  "nav_vk": 97
 }

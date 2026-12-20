@@ -1,5 +1,20 @@
 [
  {
+  "title": "Приложение AaronFilm для iPhone симулирует физику пленки на уровне кристаллов",
+  "text": "Разработчик Аарон Расмуссен выпустил бесплатное приложение AaronFilm для iPhone, которое вместо применения фильтров симулирует физический процесс экспонирования и проявки 35мм негатива на основе RAW-данных. Программа рассчитывает структуру каждого кристалла и слоя пленки, что требует значительных вычислительных ресурсов и времени на обработку одного кадра. Стоимость разового апгрейда до версии Pro составляет 5 долларов или 6 евро в немецком App Store.\n\n#ПО #AaronFilm #фото",
+  "orig": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
+  "source": "CineD",
+  "ts": "2026-12-20T18:33:14.341811+00:00",
+  "image": "https://www.cined.com/content/uploads/2026/12/aanalog-aaronfilm-iphone-app-featured-300x169.jpg",
+  "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
+  "plink": [
+   "AaronFilm",
+   "https://apps.apple.com/us/app/aaronfilm/id6834455803"
+  ],
+  "tg_id": 318,
+  "slug": "2026-12-20-prilozhenie-aaronfilm-dlya-iphone-simuliruet-fiziku-plenki-na-urovne-k-efd49"
+ },
+ {
   "title": "Nikon запатентовала четырехслойный сенсор для работы на разных частотах кадров",
   "text": "Компания Nikon опубликовала патент на четырехслойный стековый CMOS-сенсор, способный обрабатывать разные группы пикселей на нескольких частотах кадров одновременно. Технология позволяет анализировать выбранные участки изображения с повышенной частотой, независимо регулировать экспозицию и выполнять вычислительные задачи прямо на уровне датчика. Новая архитектура может найти применение в будущих беззеркальных и кинокамерах бренда.\n\n#камеры #Nikon #видео",
   "orig": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
