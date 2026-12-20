@@ -943,7 +943,8 @@
   "https://www.diyphotography.net/nikon-z6iii-review": "2026-12-19T15:01:23.433222+00:00",
   "https://petapixel.com/2026/12/19/we-retested-the-fujifilm-x-t6-autofocus-performance-with-boost-mode-on-and-off": "2026-12-19T15:01:23.433222+00:00",
   "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook": "2026-12-19T15:01:23.433222+00:00",
-  "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026": "2026-12-19T18:01:25.056851+00:00"
+  "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026": "2026-12-19T18:01:25.056851+00:00",
+  "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart": "2026-12-20T03:01:30.224167+00:00"
  },
  "posted": [
   {
@@ -1857,6 +1858,20 @@
    "url": "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook/",
    "plink": null,
    "ts": "2026-12-19T16:00:07.096187+00:00"
+  },
+  {
+   "title": "Анонсирован электропривод FOOKUS POOKUS LazyCart для съемочных тележек",
+   "text": "Компания FOOKUS POOKUS представила комплект электропривода FOOKUS POOKUS LazyCart, который устанавливается на совместимые съемочные тележки Magliner Junior и Senior. Система оснащена двумя моторами по 250W, управляется с помощью курка на ручке и работает от аккумуляторов стандартов V-Lock, Gold Mount или B-Mount (Gold Mount Plus доступна по запросу). Новинка доступна для предзаказа по цене 1490 евро.\n\n#грип #FOOKUSPOOKUS #кино",
+   "orig": "FOOKUS POOKUS LazyCart",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Cart.jpg",
+   "source": "Newsshooter",
+   "tg_id": 310,
+   "url": "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart/",
+   "plink": [
+    "FOOKUS POOKUS LazyCart",
+    "https://shop.fookuspookus.ee/products/lazycart/"
+   ],
+   "ts": "2026-12-20T04:08:08.514776+00:00"
   }
  ],
  "fails": {},
@@ -3016,9 +3031,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "shop.fookuspookus.ee": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797696007.0961764,
+ "last_post_ts": 1797739688.5147667,
  "nav_tg": 106,
  "nav_vk": 97
 }
