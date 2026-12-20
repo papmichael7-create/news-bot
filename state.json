@@ -955,7 +955,8 @@
   "https://www.dpreview.com/opinion/my-photo-of-the-year-richard-butler": "2026-12-20T15:01:52.680510+00:00",
   "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry": "2026-12-20T15:01:52.680510+00:00",
   "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c": "2026-12-20T18:01:46.668365+00:00",
-  "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal": "2026-12-20T18:01:46.668365+00:00"
+  "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal": "2026-12-20T18:01:46.668365+00:00",
+  "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity": "2026-12-20T18:01:46.668365+00:00"
  },
  "posted": [
   {
@@ -1950,6 +1951,17 @@
     "https://apps.apple.com/us/app/aaronfilm/id6834455803"
    ],
    "ts": "2026-12-20T18:33:14.341811+00:00"
+  },
+  {
+   "title": "Hasselblad представила объектив XCD 65mm f/1.7 E",
+   "text": "Компания Hasselblad анонсировала объектив Hasselblad XCD 65mm f/1.7 E для средноформатных камер. Новинка стала первым светосильным объективом бренда с диафрагмой f/1.7 и системой автофокусировки на базе линейного мотора с голосовой катушкой. Объектив обеспечивает эквивалентное фокусное расстояние около 50 мм и открывает новую серию оптики компании.\n\n#оптика #Hasselblad #фото",
+   "orig": "Hasselblad In 2026: Quality Without Quantity",
+   "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-recap-2026-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 319,
+   "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
+   "plink": null,
+   "ts": "2026-12-20T20:12:56.392931+00:00"
   }
  ],
  "fails": {},
@@ -2278,7 +2290,7 @@
    ]
   },
   "depositphotos.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -3135,7 +3147,7 @@
    ]
   }
  },
- "last_post_ts": 1797791594.3417997,
+ "last_post_ts": 1797797576.3929236,
  "nav_tg": 106,
  "nav_vk": 97
 }
