@@ -1,5 +1,20 @@
 [
  {
+  "title": "Релиз плагина кинематографической эмуляции плёнки EMUL8 V4",
+  "text": "Компания CINEM8 представила плагин **EMUL8 V4** для DaVinci Resolve и Final Cut Pro, переписанный в виде нативных OFX-модулей для повышения скорости рендеринга. Новая версия расширяет библиотеку с 15 устаревших образов до 37, включая 20 реальных типов киноплёнки вроде Kodak Vision3 500T. Стоимость лицензии Creator начинается от 149 евро при разовой покупке с пожизненными обновлениями.\n\n#ПО #EMUL8 #видео",
+  "orig": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
+  "source": "Newsshooter",
+  "ts": "2026-12-20T06:51:23.380572+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/EMUL8.jpg",
+  "url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
+  "plink": [
+   "EMUL8 V4",
+   "https://cinem8.co/"
+  ],
+  "tg_id": 315,
+  "slug": "2026-12-20-reliz-plagina-kinematograficheskoy-emulyatsii-plenki-emul8-v4-5b790"
+ },
+ {
   "title": "Анонсировано бесплaтное ПО AstroStakr для обработки астрофото",
   "text": "Вышло новое бесплатное приложение AstroStakr для калибровки, стекинга и постобработки астрономических снимков на ПК. Программа объединяет инструменты работы с фонами, цветом и мозаиками в едином рабочем пространстве без использования генеративного искусственного интеллекта. Релиз доступен для систем Windows и Mac, с поддержкой Linux в будущем.\n\n#ПО #AstroStakr #фото",
   "orig": "AstroStakr: Astrophotography Processing Software with No Generative AI",

@@ -948,7 +948,8 @@
   "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery": "2026-12-20T03:01:30.224167+00:00",
   "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter": "2026-12-20T03:01:30.224167+00:00",
   "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp": "2026-12-20T03:01:30.224167+00:00",
-  "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai": "2026-12-20T03:01:30.224167+00:00"
+  "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai": "2026-12-20T03:01:30.224167+00:00",
+  "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro": "2026-12-20T06:01:19.369659+00:00"
  },
  "posted": [
   {
@@ -1915,6 +1916,20 @@
     "https://www.astrostakr.com/"
    ],
    "ts": "2026-12-20T05:33:57.716536+00:00"
+  },
+  {
+   "title": "Релиз плагина кинематографической эмуляции плёнки EMUL8 V4",
+   "text": "Компания CINEM8 представила плагин **EMUL8 V4** для DaVinci Resolve и Final Cut Pro, переписанный в виде нативных OFX-модулей для повышения скорости рендеринга. Новая версия расширяет библиотеку с 15 устаревших образов до 37, включая 20 реальных типов киноплёнки вроде Kodak Vision3 500T. Стоимость лицензии Creator начинается от 149 евро при разовой покупке с пожизненными обновлениями.\n\n#ПО #EMUL8 #видео",
+   "orig": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/EMUL8.jpg",
+   "source": "Newsshooter",
+   "tg_id": 315,
+   "url": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
+   "plink": [
+    "EMUL8 V4",
+    "https://cinem8.co/"
+   ],
+   "ts": "2026-12-20T06:51:23.380572+00:00"
   }
  ],
  "fails": {},
@@ -3086,9 +3101,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "cinem8.co": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797744837.716525,
+ "last_post_ts": 1797749483.3805637,
  "nav_tg": 106,
  "nav_vk": 97
 }
