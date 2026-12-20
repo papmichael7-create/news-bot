@@ -945,7 +945,8 @@
   "https://www.diyphotography.net/tempur-pedic-campaign-clay-cook": "2026-12-19T15:01:23.433222+00:00",
   "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026": "2026-12-19T18:01:25.056851+00:00",
   "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart": "2026-12-20T03:01:30.224167+00:00",
-  "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery": "2026-12-20T03:01:30.224167+00:00"
+  "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery": "2026-12-20T03:01:30.224167+00:00",
+  "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter": "2026-12-20T03:01:30.224167+00:00"
  },
  "posted": [
   {
@@ -1884,6 +1885,17 @@
    "url": "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery/",
    "plink": null,
    "ts": "2026-12-20T04:29:37.506473+00:00"
+  },
+  {
+   "title": "Анонсирован адаптер Matrix 2500 Quick Release Truss Clamp Adapter для приборов NANLUX",
+   "text": "Компания NANLUX представила крепежное решение для приборов Matrix 2500B и Matrix 2500C. Адаптер Matrix 2500 Quick Release Truss Clamp Adapter (AS-TCA-MT25) поддерживает нагрузку до 200 килограммов и позволяет объединять несколько осветительных приборов в массивы. Дата поступления в продажу и стоимость устройства пока не объявлены.\n\n#свет #NANLUX #кино",
+   "orig": "NANLUX Matrix 2500 Quick Release Truss Clamp Adapter",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NANLUX.jpg",
+   "source": "Newsshooter",
+   "tg_id": 312,
+   "url": "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter/",
+   "plink": null,
+   "ts": "2026-12-20T04:52:06.143374+00:00"
   }
  ],
  "fails": {},
@@ -3051,7 +3063,7 @@
    ]
   }
  },
- "last_post_ts": 1797740977.5064628,
+ "last_post_ts": 1797742326.1433663,
  "nav_tg": 106,
  "nav_vk": 97
 }
