@@ -953,7 +953,8 @@
   "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates": "2026-12-20T12:01:51.253294+00:00",
   "https://www.dpreview.com/samples/hasselblads-65mm-f1-7-medium-format-lens-is-beautiful-with-a-quirk": "2026-12-20T15:01:52.680510+00:00",
   "https://www.dpreview.com/opinion/my-photo-of-the-year-richard-butler": "2026-12-20T15:01:52.680510+00:00",
-  "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry": "2026-12-20T15:01:52.680510+00:00"
+  "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry": "2026-12-20T15:01:52.680510+00:00",
+  "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c": "2026-12-20T18:01:46.668365+00:00"
  },
  "posted": [
   {
@@ -1938,9 +1939,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 2
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W51",
