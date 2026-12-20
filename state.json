@@ -947,7 +947,8 @@
   "https://www.newsshooter.com/2026/12/19/fookus-pookus-lazycart": "2026-12-20T03:01:30.224167+00:00",
   "https://www.newsshooter.com/2026/12/19/digitalfoto-x-photoolex-vb79-v-mount-battery": "2026-12-20T03:01:30.224167+00:00",
   "https://www.newsshooter.com/2026/12/19/nanlux-matrix-2500-quick-release-truss-clamp-adapter": "2026-12-20T03:01:30.224167+00:00",
-  "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp": "2026-12-20T03:01:30.224167+00:00"
+  "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp": "2026-12-20T03:01:30.224167+00:00",
+  "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai": "2026-12-20T03:01:30.224167+00:00"
  },
  "posted": [
   {
@@ -1911,6 +1912,20 @@
     "https://gripfilm.com/products/16mm-5-8-super-mini-gobo-clamp"
    ],
    "ts": "2026-12-20T05:10:24.732990+00:00"
+  },
+  {
+   "title": "Анонсировано бесплaтное ПО AstroStakr для обработки астрофото",
+   "text": "Вышло новое бесплатное приложение AstroStakr для калибровки, стекинга и постобработки астрономических снимков на ПК. Программа объединяет инструменты работы с фонами, цветом и мозаиками в едином рабочем пространстве без использования генеративного искусственного интеллекта. Релиз доступен для систем Windows и Mac, с поддержкой Linux в будущем.\n\n#ПО #AstroStakr #фото",
+   "orig": "AstroStakr: Astrophotography Processing Software with No Generative AI",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/AstroStakr-cover.jpg",
+   "source": "DIY Photography",
+   "tg_id": 314,
+   "url": "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai/",
+   "plink": [
+    "AstroStakr",
+    "https://www.astrostakr.com/"
+   ],
+   "ts": "2026-12-20T05:33:57.716536+00:00"
   }
  ],
  "fails": {},
@@ -3076,9 +3091,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "astrostakr.com": {
+   "n": 2,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1797743424.7329805,
+ "last_post_ts": 1797744837.716525,
  "nav_tg": 106,
  "nav_vk": 97
 }
