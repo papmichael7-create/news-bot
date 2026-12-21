@@ -956,7 +956,10 @@
   "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry": "2026-12-20T15:01:52.680510+00:00",
   "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c": "2026-12-20T18:01:46.668365+00:00",
   "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal": "2026-12-20T18:01:46.668365+00:00",
-  "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity": "2026-12-20T18:01:46.668365+00:00"
+  "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity": "2026-12-20T18:01:46.668365+00:00",
+  "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review": "2026-12-21T03:01:25.288276+00:00",
+  "https://www.diyphotography.net/roman-telescope-captures-galaxy-cluster-abell-3128-a-deep-dive": "2026-12-21T03:01:25.288276+00:00",
+  "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter": "2026-12-21T03:01:25.288276+00:00"
  },
  "posted": [
   {
@@ -1966,9 +1969,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W51",
