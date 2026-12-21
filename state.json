@@ -974,7 +974,8 @@
   "https://www.provideocoalition.com/tilta-speed-pan-cine-rigging-kit": "2026-12-21T15:01:18.139375+00:00",
   "https://britishcinematographer.co.uk/nanlite-introduces-mr-1-compact-rear-camera-selfie-light": "2026-12-21T15:01:18.139375+00:00",
   "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror": "2026-12-21T15:01:18.139375+00:00",
-  "https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras": "2026-12-21T15:01:18.139375+00:00"
+  "https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras": "2026-12-21T15:01:18.139375+00:00",
+  "https://www.provideocoalition.com/you-can-use-substance-in-after-effects-and-its-less-scary-than-it-sounds": "2026-12-21T15:01:18.139375+00:00"
  },
  "posted": [
   {
@@ -1966,6 +1967,17 @@
    "url": "https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras/",
    "plink": null,
    "ts": "2026-12-21T15:52:28.638511+00:00"
+  },
+  {
+   "title": "Интеграция Substance 3D и After Effects для моушн-дизайна",
+   "text": "Инструменты Substance 3D интегрируются в After Effects, позволяя работать с трехмерной графикой. Моушн-дизайнерам доступна библиотека готовых материалов и моделей, а также функция Substance Sampler для создания текстур по фотографиям. Процесс включает прямую передачу объектов в проектную панель и настройку освещения через осветительные изображения.\n\n#ПО #Adobe #видео",
+   "orig": "You Can Use Substance in After Effects, and It’s Less Scary Than It Sounds",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/adobefeature1219.png",
+   "source": "ProVideo Coalition",
+   "tg_id": 327,
+   "url": "https://www.provideocoalition.com/you-can-use-substance-in-after-effects-and-its-less-scary-than-it-sounds/",
+   "plink": null,
+   "ts": "2026-12-21T16:29:29.671821+00:00"
   }
  ],
  "fails": {},
@@ -2023,7 +2035,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 33,
+   "n": 34,
    "src": [
     "ProVideo Coalition"
    ]
@@ -2640,9 +2652,10 @@
    ]
   },
   "adobe.com": {
-   "n": 2,
+   "n": 3,
    "src": [
-    "No Film School"
+    "No Film School",
+    "ProVideo Coalition"
    ]
   },
   "stock.adobe.com": {
@@ -3211,7 +3224,7 @@
    ]
   }
  },
- "last_post_ts": 1797868348.6385007,
+ "last_post_ts": 1797870569.671812,
  "nav_tg": 106,
  "nav_vk": 97
 }
