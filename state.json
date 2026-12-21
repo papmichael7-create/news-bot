@@ -965,7 +965,8 @@
   "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00",
   "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00",
   "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography": "2026-12-21T09:01:23.073969+00:00",
-  "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control": "2026-12-21T12:02:10.351088+00:00"
+  "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control": "2026-12-21T12:02:10.351088+00:00",
+  "https://britishcinematographer.co.uk/alex-grigoras": "2026-12-21T12:02:10.351088+00:00"
  },
  "posted": [
   {
@@ -1943,6 +1944,17 @@
     "https://store.qysea.com/products/fifish-v-evo"
    ],
    "ts": "2026-12-21T11:02:39.396922+00:00"
+  },
+  {
+   "title": "Интервью с оператором Алексом Григорасом о профессии и фильмографии",
+   "text": "Кинооператор Алекс Григорас рассказал о своем творческом пути, учебе в London Film School и опыте работы на независимых проектах. В интервью он поделился подходами к визуальному повествованию, сложностями совмещения работы оператора и колориста, а также опытом съемонок картины Salvation.\n\n#опыт #фильм #кино",
+   "orig": "Alex Grigoras",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/11/alex-grigoas.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 324,
+   "url": "https://britishcinematographer.co.uk/alex-grigoras/",
+   "plink": null,
+   "ts": "2026-12-21T13:12:59.817340+00:00"
   }
  ],
  "fails": {},
@@ -3184,7 +3196,7 @@
    ]
   }
  },
- "last_post_ts": 1797850959.3969111,
+ "last_post_ts": 1797858779.8173304,
  "nav_tg": 106,
  "nav_vk": 97
 }
