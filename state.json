@@ -964,20 +964,10 @@
   "https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c": "2026-12-21T09:01:23.073969+00:00",
   "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00",
   "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00",
-  "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography": "2026-12-21T09:01:23.073969+00:00"
+  "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography": "2026-12-21T09:01:23.073969+00:00",
+  "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control": "2026-12-21T12:02:10.351088+00:00"
  },
  "posted": [
-  {
-   "title": "FUJIFILM предупреждает об аннулировании гарантии из-за измененных прошивок",
-   "text": "Компания FUJIFILM выпустила официальное предупреждение об использовании неофициальных прошивок и модифицирующих инструментов для цифровых камер. Использование стороннего ПО может привести к аннулированию ограниченной гарантии и отказу в проведении гарантийного ремонта. Ранее аналогичные заявления сделали компании Ricoh и Sony.\n\n#ПО #FUJIFILM #видео",
-   "orig": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
-   "image": "https://www.cined.com/content/uploads/2026/12/fujifilm-modified-firmware-warning-featured-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 238,
-   "url": "https://www.cined.com/fujifilm-warns-against-modified-firmware-warranty-may-be-voided-repairs-can-be-refused/",
-   "plink": null,
-   "ts": "2026-12-14T10:04:51.521083+00:00"
-  },
   {
    "title": "Film London и Creative Zero представили новые меры по декарбонизации производства",
    "text": "Инициатива The Fuel Project в рамках своего третьего отчета предложила ввести на съемочных площадках должность ответственного за управление энергопотреблением. Новые рекомендации направлены на оптимизацию расходов на топливо и внедрение устойчивых стандартов в киноиндустрии. Документ подготовлен при поддержке Amazon MGM Studios, ITV Studios и Netflix.\n\n#индустрия #FilmLondon #кино",
@@ -1957,7 +1947,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://deitymic.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W51",
