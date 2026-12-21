@@ -963,7 +963,8 @@
   "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders": "2026-12-21T03:01:25.288276+00:00",
   "https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c": "2026-12-21T09:01:23.073969+00:00",
   "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00",
-  "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00"
+  "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00",
+  "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography": "2026-12-21T09:01:23.073969+00:00"
  },
  "posted": [
   {
@@ -1938,6 +1939,20 @@
    "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
    "plink": null,
    "ts": "2026-12-21T09:31:58.749693+00:00"
+  },
+  {
+   "title": "Анонс подводного дрона FIFISH V-EVO для съемки",
+   "text": "Компания QYSEA выпустила подводный дрон FIFISH V-EVO, предназначенный для дистанционной съемки под водой. Устройство поддерживает запись видео в разрешении 4K с частотой до 60 кадров в секунду и оснащено встроенной подсветкой на 5000 люмен. Стандартный комплект оценивается в 1399 долларов США, а акционная цена составляет 1287 долларов.\n\n#дроны #QYSEA #видео",
+   "orig": "FIFISH V-EVO: An Underwater Drone for Photography and Filmmaking",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Hero-Pic.jpg",
+   "source": "DIY Photography",
+   "tg_id": 323,
+   "url": "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography/",
+   "plink": [
+    "FIFISH V-EVO",
+    "https://store.qysea.com/products/fifish-v-evo"
+   ],
+   "ts": "2026-12-21T11:02:39.396922+00:00"
   }
  ],
  "fails": {},
@@ -3169,9 +3184,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "store.qysea.com": {
+   "n": 2,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1797845518.7496831,
+ "last_post_ts": 1797850959.3969111,
  "nav_tg": 106,
  "nav_vk": 97
 }
