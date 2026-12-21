@@ -960,7 +960,9 @@
   "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review": "2026-12-21T03:01:25.288276+00:00",
   "https://www.diyphotography.net/roman-telescope-captures-galaxy-cluster-abell-3128-a-deep-dive": "2026-12-21T03:01:25.288276+00:00",
   "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter": "2026-12-21T03:01:25.288276+00:00",
-  "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders": "2026-12-21T03:01:25.288276+00:00"
+  "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders": "2026-12-21T03:01:25.288276+00:00",
+  "https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c": "2026-12-21T09:01:23.073969+00:00",
+  "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00"
  },
  "posted": [
   {
@@ -1928,9 +1930,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.tvtechnology.com/feeds/tag/ibc-show": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W51",
