@@ -959,7 +959,8 @@
   "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity": "2026-12-20T18:01:46.668365+00:00",
   "https://www.newsshooter.com/2026/12/20/samsung-2tb-p7-usb4-portable-ssd-review": "2026-12-21T03:01:25.288276+00:00",
   "https://www.diyphotography.net/roman-telescope-captures-galaxy-cluster-abell-3128-a-deep-dive": "2026-12-21T03:01:25.288276+00:00",
-  "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter": "2026-12-21T03:01:25.288276+00:00"
+  "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter": "2026-12-21T03:01:25.288276+00:00",
+  "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders": "2026-12-21T03:01:25.288276+00:00"
  },
  "posted": [
   {
@@ -1965,6 +1966,17 @@
    "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
    "plink": null,
    "ts": "2026-12-20T20:12:56.392931+00:00"
+  },
+  {
+   "title": "Камеры и форматы фильмов претендентов на Оскар 2027",
+   "text": "Академия кинематографических искусств и наук опубликовала шорт-лист претендентов в категории «Лучшая операторская работа» на 99-й церемонии «Оскар». Из двадцати отобранных картин семь сняты преимущественно на пленку различных форматов, включая IMAX и VistaVision, а пять проектов созданы на цифровые камеры ARRI. Также в список вошли фильмы, снятые на технику Sony и RED.\n\n#индустрия #фильм #кино",
+   "orig": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
+   "image": "https://www.cined.com/content/uploads/2026/11/camerimage-2026-disclosure-day-janusz-kaminski-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 320,
+   "url": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
+   "plink": null,
+   "ts": "2026-12-21T04:53:09.838296+00:00"
   }
  ],
  "fails": {},
@@ -2263,7 +2275,7 @@
    ]
   },
   "theasc.com": {
-   "n": 5,
+   "n": 6,
    "src": [
     "CineD",
     "British Cinematographer",
@@ -2278,7 +2290,7 @@
    ]
   },
   "arri.com": {
-   "n": 5,
+   "n": 6,
    "src": [
     "CineD",
     "No Film School",
@@ -2341,20 +2353,20 @@
    ]
   },
   "kodak.com": {
-   "n": 1,
+   "n": 4,
    "src": [
     "CineD"
    ]
   },
   "indiewire.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "CineD",
     "No Film School"
    ]
   },
   "panavision.com": {
-   "n": 4,
+   "n": 6,
    "src": [
     "CineD",
     "Newsshooter"
@@ -2868,7 +2880,7 @@
    ]
   },
   "screendaily.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -3148,9 +3160,45 @@
    "src": [
     "CineD"
    ]
+  },
+  "press.oscars.org": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "hollywoodreporter.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "afcinema.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "esquire.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "cinelab.co.uk": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "sony-cinematography.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797797576.3929236,
+ "last_post_ts": 1797828789.8382857,
  "nav_tg": 106,
  "nav_vk": 97
 }
