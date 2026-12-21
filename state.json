@@ -973,7 +973,8 @@
   "https://www.provideocoalition.com/frame-io-upload-links": "2026-12-21T15:01:18.139375+00:00",
   "https://www.provideocoalition.com/tilta-speed-pan-cine-rigging-kit": "2026-12-21T15:01:18.139375+00:00",
   "https://britishcinematographer.co.uk/nanlite-introduces-mr-1-compact-rear-camera-selfie-light": "2026-12-21T15:01:18.139375+00:00",
-  "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror": "2026-12-21T15:01:18.139375+00:00"
+  "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror": "2026-12-21T15:01:18.139375+00:00",
+  "https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras": "2026-12-21T15:01:18.139375+00:00"
  },
  "posted": [
   {
@@ -1954,6 +1955,17 @@
     "https://www.nanlite.com/"
    ],
    "ts": "2026-12-21T15:17:38.124383+00:00"
+  },
+  {
+   "title": "Canon запатентовала многоосевой механизм дисплея для будущих камер EOS",
+   "text": "Компания Canon опубликовала патент на конструкцию экрана, сочетающую возможности наклонного и полностью поворотного дисплеев в компактном корпусе. Разработка решает задачу совмещения двух типов подвижности экрана без увеличения толщины камеры за счет оптимизации внутренних электрических соединений и миниатюрных коаксиальных кабелей. Патент описывает инженерное решение для будущих моделей гибридных камер.\n\n#аксессуары #Canon #фото",
+   "orig": "Canon Patents a New Multi-Axis LCD Design for Future EOS Cameras",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Canon-Patents-a-New-Multi-Axis-LCD-Design-for-Future-EOS-Cameras.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 326,
+   "url": "https://ymcinema.com/2026/12/21/canon-multi-axis-lcd-patent-future-eos-cameras/",
+   "plink": null,
+   "ts": "2026-12-21T15:52:28.638511+00:00"
   }
  ],
  "fails": {},
@@ -3199,7 +3211,7 @@
    ]
   }
  },
- "last_post_ts": 1797866258.1243746,
+ "last_post_ts": 1797868348.6385007,
  "nav_tg": 106,
  "nav_vk": 97
 }
