@@ -966,31 +966,15 @@
   "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00",
   "https://www.diyphotography.net/fifish-v-evo-underwater-drone-photography": "2026-12-21T09:01:23.073969+00:00",
   "https://www.cined.com/lomography-joseph-petzval-35-t-1-7-cine-lens-announced-pl-mount-seven-swirl-levels-focus-coupled-bokeh-control": "2026-12-21T12:02:10.351088+00:00",
-  "https://britishcinematographer.co.uk/alex-grigoras": "2026-12-21T12:02:10.351088+00:00"
+  "https://britishcinematographer.co.uk/alex-grigoras": "2026-12-21T12:02:10.351088+00:00",
+  "https://www.newsshooter.com/2026/12/21/nanlite-mr-1-a-compact-rear-camera-selfie-light-with-integrated-wide-angle-mirror": "2026-12-21T15:01:18.139375+00:00",
+  "https://www.newsshooter.com/2026/12/21/tilta-year-end-sale-save-up-to-39": "2026-12-21T15:01:18.139375+00:00",
+  "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera": "2026-12-21T15:01:18.139375+00:00",
+  "https://www.provideocoalition.com/frame-io-upload-links": "2026-12-21T15:01:18.139375+00:00",
+  "https://www.provideocoalition.com/tilta-speed-pan-cine-rigging-kit": "2026-12-21T15:01:18.139375+00:00",
+  "https://britishcinematographer.co.uk/nanlite-introduces-mr-1-compact-rear-camera-selfie-light": "2026-12-21T15:01:18.139375+00:00"
  },
  "posted": [
-  {
-   "title": "Film London и Creative Zero представили новые меры по декарбонизации производства",
-   "text": "Инициатива The Fuel Project в рамках своего третьего отчета предложила ввести на съемочных площадках должность ответственного за управление энергопотреблением. Новые рекомендации направлены на оптимизацию расходов на топливо и внедрение устойчивых стандартов в киноиндустрии. Документ подготовлен при поддержке Amazon MGM Studios, ITV Studios и Netflix.\n\n#индустрия #FilmLondon #кино",
-   "orig": "Film London and Creative Zero announce measures to decarbonise production",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/fuel-project.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 239,
-   "url": "https://britishcinematographer.co.uk/film-london-creative-zero-decarbonise-production/",
-   "plink": null,
-   "ts": "2026-12-14T12:22:22.079439+00:00"
-  },
-  {
-   "title": "Шведская короткометражка Your Voice снята на полнокадровую камеру Sony FX6",
-   "text": "Студенческая короткометражная лента Your Voice режиссера Александры Сухановой была снята с минимальным бюджетом в Швеции. В качестве основной съемочной техники оператор Эдвин Хаддадиан использовал полнокадровую камеру Sony FX6 в паре с винтажными объективами Type SK и опорной системой EasyRig Minimax. Международная премьера фильма на фестивалях запланирована на 2027 год.\n\n#опыт #фильм #кино",
-   "orig": "Alexandra Sukhanova / Your Voice",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/your-voice.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 240,
-   "url": "https://britishcinematographer.co.uk/alexandra-sukhanova-your-voice/",
-   "plink": null,
-   "ts": "2026-12-14T14:08:23.668670+00:00"
-  },
   {
    "title": "Fujifilm начал поставки камеры GFX ETERNA 55 в Европе",
    "text": "Компания Fujifilm начала европейские поставки кинокамеры GFX ETERNA 55 в версии без обвеса по цене 8749 евро без учета налогов. Комплект включает корпус камеры, адаптер байонета G-to-PL, аккумулятор и крышку байонета GF. Также производитель представил расширенный набор Plus Pack за 17499 евро без учета налогов, поставки которого начнутся в январе 2027 года.\n\n#камеры #Fujifilm #кино",
@@ -1959,9 +1943,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://deitymic.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W51",
