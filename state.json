@@ -964,59 +964,6 @@
  },
  "posted": [
   {
-   "title": "Обновленный Modular Hi Hat от 3D Film Parts",
-   "text": "Компания 3D Film Parts выпустила обновленную версию Modular Hi Hat для чашечных штативных голов диаметром 75 и 100 мм. Конструкция получила опциональные высокие ножки, поднимающие платформу на 15 мм для размещения длинных ручек. Стоимость обеих версий составляет 84 доллара США.\n\n#грип #3D #съемка",
-   "orig": "3D Film Parts Updated Modular Hi Hat",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/3D-Film-Parts.jpg",
-   "source": "Newsshooter",
-   "tg_id": 234,
-   "url": "https://www.newsshooter.com/2026/12/13/3d-film-parts-updated-modular-hi-hat/",
-   "plink": [
-    "Modular Hi Hat",
-    "https://www.3dfilmparts.com/products/modular-hi-hat"
-   ],
-   "ts": "2026-12-14T04:06:55.765348+00:00"
-  },
-  {
-   "title": "Объектив 7Artisans FloralBloom 23mm T2.9 PL пополнил линейку спецэффектной оптики",
-   "text": "Компания 7Artisans анонсировала полнокадровый кинообъектив 7Artisans FloralBloom 23mm T2.9 с креплением PL, предназначенный для создания искажений и эффекта сна. Новинка дополняет существующие модели серии 37mm и 57mm, обеспечивая резкий центр кадров и закрученное боке. Стоимость объектива составляет 429 долларов США, а продажи начнутся в ближайшее время.\n\n#оптика #7Artisans #кино",
-   "orig": "7Artisans FloralBloom 23mm T2.9 PL-mount",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_2c5593f1.jpg",
-   "source": "Newsshooter",
-   "tg_id": 235,
-   "url": "https://www.newsshooter.com/2026/12/13/7artisans-floralbloom-23mm-t2-9-pl-mount/",
-   "plink": null,
-   "ts": "2026-12-14T04:39:55.401528+00:00"
-  },
-  {
-   "title": "Анонсирован фильтр H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL",
-   "text": "Компания H&Y представила комбинированный фильтр RevoRing Mark ll Dark Knight VND1.5-5+ CPL, объединяющий переменный ND с диапазоном от 1.5 до 5 стопов и поляризационный фильтр. Запатентованный механизм RevoRing с подпружиненными лепестками позволяет устанавливать устройство на объективы с диаметром резьбы от 67 до 82 мм. Конструкция поддерживает магнитное крепление дополнительных аксессуаров из экосистемы Swift и защищена 22-слойным нанопокрытием. Новинка уже поступила в продажу по цене 219 долларов США.\n\n#аксессуары #HY #съемка",
-   "orig": "H&Y RevoRing Mark ll Dark Knight VND1.5-5+ CPL Filter",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_902a81bc.jpg",
-   "source": "Newsshooter",
-   "tg_id": 236,
-   "url": "https://www.newsshooter.com/2026/12/13/hy-revoring-mark-ll-dark-knight-vnd1-5-5-cpl-filter/",
-   "plink": [
-    "RevoRing Mark ll Dark Knight VND1.5-5+ CPL",
-    "https://hy-filter.com/products/h-y-revoring-markii-variable-neutral-density-circular-polarizer"
-   ],
-   "ts": "2026-12-14T05:08:21.486940+00:00"
-  },
-  {
-   "title": "Вышло обновление ПО MP Studio 4.6 для кинороботов",
-   "text": "Компания Motorized Precision выпустила большую подборку обучающих видеоматериалов по своему ПО MP Studio 4.6 для управления кинематографическими роборуками, такими как Kira, Colossus, Mia и Kino. Новая версия получила функцию неразрушающего изменения скорости, улучшенные кривые движения, прямую поддержку управления камерами Sony и Blackmagic, а также оптимизированные инструменты для работы с VFX.\n\n#роботы #MotorizedPrecision #кино",
-   "orig": "Motorized Precision MP Studio 4.6",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_aa6f1939.jpg",
-   "source": "Newsshooter",
-   "tg_id": 237,
-   "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
-   "plink": [
-    "MP Studio 4.6",
-    "https://www.motorizedprecision.com/mp-studio-pro"
-   ],
-   "ts": "2026-12-14T05:35:17.153612+00:00"
-  },
-  {
    "title": "FUJIFILM предупреждает об аннулировании гарантии из-за измененных прошивок",
    "text": "Компания FUJIFILM выпустила официальное предупреждение об использовании неофициальных прошивок и модифицирующих инструментов для цифровых камер. Использование стороннего ПО может привести к аннулированию ограниченной гарантии и отказу в проведении гарантийного ремонта. Ранее аналогичные заявления сделали компании Ricoh и Sony.\n\n#ПО #FUJIFILM #видео",
    "orig": "FUJIFILM Warns Against Modified Firmware – Warranty May Be Voided, Repairs Can Be Refused",
@@ -1981,7 +1928,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://www.tvtechnology.com/feeds/tag/ibc-show": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W51",
