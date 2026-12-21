@@ -962,7 +962,8 @@
   "https://www.newsshooter.com/2026/12/20/dji-osmo-pocket-4p-1-7x-teleconverter": "2026-12-21T03:01:25.288276+00:00",
   "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders": "2026-12-21T03:01:25.288276+00:00",
   "https://www.newsshooter.com/2026/12/20/save-1900-usd-on-the-canon-r5-c": "2026-12-21T09:01:23.073969+00:00",
-  "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00"
+  "https://www.newsshooter.com/2026/12/21/bose-quietcomfort-ultra-wireless-noise-canceling-over-ear-headphones-2nd-gen-black-on-sale-for-299-usd": "2026-12-21T09:01:23.073969+00:00",
+  "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account": "2026-12-21T09:01:23.073969+00:00"
  },
  "posted": [
   {
@@ -1926,6 +1927,17 @@
    "url": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
    "plink": null,
    "ts": "2026-12-21T04:53:09.838296+00:00"
+  },
+  {
+   "title": "Frame.io добавил функцию Upload Links для сбора файлов без регистрации",
+   "text": "Платформа Frame.io представила новую функцию Upload Links, позволяющую фрилансерам и клиентам загружать видео, аудио и документы прямо в проектную папку без создания аккаунта. Для отправки файлов достаточно перейти по ссылке, подтвердить почту одноразовым кодом и перетащить нужные данные с сохранением исходной структуры папок. Инструмент доступен в планах Pro, Team и Enterprise, но отсутствует на бесплатном тарифе и во время пробного периода.\n\n#ПО #Frameio #видео",
+   "orig": "Frame.io Upload Links Introduced – Freelancers and Clients Send Files Without an Account",
+   "image": "https://www.cined.com/content/uploads/2026/12/frame-io-upload-links-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 322,
+   "url": "https://www.cined.com/frame-io-upload-links-introduced-freelancers-and-clients-send-files-without-an-account/",
+   "plink": null,
+   "ts": "2026-12-21T09:31:58.749693+00:00"
   }
  ],
  "fails": {},
@@ -3145,9 +3157,21 @@
    "src": [
     "CineD"
    ]
+  },
+  "help.frame.io": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "frame.io": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797828789.8382857,
+ "last_post_ts": 1797845518.7496831,
  "nav_tg": 106,
  "nav_vk": 97
 }
