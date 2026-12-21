@@ -972,7 +972,8 @@
   "https://petapixel.com/2026/12/21/fujifilm-teams-up-with-bts-on-a-special-edition-instax-square-2-camera": "2026-12-21T15:01:18.139375+00:00",
   "https://www.provideocoalition.com/frame-io-upload-links": "2026-12-21T15:01:18.139375+00:00",
   "https://www.provideocoalition.com/tilta-speed-pan-cine-rigging-kit": "2026-12-21T15:01:18.139375+00:00",
-  "https://britishcinematographer.co.uk/nanlite-introduces-mr-1-compact-rear-camera-selfie-light": "2026-12-21T15:01:18.139375+00:00"
+  "https://britishcinematographer.co.uk/nanlite-introduces-mr-1-compact-rear-camera-selfie-light": "2026-12-21T15:01:18.139375+00:00",
+  "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror": "2026-12-21T15:01:18.139375+00:00"
  },
  "posted": [
   {
@@ -1939,6 +1940,20 @@
    "url": "https://britishcinematographer.co.uk/alex-grigoras/",
    "plink": null,
    "ts": "2026-12-21T13:12:59.817340+00:00"
+  },
+  {
+   "title": "NANLITE представила портативный свет mr-1 для смартфонов со встроенным зеркалом",
+   "text": "Компания NANLITE выпустила миниатюрный магнитный LED-осветитель NANLITE mr-1, совмещенный с широкоугольным зеркалом для контроля кадра при съемке на основную камеру смартфона. Устройство поддерживает три цветовые температуры, питается от телефона через USB-C и имеет функцию сквозной зарядки от пауэрбанка. Новинка уже поступила в продажу по цене 18,99 долларов.\n\n#свет #Nanlite #видео",
+   "orig": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
+   "image": "https://www.cined.com/content/uploads/2026/12/nanlite-mr-1-rear-camera-selfie-light-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 325,
+   "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
+   "plink": [
+    "NANLITE mr-1",
+    "https://www.nanlite.com/"
+   ],
+   "ts": "2026-12-21T15:17:38.124383+00:00"
   }
  ],
  "fails": {},
@@ -3176,9 +3191,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "nanlite.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797858779.8173304,
+ "last_post_ts": 1797866258.1243746,
  "nav_tg": 106,
  "nav_vk": 97
 }
