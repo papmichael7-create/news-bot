@@ -1,5 +1,17 @@
 [
  {
+  "title": "Nikon запатентовала многослойный сенсор с расчетом данных на чипе",
+  "text": "Компания Nikon получила патент на изображение датчика, состоящего из четырех слоев, который выполняет часть вычислений прямо на чипе. Основная идея заключается в частичном считывании данных: пока общий предпросмотр работает на частоте 30 кадров в секунду, зоны фокусировки считываются со скоростью 150 кадров в секунду. Это позволяет сенсору самостоятельно контролировать время накопления заряда и усиление для каждого пикселя, а также оценивать достоверность данных автофокуса.\n\n#камеры #Nikon #съемка",
+  "orig": "Nikon Patent Shows Four-Layer Stacked Sensor With 150fps Focus Regions",
+  "source": "CineD",
+  "ts": "2026-12-21T17:18:25.555509+00:00",
+  "image": "https://www.cined.com/content/uploads/2026/12/nikon-stacked-sensor-patent-featured-300x169.jpg",
+  "url": "https://www.cined.com/nikon-patent-four-layer-stacked-sensor-150fps-focus-regions/",
+  "plink": null,
+  "tg_id": 328,
+  "slug": "2026-12-21-nikon-zapatentovala-mnogosloynyy-sensor-s-raschetom-dannyh-na-chipe-73000"
+ },
+ {
   "title": "Интеграция Substance 3D и After Effects для моушн-дизайна",
   "text": "Инструменты Substance 3D интегрируются в After Effects, позволяя работать с трехмерной графикой. Моушн-дизайнерам доступна библиотека готовых материалов и моделей, а также функция Substance Sampler для создания текстур по фотографиям. Процесс включает прямую передачу объектов в проектную панель и настройку освещения через осветительные изображения.\n\n#ПО #Adobe #видео",
   "orig": "You Can Use Substance in After Effects, and It’s Less Scary Than It Sounds",
