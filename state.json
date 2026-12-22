@@ -1025,7 +1025,8 @@
   "https://nofilmschool.com/best-hans-zimmer-scores": "2026-12-22T18:01:34.749658+00:00",
   "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry": "2026-12-22T18:01:34.749658+00:00",
   "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00",
-  "https://nofilmschool.com/blackmagic-camera-update-10-4": "2026-12-22T18:01:34.749658+00:00"
+  "https://nofilmschool.com/blackmagic-camera-update-10-4": "2026-12-22T18:01:34.749658+00:00",
+  "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder": "2026-12-22T18:01:34.749658+00:00"
  },
  "posted": [
   {
@@ -2003,6 +2004,17 @@
     "https://www.blackmagicdesign.com/support/readme/b5c6b56ccaaf48d785a4240ca670f184"
    ],
    "ts": "2026-12-22T18:30:08.840525+00:00"
+  },
+  {
+   "title": "Объявлена полная программа кинофестиваля Sundance 2027",
+   "text": "Организаторы Sundance опубликовали полную программу кинофестиваля 2027 года, который впервые пройдет в Боулдере, штат Колорадо. Смотр включает 107 полнометражных фильмов, девять эпизодических проектов и 65 короткометражных работ. Мероприятие пройдет с 21 по 31 января 2027 года.\n\n#индустрия #Sundance #кино",
+   "orig": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
+   "image": "https://www.cined.com/content/uploads/2026/12/shiver-netflix-sundance-2027-sloan-prize-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 341,
+   "url": "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
+   "plink": null,
+   "ts": "2026-12-22T18:57:07.173929+00:00"
   }
  ],
  "fails": {},
@@ -2400,7 +2412,7 @@
    ]
   },
   "sundance.org": {
-   "n": 1,
+   "n": 6,
    "src": [
     "CineD"
    ]
@@ -3196,7 +3208,7 @@
    ]
   },
   "hollywoodreporter.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -3302,9 +3314,21 @@
    "src": [
     "SonyCine : Articles"
    ]
+  },
+  "lucidrealities.studio": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "festival.sundance.org": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797964208.8405159,
+ "last_post_ts": 1797965827.1739202,
  "nav_tg": 106,
  "nav_vk": 97
 }
