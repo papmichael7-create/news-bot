@@ -1013,7 +1013,8 @@
   "https://ymcinema.com/2026/12/22/canon-eos-r5-c-365-day-low-amazon": "2026-12-22T09:01:24.265180+00:00",
   "https://britishcinematographer.co.uk/bfi-imax-number-1-screen-dune-part-three": "2026-12-22T12:01:39.084377+00:00",
   "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app": "2026-12-22T12:01:39.084377+00:00",
-  "https://britishcinematographer.co.uk/gillian-anderson-to-receive-dilys-powell-award": "2026-12-22T12:01:39.084377+00:00"
+  "https://britishcinematographer.co.uk/gillian-anderson-to-receive-dilys-powell-award": "2026-12-22T12:01:39.084377+00:00",
+  "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled": "2026-12-22T12:01:39.084377+00:00"
  },
  "posted": [
   {
@@ -1966,6 +1967,17 @@
     "https://apps.apple.com/us/app/panasonic-lumix-flow/id6739859628"
    ],
    "ts": "2026-12-22T08:22:27.699883+00:00"
+  },
+  {
+   "title": "Sony отозвала предложение о покупке компании Tamron",
+   "text": "Компания Sony отозвала свое предложение о приобретении Tamron в качестве дочернего предприятия, находящегося в полной собственности. Переговоры велись с целью снижения производственных затрат, однако официальных заявлений стороны пока не сделали. На данный момент Sony владеет примерно 15.35% акций Tamron.\n\n#индустрия #Sony #кино",
+   "orig": "Sony Has Reportedly Withdrawn Its Offer to Buy Tamron",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/sony-tamron-buyout.jpg",
+   "source": "DIY Photography",
+   "tg_id": 337,
+   "url": "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled/",
+   "plink": null,
+   "ts": "2026-12-22T13:35:15.824741+00:00"
   }
  ],
  "fails": {},
@@ -3217,9 +3229,27 @@
    "src": [
     "CineD"
    ]
+  },
+  "nikkei.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "fstoppers.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
+  },
+  "tamron.com": {
+   "n": 3,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1797927747.6998734,
+ "last_post_ts": 1797946515.8247275,
  "nav_tg": 106,
  "nav_vk": 97
 }
