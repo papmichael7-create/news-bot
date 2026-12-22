@@ -1005,7 +1005,8 @@
   "https://www.provideocoalition.com/aym-sports-blackmagic-cameras": "2026-12-22T03:01:31.748166+00:00",
   "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag": "2026-12-22T03:01:31.748166+00:00",
   "https://www.blackmagicdesign.com/support/family/professional-cameras": "2026-12-22T06:01:34.969129+00:00",
-  "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel": "2026-12-22T06:01:34.969129+00:00"
+  "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel": "2026-12-22T06:01:34.969129+00:00",
+  "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates": "2026-12-22T06:01:34.969129+00:00"
  },
  "posted": [
   {
@@ -1972,6 +1973,20 @@
    "url": "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel/",
    "plink": null,
    "ts": "2026-12-22T07:10:34.577217+00:00"
+  },
+  {
+   "title": "Обновления приложений LUMIX Flow и LUMIX Lab от Panasonic",
+   "text": "Компания Panasonic выпустила обновления для приложений LUMIX Flow версии 1.8.0 и LUMIX Lab версии 3.2.0. Новые версии добавляют поддержку камеры LUMIX SHX1, а также расширяют функционал предварительного просмотра кадров и синхронизации записей со смартфоном. Оба приложения получили поддержку операционных систем iOS 27 и Android 17.\n\n#ПО #Panasonic #видео",
+   "orig": "Panasonic LUMIX Flow & LUMIX Lab App Updates",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/lumix.jpg",
+   "source": "Newsshooter",
+   "tg_id": 336,
+   "url": "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates/",
+   "plink": [
+    "LUMIX Flow",
+    "https://apps.apple.com/us/app/panasonic-lumix-flow/id6739859628"
+   ],
+   "ts": "2026-12-22T08:22:27.699883+00:00"
   }
  ],
  "fails": {},
@@ -3225,7 +3240,7 @@
    ]
   }
  },
- "last_post_ts": 1797923434.5772045,
+ "last_post_ts": 1797927747.6998734,
  "nav_tg": 106,
  "nav_vk": 97
 }
