@@ -1027,7 +1027,8 @@
   "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00",
   "https://nofilmschool.com/blackmagic-camera-update-10-4": "2026-12-22T18:01:34.749658+00:00",
   "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder": "2026-12-22T18:01:34.749658+00:00",
-  "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program": "2026-12-22T18:01:34.749658+00:00"
+  "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program": "2026-12-22T18:01:34.749658+00:00",
+  "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot": "2026-12-22T18:01:34.749658+00:00"
  },
  "posted": [
   {
@@ -2027,6 +2028,17 @@
    "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
    "plink": null,
    "ts": "2026-12-22T19:26:41.724913+00:00"
+  },
+  {
+   "title": "Особенности монтажа музыки в документальном кино",
+   "text": "Музыкальный редактор Джесси Пинигар рассказал о своем рабочем процессе на документальном проекте Capturing Bigfoot. В своей работе специалист использовал Pro Tools, CueDB и Melodyne для точной подгонки и сведения музыкальных тем. Опыт монтажа музыки в документалистике показывает важность гибкого подхода к композиторским стэмам и взаимодействию с режиссером.\n\n#ПО #фильм #звук",
+   "orig": "Inside the Invisible Art of Documentary Music Editing on Capturing Bigfoot",
+   "image": "https://nofilmschool.com/media-library/music-editor-jesse-pynigar.png?id=68978642&width=980",
+   "source": "No Film School",
+   "tg_id": 343,
+   "url": "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot",
+   "plink": null,
+   "ts": "2026-12-22T20:15:50.046542+00:00"
   }
  ],
  "fails": {},
@@ -3338,9 +3350,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "jessepynigar.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1797967601.7249043,
+ "last_post_ts": 1797970550.0465353,
  "nav_tg": 106,
  "nav_vk": 97
 }

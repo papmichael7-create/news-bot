@@ -1,5 +1,17 @@
 [
  {
+  "title": "Особенности монтажа музыки в документальном кино",
+  "text": "Музыкальный редактор Джесси Пинигар рассказал о своем рабочем процессе на документальном проекте Capturing Bigfoot. В своей работе специалист использовал Pro Tools, CueDB и Melodyne для точной подгонки и сведения музыкальных тем. Опыт монтажа музыки в документалистике показывает важность гибкого подхода к композиторским стэмам и взаимодействию с режиссером.\n\n#ПО #фильм #звук",
+  "orig": "Inside the Invisible Art of Documentary Music Editing on Capturing Bigfoot",
+  "source": "No Film School",
+  "ts": "2026-12-22T20:15:50.046542+00:00",
+  "image": "https://nofilmschool.com/media-library/music-editor-jesse-pynigar.png?id=68978642&width=980",
+  "url": "https://nofilmschool.com/jesse-pynigar-capturing-bigfoot",
+  "plink": null,
+  "tg_id": 343,
+  "slug": "2026-12-22-osobennosti-montazha-muzyki-v-dokumentalnom-kino-50889"
+ },
+ {
   "title": "Синхронизация мониторов в Adobe Premiere Pro",
   "text": "В Adobe Premiere Pro доступна функция синхронизации Source monitor и Program monitor. Данный инструмент позволяет связать воспроизведение на обоих мониторах и таймлайн для удобного сравнения правок или монтажа с референсными файлами. Эту функцию также можно назначить на горячие клавиши или вывести в виде кнопки в интерфейсе программы.\n\n#ПО #Adobe #видео",
   "orig": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
