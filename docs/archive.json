@@ -1,5 +1,20 @@
 [
  {
+  "title": "Вышло открытое ПО Osmo Film Set MCP для управления съемочным процессом через ИИ",
+  "text": "Разработчик Уилл Хоппин создал open-source софт Osmo Film Set MCP, позволяющий агентам искусственного интеллекта управлять камерами ARRI, RED и Sony. Программа дает возможность проверять статус устройств, менять настройки и запускать одновременную запись на разнородных камерах. Проект распространяется с дисклеймером об использовании на свой страх и риск.\n\n#ПО #Osmo #видео",
+  "orig": "Osmo Film Set MCP",
+  "source": "Newsshooter",
+  "ts": "2026-12-22T04:06:52.045524+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
+  "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+  "plink": [
+   "Osmo Film Set MCP",
+   "https://github.com/osmo-media/osmo-film-set-mcp"
+  ],
+  "tg_id": 330,
+  "slug": "2026-12-22-vyshlo-otkrytoe-po-osmo-film-set-mcp-dlya-upravleniya-semochnym-protse-c96e1"
+ },
+ {
   "title": "Веб-приложение Rigbox для планирования коммутации на съемочной площадке",
   "text": "Разработчики из Парижа представили <a href=\"https://rigbox.app/en\">Rigbox</a> — новое веб-приложение для проверки схем подключения оборудования на многокамерных съемках и трансляциях. Программа автоматически анализирует соединения, выявляет ошибки интерфейсов и формирует патч-листы, ведомости оборудования и запросы на аренду. Приложение доступно в браузере в трех тарифных планах с раннего декабря.\n\n#ПО #Rigbox #видео",
   "orig": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",

@@ -999,7 +999,8 @@
   "https://deitymic.com/blog/keeping-production-sound-moving-with-deity-theos": "2026-12-22T03:01:31.748166+00:00",
   "https://www.diyphotography.net/bepicolombos-science-camera-captures-its-first-image-of-mercury": "2026-12-22T03:01:31.748166+00:00",
   "https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies": "2026-12-22T03:01:31.748166+00:00",
-  "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time": "2026-12-22T03:01:31.748166+00:00"
+  "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time": "2026-12-22T03:01:31.748166+00:00",
+  "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp": "2026-12-22T03:01:31.748166+00:00"
  },
  "posted": [
   {
@@ -1941,6 +1942,20 @@
     "https://rigbox.app/en"
    ],
    "ts": "2026-12-21T18:36:20.152562+00:00"
+  },
+  {
+   "title": "Вышло открытое ПО Osmo Film Set MCP для управления съемочным процессом через ИИ",
+   "text": "Разработчик Уилл Хоппин создал open-source софт Osmo Film Set MCP, позволяющий агентам искусственного интеллекта управлять камерами ARRI, RED и Sony. Программа дает возможность проверять статус устройств, менять настройки и запускать одновременную запись на разнородных камерах. Проект распространяется с дисклеймером об использовании на свой страх и риск.\n\n#ПО #Osmo #видео",
+   "orig": "Osmo Film Set MCP",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
+   "source": "Newsshooter",
+   "tg_id": 330,
+   "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+   "plink": [
+    "Osmo Film Set MCP",
+    "https://github.com/osmo-media/osmo-film-set-mcp"
+   ],
+   "ts": "2026-12-22T04:06:52.045524+00:00"
   }
  ],
  "fails": {},
@@ -3193,7 +3208,7 @@
    ]
   }
  },
- "last_post_ts": 1797878180.1525528,
+ "last_post_ts": 1797912412.0455122,
  "nav_tg": 106,
  "nav_vk": 97
 }
