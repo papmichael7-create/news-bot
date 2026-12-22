@@ -1018,20 +1018,15 @@
   "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent": "2026-12-22T15:01:38.838953+00:00",
   "https://www.dpreview.com/photography/mitchell-clarks-2026-photo-of-the-year-portraits-of-a-city-on-fire": "2026-12-22T15:01:38.838953+00:00",
   "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations": "2026-12-22T15:01:38.838953+00:00",
-  "https://sony-cinematography.com/lord-of-the-flies-mark-wolf-bcs-constructs-a-hallucinatory-visual-language-for-a-classic-tale": "2026-12-22T15:01:38.838953+00:00"
+  "https://sony-cinematography.com/lord-of-the-flies-mark-wolf-bcs-constructs-a-hallucinatory-visual-language-for-a-classic-tale": "2026-12-22T15:01:38.838953+00:00",
+  "https://nofilmschool.com/how-producers-find-work": "2026-12-22T18:01:34.749658+00:00",
+  "https://www.dpreview.com/articles/polaroid-and-other-instant-camera-photos-that-take-you-back-in-time": "2026-12-22T18:01:34.749658+00:00",
+  "https://www.diyphotography.net/stanley-kubrick-zeiss-lens-auction": "2026-12-22T18:01:34.749658+00:00",
+  "https://nofilmschool.com/best-hans-zimmer-scores": "2026-12-22T18:01:34.749658+00:00",
+  "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry": "2026-12-22T18:01:34.749658+00:00",
+  "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00"
  },
  "posted": [
-  {
-   "title": "Анонсирован компактный объектив Voigtländer Septon 40mm f/2 Aspherical для VM mount",
-   "text": "Компания Cosina представила объектив Voigtländer Septon 40mm f/2 Aspherical для байонета VM с дизайном в винтажном стиле. Новинка получила длину менее дюйма, вес 120 граммов и оптическую схему из семи элементов в шести группах. Выход объектива на рынок запланирован на январь 2027 года по цене около 493 долларов США (79 920 иен) на японском рынке.\n\n#оптика #Voigtländer #фото",
-   "orig": "The Voigtländer Septon 40mm f/2 for M-Mount Is Under an Inch Long",
-   "image": "https://petapixel.com/assets/uploads/2026/12/VM-40_20-web01-ujhsd.jpg",
-   "source": "Equipment | PetaPixel",
-   "tg_id": 256,
-   "url": "https://petapixel.com/2026/12/15/the-voigtlander-septon-40mm-f-2-for-m-mount-is-under-an-inch-long/",
-   "plink": null,
-   "ts": "2026-12-15T17:03:42.090671+00:00"
-  },
   {
    "title": "Анонсирован картридер OWC Atlas Dual Reader для CFexpress Type A и SD",
    "text": "Компания OWC представила картридер Atlas Dual Reader для одновременной выгрузки данных с карт памяти CFexpress Type A и SD. Устройство использует интерфейс USB4 с пропускной способностью 40 Гб/с, обеспечивая скорость комбинированной передачи до 1980 МБ/с. Новинка поступила в продажу по цене 150 долларов, а первые поставки запланированы на конец 2026 года.\n\n#накопители #OWC #съемка",
@@ -1997,9 +1992,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W51",
