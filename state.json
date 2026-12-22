@@ -1026,7 +1026,8 @@
   "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry": "2026-12-22T18:01:34.749658+00:00",
   "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00",
   "https://nofilmschool.com/blackmagic-camera-update-10-4": "2026-12-22T18:01:34.749658+00:00",
-  "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder": "2026-12-22T18:01:34.749658+00:00"
+  "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder": "2026-12-22T18:01:34.749658+00:00",
+  "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program": "2026-12-22T18:01:34.749658+00:00"
  },
  "posted": [
   {
@@ -2015,6 +2016,17 @@
    "url": "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
    "plink": null,
    "ts": "2026-12-22T18:57:07.173929+00:00"
+  },
+  {
+   "title": "Синхронизация мониторов в Adobe Premiere Pro",
+   "text": "В Adobe Premiere Pro доступна функция синхронизации Source monitor и Program monitor. Данный инструмент позволяет связать воспроизведение на обоих мониторах и таймлайн для удобного сравнения правок или монтажа с референсными файлами. Эту функцию также можно назначить на горячие клавиши или вывести в виде кнопки в интерфейсе программы.\n\n#ПО #Adobe #видео",
+   "orig": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/tooltip_gang-source-and-program.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 342,
+   "url": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
+   "plink": null,
+   "ts": "2026-12-22T19:26:41.724913+00:00"
   }
  ],
  "fails": {},
@@ -2072,7 +2084,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 34,
+   "n": 35,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3328,7 +3340,7 @@
    ]
   }
  },
- "last_post_ts": 1797965827.1739202,
+ "last_post_ts": 1797967601.7249043,
  "nav_tg": 106,
  "nav_vk": 97
 }
