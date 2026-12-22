@@ -1016,7 +1016,8 @@
   "https://britishcinematographer.co.uk/gillian-anderson-to-receive-dilys-powell-award": "2026-12-22T12:01:39.084377+00:00",
   "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled": "2026-12-22T12:01:39.084377+00:00",
   "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent": "2026-12-22T15:01:38.838953+00:00",
-  "https://www.dpreview.com/photography/mitchell-clarks-2026-photo-of-the-year-portraits-of-a-city-on-fire": "2026-12-22T15:01:38.838953+00:00"
+  "https://www.dpreview.com/photography/mitchell-clarks-2026-photo-of-the-year-portraits-of-a-city-on-fire": "2026-12-22T15:01:38.838953+00:00",
+  "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations": "2026-12-22T15:01:38.838953+00:00"
  },
  "posted": [
   {
@@ -1969,6 +1970,17 @@
    "url": "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled/",
    "plink": null,
    "ts": "2026-12-22T13:35:15.824741+00:00"
+  },
+  {
+   "title": "Релиз ИИ-модели Seed Audio 1.5 от ByteDance",
+   "text": "Компания ByteDance выпустила новую версию ИИ-модели Seed Audio 1.5 для генерации звука по видеоряду. Система способна создавать диалоги, звуковые эффекты, музыку и атмосферу на основе видео, а также экспортировать элементы на раздельных дорожках длительностью до шести минут. Релиз состоялся 30 ноября 2026 года в Dreamina, CapCut и на платформе BytePlus.\n\n#ПО #ByteDance #звук",
+   "orig": "ByteDance Seed Audio 1.5 Released – Video-Referenced Sound, Separate Tracks and Six-Minute Generations",
+   "image": "https://www.cined.com/content/uploads/2026/12/bytedance-seed-audio-1-5-featured-video-reference-dining-room-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 338,
+   "url": "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
+   "plink": null,
+   "ts": "2026-12-22T15:46:14.053867+00:00"
   }
  ],
  "fails": {},
@@ -2022,7 +2034,7 @@
    ]
   },
   "mzed.com": {
-   "n": 9,
+   "n": 10,
    "src": [
     "CineD"
    ]
@@ -2882,7 +2894,7 @@
    ]
   },
   "t.co": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
@@ -3240,9 +3252,33 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "seed.bytedance.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "dreamina.capcut.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "capcut.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "fal.ai": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1797946515.8247275,
+ "last_post_ts": 1797954374.0538535,
  "nav_tg": 106,
  "nav_vk": 97
 }
