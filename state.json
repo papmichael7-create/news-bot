@@ -1014,20 +1014,11 @@
   "https://britishcinematographer.co.uk/bfi-imax-number-1-screen-dune-part-three": "2026-12-22T12:01:39.084377+00:00",
   "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app": "2026-12-22T12:01:39.084377+00:00",
   "https://britishcinematographer.co.uk/gillian-anderson-to-receive-dilys-powell-award": "2026-12-22T12:01:39.084377+00:00",
-  "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled": "2026-12-22T12:01:39.084377+00:00"
+  "https://www.diyphotography.net/sony-tamron-buyout-has-reportedly-been-cancelled": "2026-12-22T12:01:39.084377+00:00",
+  "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent": "2026-12-22T15:01:38.838953+00:00",
+  "https://www.dpreview.com/photography/mitchell-clarks-2026-photo-of-the-year-portraits-of-a-city-on-fire": "2026-12-22T15:01:38.838953+00:00"
  },
  "posted": [
-  {
-   "title": "Оператор Emmy Ren рассказала о съемках фильма The Belladonna",
-   "text": "Оператор Emmy Ren поделилась опытом работы над короткометражным фильмом The Belladonna. Для создания ностальгической и атмосферной картинки съемочная группа использовала камеру ARRI Alexa 35 в паре с анаморфотной оптикой Hawk V-Lite 2x. Особое внимание уделялось работе с отражениями, сценическим светом и внутрикадровыми оптическими эффектами.\n\n#опыт #фильм #кино",
-   "orig": "Emmy Ren / The Belladonna",
-   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/12/Belladonna.jpg",
-   "source": "British Cinematographer",
-   "tg_id": 255,
-   "url": "https://britishcinematographer.co.uk/emmy-ren-the-belladonna/",
-   "plink": null,
-   "ts": "2026-12-15T12:43:05.531089+00:00"
-  },
   {
    "title": "Анонсирован компактный объектив Voigtländer Septon 40mm f/2 Aspherical для VM mount",
    "text": "Компания Cosina представила объектив Voigtländer Septon 40mm f/2 Aspherical для байонета VM с дизайном в винтажном стиле. Новинка получила длину менее дюйма, вес 120 граммов и оптическую схему из семи элементов в шести группах. Выход объектива на рынок запланирован на январь 2027 года по цене около 493 долларов США (79 920 иен) на японском рынке.\n\n#оптика #Voigtländer #фото",
@@ -1982,7 +1973,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://www.litepanels.com/en/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W51",
