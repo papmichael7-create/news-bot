@@ -1024,7 +1024,8 @@
   "https://www.diyphotography.net/stanley-kubrick-zeiss-lens-auction": "2026-12-22T18:01:34.749658+00:00",
   "https://nofilmschool.com/best-hans-zimmer-scores": "2026-12-22T18:01:34.749658+00:00",
   "https://nofilmschool.com/bonds-ranked-by-bond-girl-chemistry": "2026-12-22T18:01:34.749658+00:00",
-  "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00"
+  "https://www.diyphotography.net/luminar-community-is-here-connect-with-creatives-and-see-the-edits-behind-shots": "2026-12-22T18:01:34.749658+00:00",
+  "https://nofilmschool.com/blackmagic-camera-update-10-4": "2026-12-22T18:01:34.749658+00:00"
  },
  "posted": [
   {
@@ -1988,6 +1989,20 @@
    "url": "https://sony-cinematography.com/lord-of-the-flies-mark-wolf-bcs-constructs-a-hallucinatory-visual-language-for-a-classic-tale/",
    "plink": null,
    "ts": "2026-12-22T16:49:09.161402+00:00"
+  },
+  {
+   "title": "Вышло обновление Blackmagic Camera Update 10.4 для студийных камер",
+   "text": "Компания Blackmagic Design выпустила обновление Blackmagic Camera Update 10.4 для всех моделей Blackmagic Studio Camera Pro. Новая прошивка улучшает поддержку протокола SMPTE-2110 в форматах HD и Ultra HD, добавляет функции для прямых трансляций через Blackmagic Cloud Streaming, а также улучшает контроль объективов.\n\n#ПО #Blackmagic #видео",
+   "orig": "A New Blackmagic Camera Update Improves SMPTE-2110 Support With All Studio Camera Pro Models",
+   "image": "https://nofilmschool.com/media-library/man-operates-a-laptop-as-two-camera-operators-film-him-in-a-studio.jpg?id=68984283&width=980",
+   "source": "No Film School",
+   "tg_id": 340,
+   "url": "https://nofilmschool.com/blackmagic-camera-update-10-4",
+   "plink": [
+    "Blackmagic Camera Update 10.4",
+    "https://www.blackmagicdesign.com/support/readme/b5c6b56ccaaf48d785a4240ca670f184"
+   ],
+   "ts": "2026-12-22T18:30:08.840525+00:00"
   }
  ],
  "fails": {},
@@ -2162,7 +2177,7 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 10,
+   "n": 11,
    "src": [
     "Newsshooter",
     "CineD",
@@ -3289,7 +3304,7 @@
    ]
   }
  },
- "last_post_ts": 1797958149.1613913,
+ "last_post_ts": 1797964208.8405159,
  "nav_tg": 106,
  "nav_vk": 97
 }
