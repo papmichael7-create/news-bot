@@ -1001,7 +1001,8 @@
   "https://www.newsshooter.com/2026/12/21/japan-advertising-production-association-releases-guidelines-on-the-use-of-generative-ai-for-production-companies": "2026-12-22T03:01:31.748166+00:00",
   "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time": "2026-12-22T03:01:31.748166+00:00",
   "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp": "2026-12-22T03:01:31.748166+00:00",
-  "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron": "2026-12-22T03:01:31.748166+00:00"
+  "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron": "2026-12-22T03:01:31.748166+00:00",
+  "https://www.provideocoalition.com/aym-sports-blackmagic-cameras": "2026-12-22T03:01:31.748166+00:00"
  },
  "posted": [
   {
@@ -1968,6 +1969,20 @@
    "url": "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/",
    "plink": null,
    "ts": "2026-12-22T04:32:49.655223+00:00"
+  },
+  {
+   "title": "Медиасеть AyM Sports задействовала 60 камер Blackmagic URSA Broadcast G2",
+   "text": "Мексиканский вещатель AyM Sports использует парк из 60 камер Blackmagic URSA Broadcast G2 и более 40 видеомикшеров ATEM для освещения национальных спортивных турниров. Технический комплекс компании включает 10 передвижных телевизионных станций, обеспечивающих параллельную трансляцию соревнований. Оборудование задействовано в полевых условиях для трансляции бейсбола, баскетбола и других спортивных событий.\n\n#трансляции #Blackmagic #видео",
+   "orig": "AyM Sports Uses 60 Blackmagic URSA Broadcast G2 Cameras for Mexican League Coverage",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a27699.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 332,
+   "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/",
+   "plink": [
+    "Blackmagic URSA Broadcast G2",
+    "https://www.blackmagicdesign.com/products/blackmagicursabroadcast"
+   ],
+   "ts": "2026-12-22T05:01:05.048401+00:00"
   }
  ],
  "fails": {},
@@ -2142,11 +2157,12 @@
    ]
   },
   "blackmagicdesign.com": {
-   "n": 9,
+   "n": 10,
    "src": [
     "Newsshooter",
     "CineD",
-    "No Film School"
+    "No Film School",
+    "ProVideo Coalition"
    ]
   },
   "c-tape.de": {
@@ -3220,7 +3236,7 @@
    ]
   }
  },
- "last_post_ts": 1797913969.6552145,
+ "last_post_ts": 1797915665.0483894,
  "nav_tg": 106,
  "nav_vk": 97
 }
