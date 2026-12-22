@@ -1006,23 +1006,13 @@
   "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag": "2026-12-22T03:01:31.748166+00:00",
   "https://www.blackmagicdesign.com/support/family/professional-cameras": "2026-12-22T06:01:34.969129+00:00",
   "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel": "2026-12-22T06:01:34.969129+00:00",
-  "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates": "2026-12-22T06:01:34.969129+00:00"
+  "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates": "2026-12-22T06:01:34.969129+00:00",
+  "https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd": "2026-12-22T09:01:24.265180+00:00",
+  "https://www.newsshooter.com/2026/12/21/blackmagic-design-blackmagic-camera-10-4-update": "2026-12-22T09:01:24.265180+00:00",
+  "https://www.newsshooter.com/2026/12/22/lexar-1tb-professional-gold-cfexpress-4-0-type-b-memory-card-2-pack-on-sale-for-949-99-usd": "2026-12-22T09:01:24.265180+00:00",
+  "https://ymcinema.com/2026/12/22/canon-eos-r5-c-365-day-low-amazon": "2026-12-22T09:01:24.265180+00:00"
  },
  "posted": [
-  {
-   "title": "Blackmagic Design выпустила обновление DaVinci Resolve 21.2.2",
-   "text": "Компания Blackmagic Design выпустила обновление DaVinci Resolve 21.2.2, добавившее поддержку Blackmagic RAW 6.1 SDK и управление отдельными камерами Nikon. Также в новом релизе реализована поддержка декодирования и кодирования упакованных DCDM-файлов и улучшен API скриптинга.\n\n#ПО #Blackmagic #видео",
-   "orig": "Blackmagic Design DaVinci Resolve 21.2.2",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_33f1c827.jpg",
-   "source": "Newsshooter",
-   "tg_id": 253,
-   "url": "https://www.newsshooter.com/2026/12/14/blackmagic-design-davinci-resolve-21-2-2/",
-   "plink": [
-    "DaVinci Resolve 21.2.2",
-    "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
-   ],
-   "ts": "2026-12-15T06:55:20.490231+00:00"
-  },
   {
    "title": "Новый мод для Panasonic Lumix S9 добавляет ProRes и 6K",
    "text": "Для камеры Panasonic Lumix S9 выпустили неофициальную модификацию прошивки, которая добавляет внутреннюю запись в Apple ProRes 422 HQ, а также режимы 6K CinemaScope и Open Gate с частотой до 100 кадров в секунду. Проект распространяется с открытым исходным кодом на GitHub и работает за счет изменения данных в оперативной памяти устройства. Изменения носят экспериментальный характер и могут влиять на стабильность работы камеры.\n\n#ПО #Panasonic #видео",
