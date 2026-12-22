@@ -1002,7 +1002,8 @@
   "https://www.dpreview.com/articles/dales-2026-photo-of-the-year-polar-bears-killing-time": "2026-12-22T03:01:31.748166+00:00",
   "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp": "2026-12-22T03:01:31.748166+00:00",
   "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron": "2026-12-22T03:01:31.748166+00:00",
-  "https://www.provideocoalition.com/aym-sports-blackmagic-cameras": "2026-12-22T03:01:31.748166+00:00"
+  "https://www.provideocoalition.com/aym-sports-blackmagic-cameras": "2026-12-22T03:01:31.748166+00:00",
+  "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag": "2026-12-22T03:01:31.748166+00:00"
  },
  "posted": [
   {
@@ -1983,6 +1984,20 @@
     "https://www.blackmagicdesign.com/products/blackmagicursabroadcast"
    ],
    "ts": "2026-12-22T05:01:05.048401+00:00"
+  },
+  {
+   "title": "Анонс наплечной сумки SmallRig 12L Shoulder Storage Camera Bag",
+   "text": "Компания SmallRig представила наплечную сумку 12L Shoulder Storage Camera Bag с модульным внутренним пространством и быстрым доступом к оборудованию. Модель выполнена из баллистического нейлона 1680D с водоотталкивающими молниями YKK и оснащена регулируемыми разделителями для оптики и камер. Новинка уже поступила в продажу по цене 99,99 долларов США.\n\n#сумки #SmallRig #съемка",
+   "orig": "SmallRig 12L Shoulder Storage Camera Bag",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.01.38-740x414.webp",
+   "source": "Newsshooter",
+   "tg_id": 333,
+   "url": "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/",
+   "plink": [
+    "12L Shoulder Storage Camera Bag",
+    "https://www.smallrig.com/shoulder-storage-bag-12l-camera-bag-quick-top-access-custom-panel-modular-interior-for-backpack.html"
+   ],
+   "ts": "2026-12-22T05:30:36.941549+00:00"
   }
  ],
  "fails": {},
@@ -1995,7 +2010,7 @@
  "discover_month": "2026-12",
  "link_domains": {
   "smallrig.com": {
-   "n": 7,
+   "n": 8,
    "src": [
     "Newsshooter",
     "CineD",
@@ -3236,7 +3251,7 @@
    ]
   }
  },
- "last_post_ts": 1797915665.0483894,
+ "last_post_ts": 1797917436.9415386,
  "nav_tg": 106,
  "nav_vk": 97
 }
