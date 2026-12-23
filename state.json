@@ -1052,7 +1052,8 @@
   "https://petapixel.com/2026/12/23/the-ricoh-gr-iv-is-getting-more-expensive-in-japan-will-the-rest-of-the-world-follow": "2026-12-23T15:01:31.231612+00:00",
   "https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates": "2026-12-23T15:01:31.231612+00:00",
   "https://petapixel.com/2026/12/23/revisiting-zeiss-zm-lenses-part-3-a-dynamic-duo-of-50mm-lenses": "2026-12-23T15:01:31.231612+00:00",
-  "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude": "2026-12-23T15:01:31.231612+00:00"
+  "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude": "2026-12-23T15:01:31.231612+00:00",
+  "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5": "2026-12-23T15:01:31.231612+00:00"
  },
  "posted": [
   {
@@ -2003,6 +2004,17 @@
    "url": "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
    "plink": null,
    "ts": "2026-12-23T15:06:46.526841+00:00"
+  },
+  {
+   "title": "Обновление прошивки 1.5 для линейки RØDECaster Video",
+   "text": "Компания RØDE выпустила бесплатное обновление прошивки версии 1.5 для устройств RØDECaster Video, RØDECaster Video S и RØDECaster Video Core. Новая версия добавляет режим переключения с сохранением монтажной таймлайн-линии OTIO для DaVinci Resolve и Adobe Premiere Pro, а также расширяет поддержку USB-C и UVC устройств. Обновление доступно бесплатно через фирменное приложение RØDECaster App.\n\n#ПО #Rode #видео",
+   "orig": "RØDE firmware update adds USB-C 4K ISO recording & more to RØDEcaster Video capture modes with version 1.5",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/Rode-firmeware-2026.jpeg",
+   "source": "ProVideo Coalition",
+   "tg_id": 353,
+   "url": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
+   "plink": null,
+   "ts": "2026-12-23T16:00:28.494499+00:00"
   }
  ],
  "fails": {},
@@ -3344,9 +3356,33 @@
    "src": [
     "CineD"
    ]
+  },
+  "bulletins.allantepper.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "boletines.allantepper.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "allantepper.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "radio.allantepper.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1798038406.526829,
+ "last_post_ts": 1798041628.4944894,
  "nav_tg": 106,
  "nav_vk": 97
 }
