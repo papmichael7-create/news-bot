@@ -1043,7 +1043,8 @@
   "https://nofilmschool.com/after-effects-has-an-assistant-and-it-likes-cleaning-up-after-other-people": "2026-12-23T00:01:30.120971+00:00",
   "https://www.diyphotography.net/roman-telescope-captures-a-10-million-star-image-a-deep-dive": "2026-12-23T03:01:48.673912+00:00",
   "https://nofilmschool.com/best-clint-eastwood-movies": "2026-12-23T03:01:48.673912+00:00",
-  "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers": "2026-12-23T03:01:48.673912+00:00"
+  "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers": "2026-12-23T03:01:48.673912+00:00",
+  "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update": "2026-12-23T03:01:48.673912+00:00"
  },
  "posted": [
   {
@@ -2021,6 +2022,20 @@
    "url": "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers",
    "plink": null,
    "ts": "2026-12-23T04:13:39.834958+00:00"
+  },
+  {
+   "title": "Обновление прошивки для приборов NANLITE vela 150b и 150c",
+   "text": "Компания NANLITE выпустила обновление прошивки для приборов vela 150b и 150c. Новая прошивка добавляет режим Studio Mode для автоматического включения и выключения приборов синхронно с внешним источником питания, оптимизирует работу по протоколу PD, улучшает сохранение настроек после выключения, а также добавляет экран загрузки при запуске и функцию поворота экрана. Установка обновлений доступна через приложение NANLINK App.\n\n#свет #Nanlite #видео",
+   "orig": "NANLITE vela 150b & 150c Firmware Update",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NANLITE-vela.jpg",
+   "source": "Newsshooter",
+   "tg_id": 345,
+   "url": "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update/",
+   "plink": [
+    "NANLINK App",
+    "https://www.nanlink.com/en/index.jsp"
+   ],
+   "ts": "2026-12-23T04:46:49.042387+00:00"
   }
  ],
  "fails": {},
@@ -3338,9 +3353,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "nanlink.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1797999219.8349462,
+ "last_post_ts": 1798001209.0423772,
  "nav_tg": 106,
  "nav_vk": 97
 }

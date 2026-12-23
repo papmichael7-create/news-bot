@@ -1,5 +1,20 @@
 [
  {
+  "title": "Обновление прошивки для приборов NANLITE vela 150b и 150c",
+  "text": "Компания NANLITE выпустила обновление прошивки для приборов vela 150b и 150c. Новая прошивка добавляет режим Studio Mode для автоматического включения и выключения приборов синхронно с внешним источником питания, оптимизирует работу по протоколу PD, улучшает сохранение настроек после выключения, а также добавляет экран загрузки при запуске и функцию поворота экрана. Установка обновлений доступна через приложение NANLINK App.\n\n#свет #Nanlite #видео",
+  "orig": "NANLITE vela 150b & 150c Firmware Update",
+  "source": "Newsshooter",
+  "ts": "2026-12-23T04:46:49.042387+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NANLITE-vela.jpg",
+  "url": "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update/",
+  "plink": [
+   "NANLINK App",
+   "https://www.nanlink.com/en/index.jsp"
+  ],
+  "tg_id": 345,
+  "slug": "2026-12-23-obnovlenie-proshivki-dlya-priborov-nanlite-vela-150b-i-150c-7fdd0"
+ },
+ {
   "title": "Выход публичной бета-версии обновления ATEM Switchers 11.1",
   "text": "Компания Blackmagic Design выпустила обновление ATEM Switchers 11.1 в статусе публичной бета-версии. Новое программное обеспечение доступно для загрузки в центре поддержки производителя.\n\n#ПО #Blackmagic #видео",
   "orig": "ATEM Switchers 11.1 Public Beta!",
