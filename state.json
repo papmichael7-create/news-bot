@@ -1052,7 +1052,8 @@
   "https://www.newsshooter.com/2026/12/22/blackmagic-design-atem-macro-editor": "2026-12-23T06:01:29.969505+00:00",
   "https://www.newsshooter.com/2026/12/22/pgytech-roller-air-camera-case-21": "2026-12-23T06:01:29.969505+00:00",
   "https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2": "2026-12-23T06:01:29.969505+00:00",
-  "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack": "2026-12-23T06:01:29.969505+00:00"
+  "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack": "2026-12-23T06:01:29.969505+00:00",
+  "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0": "2026-12-23T06:01:29.969505+00:00"
  },
  "posted": [
   {
@@ -2036,6 +2037,20 @@
    "url": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
    "plink": null,
    "ts": "2026-12-23T05:29:52.712889+00:00"
+  },
+  {
+   "title": "Вышло обновление AtomOS 12.9.0 для мониторов-рекордеров Atomos",
+   "text": "Компания Atomos выпустила обновление AtomOS 12.9.0 для устройств Ninja RAW, Ninja TX GO и Ninja TX. Новая прошивка добавляет калибровку экрана на самом устройстве с помощью совместимых колориметров, расширенное управление камерами и сенсорный автофокус для 16 новых моделей, а также поддержку HDMI RAW для Panasonic AU-SHX1. Обновление уже доступно для скачивания.\n\n#ПО #Atomos #видео",
+   "orig": "Atomos AtomOS 12.9.0",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Atomos-AtomOS-12.9.0-.jpg",
+   "source": "Newsshooter",
+   "tg_id": 349,
+   "url": "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0/",
+   "plink": [
+    "AtomOS 12.9.0",
+    "https://www.atomos.com/product-support/?country=LV"
+   ],
+   "ts": "2026-12-23T06:56:05.899419+00:00"
   }
  ],
  "fails": {},
@@ -3359,9 +3374,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "atomos.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1798003792.7128813,
+ "last_post_ts": 1798008965.8994083,
  "nav_tg": 106,
  "nav_vk": 97
 }
