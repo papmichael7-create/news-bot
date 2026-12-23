@@ -1053,7 +1053,8 @@
   "https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates": "2026-12-23T15:01:31.231612+00:00",
   "https://petapixel.com/2026/12/23/revisiting-zeiss-zm-lenses-part-3-a-dynamic-duo-of-50mm-lenses": "2026-12-23T15:01:31.231612+00:00",
   "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude": "2026-12-23T15:01:31.231612+00:00",
-  "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5": "2026-12-23T15:01:31.231612+00:00"
+  "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5": "2026-12-23T15:01:31.231612+00:00",
+  "https://www.cined.com/apple-creator-studio-challenges-adobe-creative-cloud-who-should-switch-and-who-should-not": "2026-12-23T15:01:31.231612+00:00"
  },
  "posted": [
   {
@@ -2015,6 +2016,20 @@
    "url": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
    "plink": null,
    "ts": "2026-12-23T16:00:28.494499+00:00"
+  },
+  {
+   "title": "Анонс пакета приложений Apple Creator Studio",
+   "text": "Компания Apple представила подписочный пакет Apple Creator Studio, объединяющий программы для монтажа, работы со звуком и графикой. В состав комплекта вошли Final Cut Pro, Logic Pro, Motion, Compressor, Pixelmator Pro и MainStage с интегрированной библиотекой плагинов. Стоимость подписки составляет $12.99 / €12.99 в месяц или $129 / €129 в год, также доступен месячный пробный период.\n\n#ПО #Apple #видео",
+   "orig": "Apple Creator Studio Challenges Adobe Creative Cloud – Who Should Switch, and Who Should Not",
+   "image": "https://www.cined.com/content/uploads/2026/12/apple-creator-studio-final-cut-pro-13-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 354,
+   "url": "https://www.cined.com/apple-creator-studio-challenges-adobe-creative-cloud-who-should-switch-and-who-should-not/",
+   "plink": [
+    "Apple Creator Studio",
+    "https://apps.apple.com/us/app-bundle/apple-creator-studio/id1868448255?mt=12&pt=2003&at=1010l3Qyp&ct=aff-1010l3Qyp-content-na&itscg=30200&itsct=cined_cs"
+   ],
+   "ts": "2026-12-23T17:21:52.062848+00:00"
   }
  ],
  "fails": {},
@@ -3380,9 +3395,21 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "larryjordan.com": {
+   "n": 2,
+   "src": [
+    "CineD"
+   ]
+  },
+  "appleinsider.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798041628.4944894,
+ "last_post_ts": 1798046512.062839,
  "nav_tg": 106,
  "nav_vk": 97
 }
