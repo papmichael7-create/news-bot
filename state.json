@@ -1057,7 +1057,8 @@
   "https://britishcinematographer.co.uk/oliver-stapleton-bsc-technology-and-instinct": "2026-12-23T09:01:30.368432+00:00",
   "https://www.cined.com/lumix-flow-1-8-and-lab-3-2-add-shx1-support-and-frame-preview": "2026-12-23T12:01:47.204386+00:00",
   "https://ymcinema.com/2026/12/23/dune-part-three-film-formats": "2026-12-23T12:01:47.204386+00:00",
-  "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones": "2026-12-23T12:01:47.204386+00:00"
+  "https://www.provideocoalition.com/tecno-reveals-a-260mm-telephoto-adapter-for-smartphones": "2026-12-23T12:01:47.204386+00:00",
+  "https://www.cined.com/samyang-af-28-135mm-f2-8-vcm-fe-constant-f2-8-zoom-with-vcm-autofocus": "2026-12-23T12:01:47.204386+00:00"
  },
  "posted": [
   {
@@ -2041,6 +2042,17 @@
    "url": "https://britishcinematographer.co.uk/oliver-stapleton-bsc-technology-and-instinct/",
    "plink": null,
    "ts": "2026-12-23T09:13:37.279303+00:00"
+  },
+  {
+   "title": "Анонс зум-объектива Samyang AF 28-135mm F2.8 VCM FE",
+   "text": "Компания Samyang представила полнокадровый объектив AF 28-135mm F2.8 VCM FE для байонета Sony E с постоянной светосилой F2.8 во всем диапазоне зумирования. Это первая модель производителя с автофокусом на базе линейного мотора с голосовой катушкой VCM, а вес устройства составляет 858 граммов. Начало глобальных продаж запланировано на февраль 2027 года.\n\n#оптика #Samyang #видео",
+   "orig": "Samyang AF 28-135mm F2.8 VCM FE – Constant F2.8 Zoom With VCM Autofocus",
+   "image": "https://www.cined.com/content/uploads/2026/12/samyang-af-28-135mm-f2-8-vcm-fe-sony-camera-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 351,
+   "url": "https://www.cined.com/samyang-af-28-135mm-f2-8-vcm-fe-constant-f2-8-zoom-with-vcm-autofocus/",
+   "plink": null,
+   "ts": "2026-12-23T13:24:25.785295+00:00"
   }
  ],
  "fails": {},
@@ -3376,9 +3388,15 @@
    "src": [
     "British Cinematographer"
    ]
+  },
+  "lksamyang.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798017217.2792923,
+ "last_post_ts": 1798032265.7852838,
  "nav_tg": 106,
  "nav_vk": 97
 }
