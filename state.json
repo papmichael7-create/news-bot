@@ -1045,7 +1045,8 @@
   "https://nofilmschool.com/best-clint-eastwood-movies": "2026-12-23T03:01:48.673912+00:00",
   "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers": "2026-12-23T03:01:48.673912+00:00",
   "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update": "2026-12-23T03:01:48.673912+00:00",
-  "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail": "2026-12-23T03:01:48.673912+00:00"
+  "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail": "2026-12-23T03:01:48.673912+00:00",
+  "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light": "2026-12-23T03:01:48.673912+00:00"
  },
  "posted": [
   {
@@ -2051,6 +2052,17 @@
     "https://kondorblue.com/collections/minirail"
    ],
    "ts": "2026-12-23T05:13:51.593836+00:00"
+  },
+  {
+   "title": "NANLITE обновляет миниатюрный осветительный прибор pico LED",
+   "text": "Компания NANLITE обновила свой карманный RGBW-осветитель pico LED Mini Pocket Light, добавив в комплект специальный зажим для крепления на смартфоны, планшеты и ноутбуки. Устройство выдает цветовую температуру в диапазоне от 2700K до 7500K с регулировкой оттенка зеленый/маджента и оснащено встроенным аккумулятором емкостью 1500mAh при весе 130 г. Стоимость существующего комплекта составляет 34.90 USD, а набор из 12 ламп оценивается в 699 USD.\n\n#свет #NANLITE #видео",
+   "orig": "NANLITE Updates the pico LED Mini Pocket Light",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NANLITE-pico.jpg",
+   "source": "Newsshooter",
+   "tg_id": 347,
+   "url": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
+   "plink": null,
+   "ts": "2026-12-23T05:29:52.712889+00:00"
   }
  ],
  "fails": {},
@@ -3376,7 +3388,7 @@
    ]
   }
  },
- "last_post_ts": 1798002831.593827,
+ "last_post_ts": 1798003792.7128813,
  "nav_tg": 106,
  "nav_vk": 97
 }
