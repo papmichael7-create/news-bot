@@ -1051,7 +1051,8 @@
   "https://www.provideocoalition.com/sony-withdraws-tamron-acquisition-proposal": "2026-12-23T15:01:31.231612+00:00",
   "https://petapixel.com/2026/12/23/the-ricoh-gr-iv-is-getting-more-expensive-in-japan-will-the-rest-of-the-world-follow": "2026-12-23T15:01:31.231612+00:00",
   "https://www.provideocoalition.com/panasonic-lumix-flow-lab-app-updates": "2026-12-23T15:01:31.231612+00:00",
-  "https://petapixel.com/2026/12/23/revisiting-zeiss-zm-lenses-part-3-a-dynamic-duo-of-50mm-lenses": "2026-12-23T15:01:31.231612+00:00"
+  "https://petapixel.com/2026/12/23/revisiting-zeiss-zm-lenses-part-3-a-dynamic-duo-of-50mm-lenses": "2026-12-23T15:01:31.231612+00:00",
+  "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude": "2026-12-23T15:01:31.231612+00:00"
  },
  "posted": [
   {
@@ -1991,6 +1992,17 @@
    "url": "https://www.cined.com/samyang-af-28-135mm-f2-8-vcm-fe-constant-f2-8-zoom-with-vcm-autofocus/",
    "plink": null,
    "ts": "2026-12-23T13:24:25.785295+00:00"
+  },
+  {
+   "title": "Результаты лабораторных тестов Kinefinity VISTA 6K",
+   "text": "Издание CineD опубликовало результаты лабораторных тестов полнокадровой кинокамеры Kinefinity VISTA 6K. Устройство оснащено сензором с поддержкой 6K 3:2 open-gate, двойным базовым ISO 800/5120 и встроенным накопителем на 220GB. Стоимость камеры составляет 2499 долларов.\n\n#камеры #Kinefinity #кино",
+   "orig": "Kinefinity VISTA 6K – Rolling Shutter, Dynamic Range and Exposure Latitude",
+   "image": "https://www.cined.com/content/uploads/2026/12/Kinefinity-VISTA-6K-Lab-Thumbnail_2.1.1-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 352,
+   "url": "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
+   "plink": null,
+   "ts": "2026-12-23T15:06:46.526841+00:00"
   }
  ],
  "fails": {},
@@ -3334,7 +3346,7 @@
    ]
   }
  },
- "last_post_ts": 1798032265.7852838,
+ "last_post_ts": 1798038406.526829,
  "nav_tg": 106,
  "nav_vk": 97
 }
