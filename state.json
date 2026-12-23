@@ -1046,42 +1046,15 @@
   "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers": "2026-12-23T03:01:48.673912+00:00",
   "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update": "2026-12-23T03:01:48.673912+00:00",
   "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail": "2026-12-23T03:01:48.673912+00:00",
-  "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light": "2026-12-23T03:01:48.673912+00:00"
+  "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light": "2026-12-23T03:01:48.673912+00:00",
+  "https://www.provideocoalition.com/kondor-blue-minirail-camera-mounting-standard": "2026-12-23T06:01:29.969505+00:00",
+  "https://nofilmschool.com/best-movies-clint-eastwood-directed": "2026-12-23T06:01:29.969505+00:00",
+  "https://www.newsshooter.com/2026/12/22/blackmagic-design-atem-macro-editor": "2026-12-23T06:01:29.969505+00:00",
+  "https://www.newsshooter.com/2026/12/22/pgytech-roller-air-camera-case-21": "2026-12-23T06:01:29.969505+00:00",
+  "https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2": "2026-12-23T06:01:29.969505+00:00",
+  "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack": "2026-12-23T06:01:29.969505+00:00"
  },
  "posted": [
-  {
-   "title": "Вышло обновление Blackmagic Camera 3.6 для iOS",
-   "text": "Компания Blackmagic Design выпустила обновление Blackmagic Camera 3.6 для iOS. Новая версия добавляет поддержку Blackmagic Ambisonic Microphone, запись пространственного аудио со встроенного микрофона iPhone и прямые трансляции на такие платформы, как Facebook и Instagram. Также в приложение вошли поиск по настройкам камеры, поддержка метаданных кинематографических клипов iPhone 18 Pro и раздельный ползунок управления глубиной резкости для Cinematic Video.\n\n#ПО #Blackmagic #видео",
-   "orig": "Blackmagic Camera 3.6 for iOS",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_7785de70.jpg",
-   "source": "Newsshooter",
-   "tg_id": 261,
-   "url": "https://www.newsshooter.com/2026/12/15/blackmagic-camera-3-6-for-ios/",
-   "plink": null,
-   "ts": "2026-12-16T04:16:25.899529+00:00"
-  },
-  {
-   "title": "Особенности съемки документального фильма You Can See Everything",
-   "text": "Создатели документального фильма You Can See Everything отказались от анаморфотных объективов уже на первый день съемок из-за динамики происходящего. Съемочная группа перешла на три камеры на штативах в формате 4:3, чтобы оперативно фиксировать реакции героев в реальном времени. Два оператора использовали зум-объективы диапазона 25-250mm, а третья камера оставалась на общих планах дома. Для освещения сцен задействовались доступные источники света.\n\n#опыт #документалка #кино",
-   "orig": "'You Can See Everything' Ditched Cinema Lenses to Catch... Everything",
-   "image": "https://nofilmschool.com/media-library/close-up-of-a-dark-haired-man-smiling-softly-at-a-woman-in-the-foreground.jpg?id=68935183&width=980",
-   "source": "No Film School",
-   "tg_id": 262,
-   "url": "https://nofilmschool.com/you-can-see-everything-cinematography",
-   "plink": null,
-   "ts": "2026-12-16T04:43:06.339752+00:00"
-  },
-  {
-   "title": "Предупреждение FUJIFILM об использовании модифицированных прошивок",
-   "text": "Компания FUJIFILM выпустила официальное предупреждение об использовании неофициальных прошивок и сторонних инструментов для изменения функций цифровых камер. Производитель заявляет, что подобные модификации могут привести к сбоям в работе оборудования, потере данных и аннулированию гарантии на устройство. Ранее на рынке также появлялись неофициальные решения для расширения возможностей других популярных систем, включая программные дополнения для Canon EOS 5D Mark II.\n\n#ПО #Fujifilm #видео",
-   "orig": "FUJIFILM Issues Warning About Modified Firmware & my thoughts on camera hacking",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_b7335ab8.jpg",
-   "source": "Newsshooter",
-   "tg_id": 263,
-   "url": "https://www.newsshooter.com/2026/12/15/fujifilm-issues-warning-about-modified-firmware-my-thoughts-on-camera-hacking/",
-   "plink": null,
-   "ts": "2026-12-16T05:14:42.751733+00:00"
-  },
   {
    "title": "Гид по метаданным кинообъективов от фиксации на сэте до VFX",
    "text": "Компания LAOWA Camera Lenses опубликовала подробный разбор того, как передаются и используются метаданные кинообъективов в современных и ручных съемочных процессах. В материале описаны протоколы Cooke /i и ARRI LDS, влияние данных о фокусном расстоянии и T-stop на монтаж и визуальные эффекты, а также альтернативные способы сбора информации с мануальной оптикой.\n\n#индустрия #LAOWA #кино",
