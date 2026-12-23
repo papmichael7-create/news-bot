@@ -1053,7 +1053,8 @@
   "https://www.newsshooter.com/2026/12/22/pgytech-roller-air-camera-case-21": "2026-12-23T06:01:29.969505+00:00",
   "https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2": "2026-12-23T06:01:29.969505+00:00",
   "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack": "2026-12-23T06:01:29.969505+00:00",
-  "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0": "2026-12-23T06:01:29.969505+00:00"
+  "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0": "2026-12-23T06:01:29.969505+00:00",
+  "https://britishcinematographer.co.uk/oliver-stapleton-bsc-technology-and-instinct": "2026-12-23T09:01:30.368432+00:00"
  },
  "posted": [
   {
@@ -2040,6 +2041,17 @@
     "https://www.atomos.com/product-support/?country=LV"
    ],
    "ts": "2026-12-23T06:56:05.899419+00:00"
+  },
+  {
+   "title": "Оператор Оливер Стейплтон размышляет об эволюции кинотехнологий",
+   "text": "Известный оператор Оливер Стейплтон поделился размышлениями об изменениях на рынке кинопроизводства, стремительном развитии китайских производителей оборудования и влиянии искусственного интеллекта на профессию. По его мнению, несмотря на появление новых технологий, ключевую роль в создании кино по-прежнему играют человеческий фактор, совместная работа и инстинкт. Также он обратил внимание на инициативы по маркировке контента, созданного с помощью нейросетей.\n\n#индустрия #фильм #кино",
+   "orig": "Oliver Stapleton BSC: Technology and instinct",
+   "image": "https://britishcinematographer.co.uk/wp-content/uploads/2026/03/Oliver-Stapleton.jpg",
+   "source": "British Cinematographer",
+   "tg_id": 350,
+   "url": "https://britishcinematographer.co.uk/oliver-stapleton-bsc-technology-and-instinct/",
+   "plink": null,
+   "ts": "2026-12-23T09:13:37.279303+00:00"
   }
  ],
  "fails": {},
@@ -3369,9 +3381,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "humanprovenance.film": {
+   "n": 1,
+   "src": [
+    "British Cinematographer"
+   ]
   }
  },
- "last_post_ts": 1798008965.8994083,
+ "last_post_ts": 1798017217.2792923,
  "nav_tg": 106,
  "nav_vk": 97
 }
