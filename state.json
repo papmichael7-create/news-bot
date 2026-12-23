@@ -1044,7 +1044,8 @@
   "https://www.diyphotography.net/roman-telescope-captures-a-10-million-star-image-a-deep-dive": "2026-12-23T03:01:48.673912+00:00",
   "https://nofilmschool.com/best-clint-eastwood-movies": "2026-12-23T03:01:48.673912+00:00",
   "https://www.blackmagicdesign.com/support/family/atem-live-production-switchers": "2026-12-23T03:01:48.673912+00:00",
-  "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update": "2026-12-23T03:01:48.673912+00:00"
+  "https://www.newsshooter.com/2026/12/22/nanlite-vela-150b-150c-firmware-update": "2026-12-23T03:01:48.673912+00:00",
+  "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail": "2026-12-23T03:01:48.673912+00:00"
  },
  "posted": [
   {
@@ -2036,6 +2037,20 @@
     "https://www.nanlink.com/en/index.jsp"
    ],
    "ts": "2026-12-23T04:46:49.042387+00:00"
+  },
+  {
+   "title": "KONDOR BLUE представила компактную систему крепления MiniRail",
+   "text": "Компания KONDOR BLUE анонсировала систему крепления KONDOR BLUE MiniRail шириной в треть стандартной планки NATO, разработанную для небольших камер. Для новинки доступны три адаптера: MiniRail to Rosette Interface за 30 долларов, MiniRail to Cold Shoe Interface за 20 долларов и MiniRail to NATO Interface за 25 долларов. Все адаптеры поступят в продажу 28 декабря.\n\n#аксессуары #KondorBlue #съемка",
+   "orig": "KONDOR BLUE MiniRail",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/KONDOR-BLUE.jpg",
+   "source": "Newsshooter",
+   "tg_id": 346,
+   "url": "https://www.newsshooter.com/2026/12/22/kondor-blue-minirail/",
+   "plink": [
+    "KONDOR BLUE MiniRail",
+    "https://kondorblue.com/collections/minirail"
+   ],
+   "ts": "2026-12-23T05:13:51.593836+00:00"
   }
  ],
  "fails": {},
@@ -2389,7 +2404,7 @@
    ]
   },
   "kondorblue.com": {
-   "n": 2,
+   "n": 6,
    "src": [
     "Newsshooter"
    ]
@@ -3361,7 +3376,7 @@
    ]
   }
  },
- "last_post_ts": 1798001209.0423772,
+ "last_post_ts": 1798002831.593827,
  "nav_tg": 106,
  "nav_vk": 97
 }
