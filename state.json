@@ -1039,7 +1039,8 @@
   "https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026": "2026-12-24T15:01:29.199146+00:00",
   "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148": "2026-12-24T15:01:29.199146+00:00",
   "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors": "2026-12-24T15:01:29.199146+00:00",
-  "https://www.provideocoalition.com/atomos-12-9-0-update": "2026-12-24T18:01:32.901748+00:00"
+  "https://www.provideocoalition.com/atomos-12-9-0-update": "2026-12-24T18:01:32.901748+00:00",
+  "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market": "2026-12-24T18:01:32.901748+00:00"
  },
  "posted": [
   {
@@ -1898,6 +1899,17 @@
    "url": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
    "plink": null,
    "ts": "2026-12-24T17:09:58.560828+00:00"
+  },
+  {
+   "title": "Анонсирован кейс для транспортировки оборудования PGYTECH Roller Air Camera Case 21",
+   "text": "Компания PGYTECH представила жесткий колесный кейс Roller Air Camera Case 21 объемом 29 литров для перевозки съемочного оборудования в ручной клади. Модель оснащена съемными колесами Hinomoto, телескопической ручкой, отделением для ноутбука и док-станцией для трекера. Новинка поступит в продажу в феврале 2027 года по цене 400 долларов.\n\n#сумки #PGYTECH #съемка",
+   "orig": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
+   "image": "https://petapixel.com/assets/uploads/2026/12/PGYTECH-Roller-Air-Camera-Case-21-29L-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 363,
+   "url": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
+   "plink": null,
+   "ts": "2026-12-24T18:14:37.595647+00:00"
   }
  ],
  "fails": {},
@@ -3290,7 +3302,7 @@
    ]
   }
  },
- "last_post_ts": 1798132198.5608175,
+ "last_post_ts": 1798136077.5956352,
  "nav_tg": 106,
  "nav_vk": 97
 }
