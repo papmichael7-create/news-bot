@@ -1041,7 +1041,8 @@
   "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors": "2026-12-24T15:01:29.199146+00:00",
   "https://www.provideocoalition.com/atomos-12-9-0-update": "2026-12-24T18:01:32.901748+00:00",
   "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market": "2026-12-24T18:01:32.901748+00:00",
-  "https://nofilmschool.com/hiding-exposition-inside-conflict": "2026-12-24T18:01:32.901748+00:00"
+  "https://nofilmschool.com/hiding-exposition-inside-conflict": "2026-12-24T18:01:32.901748+00:00",
+  "https://nofilmschool.com/frank-capra-wonderful-life-structure": "2026-12-24T18:01:32.901748+00:00"
  },
  "posted": [
   {
@@ -1922,6 +1923,17 @@
    "url": "https://nofilmschool.com/hiding-exposition-inside-conflict",
    "plink": null,
    "ts": "2026-12-24T19:16:11.390169+00:00"
+  },
+  {
+   "title": "Структура фильма Эта замечательная жизнь и приемы Фрэнка Капры",
+   "text": "В статье рассматривается сценарная структура классического фильма Фрэнка Капры, в которой значительная часть хронометража отведена под экспозицию и предысторию главного героя. Такой подход позволяет глубоко раскрыть характер Джорджа Бейли и обосновать ставки в финальной части сюжета. Материал анализирует, как режиссер использует ретроспективу и рамку для усиления эмоционального воздействия истории.\n\n#опыт #фильм #кино",
+   "orig": "'It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise",
+   "image": "https://nofilmschool.com/media-library/black-and-white-scene-of-a-man-in-a-number-3-sweater-talking-with-a-woman-in-a-garden.jpg?id=68909172&width=980",
+   "source": "No Film School",
+   "tg_id": 365,
+   "url": "https://nofilmschool.com/frank-capra-wonderful-life-structure",
+   "plink": null,
+   "ts": "2026-12-24T20:22:28.700716+00:00"
   }
  ],
  "fails": {},
@@ -3312,9 +3324,27 @@
    "src": [
     "Y.M.Cinema Magazine"
    ]
+  },
+  "newbrunswick.rutgers.edu": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "ibiblio.org": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
+  },
+  "guideposts.org": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1798139771.390158,
+ "last_post_ts": 1798143748.7007024,
  "nav_tg": 106,
  "nav_vk": 97
 }
