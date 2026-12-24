@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.newsshooter.com/2026/11/23/arri-reference-tool-viewer-version-0-10-0": "2026-11-24T07:10:45.515151+00:00",
-  "https://www.newsshooter.com/2026/11/23/canon-eos-c300-mark-iii-digital-cinema-camera-body-ef-lens-mount-on-sale-for-2999-usd-2": "2026-11-24T07:30:45.164561+00:00",
-  "https://ymcinema.com/2026/11/24/fujifilm-gfx-eterna-55-imax-camera-under-10000": "2026-11-24T07:30:45.164561+00:00",
-  "https://www.cined.com/nikon-zr-firmware-2-00-now-available-log3g10-in-h-265-selectable-high-iso-nr-and-3d-lut-over-hdmi": "2026-11-24T08:40:08.527476+00:00",
-  "https://www.newsshooter.com/2026/11/23/cinemalab-1-0-a-film-laboratory-simulator-for-resolve-final-cut-pro-after-effects-premiere-pro": "2026-11-24T08:40:08.527476+00:00",
   "https://britishcinematographer.co.uk/stockholm-international-film-festival-audience-award-club-kid": "2026-11-24T10:06:09.062341+00:00",
   "https://britishcinematographer.co.uk/storage-2": "2026-11-24T10:06:09.062341+00:00",
   "https://britishcinematographer.co.uk/in-photos-a-celebration-of-cinematography-2026": "2026-11-24T12:01:08.640838+00:00",
@@ -1052,76 +1047,11 @@
   "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review": "2026-12-24T00:01:26.006098+00:00",
   "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera": "2026-12-24T03:01:32.509942+00:00",
   "https://www.newsshooter.com/2026/12/23/tilta-camera-cage-for-osmo-360-ii-with-horizontal-mounting-kit": "2026-12-24T03:01:32.509942+00:00",
-  "https://nofilmschool.com/lumix-production-workflow": "2026-12-24T06:01:29.607388+00:00"
+  "https://nofilmschool.com/lumix-production-workflow": "2026-12-24T06:01:29.607388+00:00",
+  "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd": "2026-12-24T09:01:23.966391+00:00",
+  "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light": "2026-12-24T09:01:23.966391+00:00"
  },
  "posted": [
-  {
-   "title": "Создатели фильма Дюна: Часть третья выбрали для съемок формат 65mm",
-   "text": "Режиссер Дени Вильнев и оператор Линус Сандгрен объяснили выбор 65mm пленки для съемок третьей части Дюны. Основным соотношением сторон выбрали 2.20:1 с использованием камер Panavision System 65. Для отдельных сцен также применялся формат IMAX 15-perf 65mm.\n\n#опыт #фильм #кино",
-   "orig": "Why Dune: Part Three Needed to be Shot on 65mm Film",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_d38e53bc.jpg",
-   "source": "Newsshooter",
-   "tg_id": 277,
-   "url": "https://www.newsshooter.com/2026/12/16/why-dune-part-three-needed-to-be-shot-on-65mm-film/",
-   "plink": null,
-   "ts": "2026-12-17T06:10:47.723302+00:00"
-  },
-  {
-   "title": "Вышло обновление LPS-1 Software Update Package SUP 1.6.0 для систем ARRI LPS-1",
-   "text": "Компания ARRI выпустила обновление LPS-1 Software Update Package SUP 1.6.0 для системы LPS-1. Новая версия добавляет поддержку TSL tally по TCP/IP, индикаторы уровней аудио и питания в веб-интерфейсе, а также улучшает работу с внешним питанием и диагностическими логами. Обновление уже доступно для загрузки на официальном сайте производителя.\n\n#ПО #ARRI #видео",
-   "orig": "ARRI Live Production System LPS-1 SUP 1.6.0",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_5728f81e.jpg",
-   "source": "Newsshooter",
-   "tg_id": 278,
-   "url": "https://www.newsshooter.com/2026/12/16/arri-live-production-system-lps-1-sup-1-6-0/",
-   "plink": [
-    "LPS-1 Software Update Package SUP 1.6.0",
-    "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/software-and-firmware-updates-for-live-production-system-lps-1"
-   ],
-   "ts": "2026-12-17T06:48:33.111489+00:00"
-  },
-  {
-   "title": "Анонс модульных разделителей CRDBAG Grid Divide 2.0 для жестких кейсов",
-   "text": "Компания CRDBAG анонсировала модульную систему разделителей GRID DIVIDE 2.0, созданную под конкретные модели жестких кейсов. Новая версия получила поддержку крупных кейсов, серый цвет для лучшей видимости мелкого оборудования и гибкие стенки для нестабильной геометрии аппаратуры. Поставки охватывают пять стартовых моделей кейсов, а версия для Nanuk 935 ожидается в начале 2027 года.\n\n#сумки #CRDBAG #кино",
-   "orig": "CRDBAG Grid Divide 2.0",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/crdbag_grid-divide-2.0_00001.jpeg",
-   "source": "Newsshooter",
-   "tg_id": 279,
-   "url": "https://www.newsshooter.com/2026/12/16/crdbag-grid-divide-2-0/",
-   "plink": [
-    "GRID DIVIDE 2.0",
-    "https://crdbag.com/products/grid-divide-2-0"
-   ],
-   "ts": "2026-12-17T07:19:43.963355+00:00"
-  },
-  {
-   "title": "Вышли плагины цветокоррекции Shitsukan Tools для DaVinci Resolve Studio и Final Cut Pro",
-   "text": "Немецкий оператор и колорист Штефан Вагнер выпустил пакет плагинов Shitsukan Tools, предназначенный для работы со сцено-линейным светом на базе расчетов негатива и печати вместо LUT. Набор включает пять инструментов с базовым и расширенным режимами, поддержкой SDR и HDR, а также работой в цветовых пространствах DaVinci Wide Gamut и ACEScct. Стоимость пакета Complete для DaVinci Resolve составляет 169 евро, для Final Cut Pro — 99 евро, а бесплатные инструменты Hakari и Kijun уже доступны для загрузки.\n\n#ПО #Shitsukan #видео",
-   "orig": "Shitsukan Tools– color grading plugins for DaVinci Resolve Studio & Final Cut Pro",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-14.42.48.jpeg",
-   "source": "Newsshooter",
-   "tg_id": 280,
-   "url": "https://www.newsshooter.com/2026/12/16/shitsukan-tools-color-grading-plugins-for-davinci-resolve-studio-final-cut-pro/",
-   "plink": [
-    "Shitsukan Tools",
-    "https://shitsukan.de/tools/"
-   ],
-   "ts": "2026-12-17T07:44:54.589079+00:00"
-  },
-  {
-   "title": "Вышло обновление Video Assist 2.4 с поддержкой многокамерной съемки",
-   "text": "Приложение Video Assist 2.4 получило поддержку одновременного мониторинга, записи и воспроизведения с двух камер на одном iPad. Обновление добавляет режимы Dual и Quad View, синхронизацию управления, инструментов и метаданных. Базовая подписка стоит 129.99 долларов в год, а версия Pro доступна за 199.99 долларов в год.\n\n#ПО #VideoAssist #видео",
-   "orig": "Video Assist 2.4",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_fbc49f7e.jpg",
-   "source": "Newsshooter",
-   "tg_id": 281,
-   "url": "https://www.newsshooter.com/2026/12/16/video-assist-2-4/",
-   "plink": [
-    "Video Assist 2.4",
-    "https://apps.apple.com/us/app/video-assist/id6464140279"
-   ],
-   "ts": "2026-12-17T08:29:57.533896+00:00"
-  },
   {
    "title": "Meta представила модель Muse Video 2 для генерации видео",
    "text": "Компания Meta выпустила новую генеративную модель Muse Video 2, способную создавать ролики длиной до 30 секунд с синхронизированным звуком. Система поддерживает многокадровую генерацию с монтажом и редактирование существующего материала по текстовым инструкциям в разрешении 720p. Официальная стоимость использования через Meta Model API составляет 0,08 доллара за секунду видео.\n\n#ПО #Meta #видео",
