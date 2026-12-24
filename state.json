@@ -1045,7 +1045,8 @@
   "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw": "2026-12-24T12:01:36.555545+00:00",
   "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera": "2026-12-24T12:01:36.555545+00:00",
   "https://www.diyphotography.net/this-celestial-christmas-tree-is-our-galaxy-wishing-you-happy-holidays": "2026-12-24T15:01:29.199146+00:00",
-  "https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026": "2026-12-24T15:01:29.199146+00:00"
+  "https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026": "2026-12-24T15:01:29.199146+00:00",
+  "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148": "2026-12-24T15:01:29.199146+00:00"
  },
  "posted": [
   {
@@ -1904,6 +1905,17 @@
    "url": "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera/",
    "plink": null,
    "ts": "2026-12-24T14:06:55.828385+00:00"
+  },
+  {
+   "title": "Съемка летающего дома Мишель Кхайр",
+   "text": "Команда проекта Michelle Khare использовала для съемки летающего дома камеры Canon C70, Canon C400 и GoPro MISSION 1. Для автономной работы закрепленных внутри камер в течение 35 часов применили аккумуляторы Core SWX gold-mount с USB-C PD. Полет реального дома на гелиевых шарах продолжался около восьми часов.\n\n#опыт #реклама #кино",
+   "orig": "How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148",
+   "image": "https://www.cined.com/content/uploads/2026/12/b2e40127-85b8-47d9-b2d6-7036ab9cc566-300x169.png",
+   "source": "CineD",
+   "tg_id": 361,
+   "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
+   "plink": null,
+   "ts": "2026-12-24T15:44:14.854445+00:00"
   }
  ],
  "fails": {},
@@ -2537,19 +2549,19 @@
    ]
   },
   "cined.co": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
   },
   "player.fm": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
   },
   "iheart.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -3296,7 +3308,7 @@
    ]
   }
  },
- "last_post_ts": 1798121215.8283715,
+ "last_post_ts": 1798127054.8544312,
  "nav_tg": 106,
  "nav_vk": 97
 }
