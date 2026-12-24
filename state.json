@@ -1046,7 +1046,8 @@
   "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera": "2026-12-24T12:01:36.555545+00:00",
   "https://www.diyphotography.net/this-celestial-christmas-tree-is-our-galaxy-wishing-you-happy-holidays": "2026-12-24T15:01:29.199146+00:00",
   "https://www.dpreview.com/opinion/new-years-resolutions-report-card-how-the-dpreview-team-did-in-2026": "2026-12-24T15:01:29.199146+00:00",
-  "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148": "2026-12-24T15:01:29.199146+00:00"
+  "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148": "2026-12-24T15:01:29.199146+00:00",
+  "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors": "2026-12-24T15:01:29.199146+00:00"
  },
  "posted": [
   {
@@ -1916,6 +1917,17 @@
    "url": "https://www.cined.com/how-do-you-film-a-flying-house-inside-michelle-khares-up-house-focus-check-ep148/",
    "plink": null,
    "ts": "2026-12-24T15:44:14.854445+00:00"
+  },
+  {
+   "title": "Asus анонсировала пять новых мониторов серии ROG OLED",
+   "text": "Компания Asus представила пять новых OLED-мониторов линеек ROG Swift и ROG Strix, оснащенных Tandem-панелями с пиковой яркостью до 1800 нит. В линейку вошли две 4K-модели диагональю 31,5 дюйма и три QHD-дисплея диагональю 26,5 дюйма с поддержкой различных режимов частоты обновления. Флагманский монитор ROG Swift OLED PG32UCDN поступит в продажу в начале первого квартала 2027 года, а цены на новинки пока не объявлены.\n\n#мониторы #Asus #видео",
+   "orig": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
+   "image": "https://petapixel.com/assets/uploads/2026/12/ASUS-Unveils-Five-New-ROG-OLED-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 362,
+   "url": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
+   "plink": null,
+   "ts": "2026-12-24T17:09:58.560828+00:00"
   }
  ],
  "fails": {},
@@ -3308,7 +3320,7 @@
    ]
   }
  },
- "last_post_ts": 1798127054.8544312,
+ "last_post_ts": 1798132198.5608175,
  "nav_tg": 106,
  "nav_vk": 97
 }
