@@ -1047,7 +1047,8 @@
   "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd": "2026-12-24T09:01:23.966391+00:00",
   "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light": "2026-12-24T09:01:23.966391+00:00",
   "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent": "2026-12-24T09:01:23.966391+00:00",
-  "https://www.diyphotography.net/world-sports-photography-awards-2027-finalists-our-top-pick": "2026-12-24T12:01:36.555545+00:00"
+  "https://www.diyphotography.net/world-sports-photography-awards-2027-finalists-our-top-pick": "2026-12-24T12:01:36.555545+00:00",
+  "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw": "2026-12-24T12:01:36.555545+00:00"
  },
  "posted": [
   {
@@ -1931,6 +1932,17 @@
    "url": "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent/",
    "plink": null,
    "ts": "2026-12-24T10:44:30.897310+00:00"
+  },
+  {
+   "title": "Вышло обновление AtomOS 12.9 для мониторов-рекордеров Atomos",
+   "text": "Компания Atomos выпустила бесплатное обновление AtomOS 12.9.0 для мониторов-рекордеров Ninja TX, Ninja TX GO и Ninja RAW. Главным нововведением стала возможность калибровки дисплея прямо на устройстве с помощью USB-колориметра без использования компьютера. Прошивка также добавляет поддержку записи ProRes RAW с камеры Panasonic LUMIX SHX1 и расширяет управление камерой и касанием для ряда новых моделей камер.\n\n#ПО #Atomos #видео",
+   "orig": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
+   "image": "https://www.cined.com/content/uploads/2026/12/atomos-ninja-atomos-12-9-panasonic-lumix-shx1-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 359,
+   "url": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
+   "plink": null,
+   "ts": "2026-12-24T12:24:46.517102+00:00"
   }
  ],
  "fails": {},
@@ -2012,7 +2024,7 @@
    ]
   },
   "cvp.com": {
-   "n": 9,
+   "n": 12,
    "src": [
     "CineD"
    ]
@@ -3256,9 +3268,10 @@
    ]
   },
   "atomos.com": {
-   "n": 1,
+   "n": 3,
    "src": [
-    "Newsshooter"
+    "Newsshooter",
+    "CineD"
    ]
   },
   "humanprovenance.film": {
@@ -3308,9 +3321,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "support.atomos.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798109070.8972986,
+ "last_post_ts": 1798115086.5170915,
  "nav_tg": 106,
  "nav_vk": 97
 }

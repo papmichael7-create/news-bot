@@ -1,5 +1,17 @@
 [
  {
+  "title": "Вышло обновление AtomOS 12.9 для мониторов-рекордеров Atomos",
+  "text": "Компания Atomos выпустила бесплатное обновление AtomOS 12.9.0 для мониторов-рекордеров Ninja TX, Ninja TX GO и Ninja RAW. Главным нововведением стала возможность калибровки дисплея прямо на устройстве с помощью USB-колориметра без использования компьютера. Прошивка также добавляет поддержку записи ProRes RAW с камеры Panasonic LUMIX SHX1 и расширяет управление камерой и касанием для ряда новых моделей камер.\n\n#ПО #Atomos #видео",
+  "orig": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
+  "source": "CineD",
+  "ts": "2026-12-24T12:24:46.517102+00:00",
+  "image": "https://www.cined.com/content/uploads/2026/12/atomos-ninja-atomos-12-9-panasonic-lumix-shx1-featured-300x169.jpg",
+  "url": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
+  "plink": null,
+  "tg_id": 359,
+  "slug": "2026-12-24-vyshlo-obnovlenie-atomos-12-9-dlya-monitorov-rekorderov-atomos-f09b8"
+ },
+ {
   "title": "Патент Nikon описывает кинокамеру для многопоточной виртуальной продакшн-съемки",
   "text": "Компания Nikon получила патент на технологию кинокамеры для виртуального продакшна, позволяющую записывать несколько вариантов одной сцены с разными виртуальными фонами и освещением за один дубль. Система использует высокоскоростную съемку с покадровым разделением потоков, распределяя кадры по независимым видеодорожкам. В описании также упоминаются сжатая RAW-запись и оптическая передача данных.\n\n#камеры #Nikon #кино",
   "orig": "Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming",
