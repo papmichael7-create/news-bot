@@ -1052,7 +1052,8 @@
   "https://tilta.com/2026/12/tilta-supports-the-production-of-beast-games-season-3": "2026-12-24T00:01:26.006098+00:00",
   "https://petapixel.com/2026/12/23/nikon-in-2026-a-strong-year-headlined-by-the-z70": "2026-12-24T00:01:26.006098+00:00",
   "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-ctrlmovie": "2026-12-24T00:01:26.006098+00:00",
-  "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review": "2026-12-24T00:01:26.006098+00:00"
+  "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review": "2026-12-24T00:01:26.006098+00:00",
+  "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera": "2026-12-24T03:01:32.509942+00:00"
  },
  "posted": [
   {
@@ -1992,6 +1993,17 @@
    "url": "https://nofilmschool.com/andrew-wehde-the-bear-cinematography",
    "plink": null,
    "ts": "2026-12-23T18:39:34.155314+00:00"
+  },
+  {
+   "title": "Представлен прототип цифровой кинокамеры AltCineCam NIKODA в ретро-стиле",
+   "text": "Разработчики Том из Filmatura и Эрик Саттон создали рабочий прототип цифровой кинокамеры AltCineCam NIKODA, вдохновленный классическими камерами Super 8. Устройство оснащено небольшим сенсором формата Super 8 с динамическим диапазоном около 11.5 стопов и поддерживает запись в 2K CinemaDNG RAW и H.265. Корпус будущей серийной версии выполнят из алюминия, а интерфейс получит сменные крепления для оптики C-mount, D-mount, EF и Micro Four Thirds. Дата выхода и стоимость пока не объявлены.\n\n#камеры #AltCineCam #кино",
+   "orig": "AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NIKODA.jpg",
+   "source": "Newsshooter",
+   "tg_id": 356,
+   "url": "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/",
+   "plink": null,
+   "ts": "2026-12-24T04:16:45.868561+00:00"
   }
  ],
  "fails": {},
@@ -3371,7 +3383,7 @@
    ]
   }
  },
- "last_post_ts": 1798051174.1553047,
+ "last_post_ts": 1798085805.8685534,
  "nav_tg": 106,
  "nav_vk": 97
 }
