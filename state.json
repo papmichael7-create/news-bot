@@ -1048,7 +1048,8 @@
   "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light": "2026-12-24T09:01:23.966391+00:00",
   "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent": "2026-12-24T09:01:23.966391+00:00",
   "https://www.diyphotography.net/world-sports-photography-awards-2027-finalists-our-top-pick": "2026-12-24T12:01:36.555545+00:00",
-  "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw": "2026-12-24T12:01:36.555545+00:00"
+  "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw": "2026-12-24T12:01:36.555545+00:00",
+  "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera": "2026-12-24T12:01:36.555545+00:00"
  },
  "posted": [
   {
@@ -1943,6 +1944,17 @@
    "url": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
    "plink": null,
    "ts": "2026-12-24T12:24:46.517102+00:00"
+  },
+  {
+   "title": "CineBack для Sony FX5 превращает компактную камеру в полноразмерный киносетап",
+   "text": "Компания Camera Foundry представила риг CineBack для Sony FX5, который придает компактной камере эргономику и возможности распределения питания крупных киносистем. Система включает поддержку V-Mount или Gold Mount аккумуляторов, порты D-Tap и USB-C, а также интеграцию с видоискателем и аудиоручкой. Стоимость устройства начинается от 349.99 долларов, а первые поставки запланированы на середину — конец января 2027 года.\n\n#аксессуары #Sony #кино",
+   "orig": "This Is What the Sony FX5 Looks Like as a Full-Size Cinema Camera",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/This-Is-What-the-Sony-FX5-Looks-Like-as-a-Full-Size-Cinema-Camera.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 360,
+   "url": "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera/",
+   "plink": null,
+   "ts": "2026-12-24T14:06:55.828385+00:00"
   }
  ],
  "fails": {},
@@ -3327,9 +3339,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "camerafoundry.com": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
   }
  },
- "last_post_ts": 1798115086.5170915,
+ "last_post_ts": 1798121215.8283715,
  "nav_tg": 106,
  "nav_vk": 97
 }
