@@ -1049,7 +1049,8 @@
   "https://www.newsshooter.com/2026/12/23/tilta-camera-cage-for-osmo-360-ii-with-horizontal-mounting-kit": "2026-12-24T03:01:32.509942+00:00",
   "https://nofilmschool.com/lumix-production-workflow": "2026-12-24T06:01:29.607388+00:00",
   "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd": "2026-12-24T09:01:23.966391+00:00",
-  "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light": "2026-12-24T09:01:23.966391+00:00"
+  "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light": "2026-12-24T09:01:23.966391+00:00",
+  "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent": "2026-12-24T09:01:23.966391+00:00"
  },
  "posted": [
   {
@@ -1936,6 +1937,17 @@
     "https://tilta.com/shop/camera-cage-for-osmo-360-ii-horizontal-mounting-kit-black/"
    ],
    "ts": "2026-12-24T04:55:26.191044+00:00"
+  },
+  {
+   "title": "Патент Nikon описывает кинокамеру для многопоточной виртуальной продакшн-съемки",
+   "text": "Компания Nikon получила патент на технологию кинокамеры для виртуального продакшна, позволяющую записывать несколько вариантов одной сцены с разными виртуальными фонами и освещением за один дубль. Система использует высокоскоростную съемку с покадровым разделением потоков, распределяя кадры по независимым видеодорожкам. В описании также упоминаются сжатая RAW-запись и оптическая передача данных.\n\n#камеры #Nikon #кино",
+   "orig": "Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Patents-Cinema-Camera-Technology-for-Advanced-LED-Wall-Filming.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 358,
+   "url": "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent/",
+   "plink": null,
+   "ts": "2026-12-24T10:44:30.897310+00:00"
   }
  ],
  "fails": {},
@@ -3315,7 +3327,7 @@
    ]
   }
  },
- "last_post_ts": 1798088126.1910355,
+ "last_post_ts": 1798109070.8972986,
  "nav_tg": 106,
  "nav_vk": 97
 }
