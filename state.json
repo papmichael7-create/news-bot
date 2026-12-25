@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://ymcinema.com/2026/11/25/nikon-positions-red-as-an-upgrade-path-for-mirrorless-shooters": "2026-11-25T16:30:46.458606+00:00",
-  "https://nofilmschool.com/planes-trains-automobiles-like-me": "2026-11-25T16:30:46.458606+00:00",
-  "https://britishcinematographer.co.uk/european-parliament-unveils-2027-lux-audience-award-finalists": "2026-11-25T16:30:46.458606+00:00",
-  "https://nofilmschool.com/free-uk-documentary-contest": "2026-11-25T16:30:46.458606+00:00",
-  "https://ymcinema.com/2026/11/25/sony-fx5-is-now-netflix-approved": "2026-11-25T16:30:46.458606+00:00",
-  "https://nofilmschool.com/death-boom-editor-christopher-cavanagh": "2026-11-25T18:00:58.272432+00:00",
-  "https://www.provideocoalition.com/radeus-labs-ignite-sff-ai-workstation": "2026-11-25T18:00:58.272432+00:00",
-  "https://nofilmschool.com/dji-products-ending-service-terms": "2026-11-25T18:00:58.272432+00:00",
-  "https://nofilmschool.com/why-scenes-feel-flat": "2026-11-25T18:00:58.272432+00:00",
   "https://nofilmschool.com/canon-rumors-2027": "2026-11-25T19:30:45.226329+00:00",
   "https://nofilmschool.com/sigma-lens-holiday-savings": "2026-11-25T19:30:45.226329+00:00",
   "https://nofilmschool.com/state-of-indie-producing-financing": "2026-11-25T19:30:45.226329+00:00",
@@ -1036,7 +1027,12 @@
   "https://www.diyphotography.net/the-netherlands-bans-meta-smart-glasses-privacy-concerns": "2026-12-25T12:01:27.662722+00:00",
   "https://www.dpreview.com/articles/holiday-greetings-2026": "2026-12-25T12:01:27.662722+00:00",
   "https://www.diyphotography.net/model-sues-fashion-brand-for-using-his-photos-in-ai-generated-ads": "2026-12-25T12:01:27.662722+00:00",
-  "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras": "2026-12-25T12:01:27.662722+00:00"
+  "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras": "2026-12-25T12:01:27.662722+00:00",
+  "https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter": "2026-12-25T18:01:44.112244+00:00",
+  "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5": "2026-12-25T18:01:44.112244+00:00",
+  "https://nofilmschool.com/bob-clark-christmas-movies-horror-comedy": "2026-12-25T18:01:44.112244+00:00",
+  "https://nofilmschool.com/ideas-for-movies-about-santa": "2026-12-25T18:01:44.112244+00:00",
+  "https://nofilmschool.com/directors-most-christmas-movies": "2026-12-25T18:01:44.112244+00:00"
  },
  "posted": [
   {
@@ -1840,7 +1836,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://ymcinema.com/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W51",
