@@ -1038,7 +1038,8 @@
   "https://nofilmschool.com/best-performances-without-an-oscar-nomination": "2026-12-24T21:01:25.661491+00:00",
   "https://nofilmschool.com/10-christmas-horror-movies": "2026-12-24T21:01:25.661491+00:00",
   "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras": "2026-12-24T21:01:25.661491+00:00",
-  "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors": "2026-12-25T03:01:26.691832+00:00"
+  "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors": "2026-12-25T03:01:26.691832+00:00",
+  "https://deitymic.com/blog/over-200-pr-2-units-record-tvs-biggest-show": "2026-12-25T03:01:26.691832+00:00"
  },
  "posted": [
   {
@@ -1891,6 +1892,17 @@
    "url": "https://nofilmschool.com/frank-capra-wonderful-life-structure",
    "plink": null,
    "ts": "2026-12-24T20:22:28.700716+00:00"
+  },
+  {
+   "title": "Запись звука на шоу Beast Games с помощью рекордеров Deity",
+   "text": "На съемках третьего сезона шоу Beast Games звуковая команда использовала карманные рекордеры Deity PR-2 для записи каждого участника: на площадке было 210 единиц, а в ежедневном использовании — в среднем 195. Устройства синхронизировались по тайм-коду с помощью генераторов Deity TC-1 и обеспечивали до 28 часов автономной работы от двух батареек AA Lithium. Рекордеры позволили решить проблему нехватки радиочастотного спектра и сложного радиоокружения на масштабной площадке.\n\n#звук #Deity",
+   "orig": "Over 200 PR-2 Units Record TV’s Biggest Show",
+   "image": null,
+   "source": "Deity Microphones",
+   "tg_id": 366,
+   "url": "https://deitymic.com/blog/over-200-pr-2-units-record-tvs-biggest-show/",
+   "plink": null,
+   "ts": "2026-12-25T04:33:07.127050+00:00"
   }
  ],
  "fails": {},
@@ -2826,9 +2838,10 @@
    ]
   },
   "people.com": {
-   "n": 1,
+   "n": 2,
    "src": [
-    "Y.M.Cinema Magazine"
+    "Y.M.Cinema Magazine",
+    "Deity Microphones"
    ]
   },
   "nme.com": {
@@ -3301,7 +3314,7 @@
    ]
   }
  },
- "last_post_ts": 1798143748.7007024,
+ "last_post_ts": 1798173187.1270401,
  "nav_tg": 106,
  "nav_vk": 97
 }
