@@ -1039,7 +1039,8 @@
   "https://nofilmschool.com/10-christmas-horror-movies": "2026-12-24T21:01:25.661491+00:00",
   "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras": "2026-12-24T21:01:25.661491+00:00",
   "https://www.newsshooter.com/2026/12/24/asus-announced-5-new-rog-oled-monitors": "2026-12-25T03:01:26.691832+00:00",
-  "https://deitymic.com/blog/over-200-pr-2-units-record-tvs-biggest-show": "2026-12-25T03:01:26.691832+00:00"
+  "https://deitymic.com/blog/over-200-pr-2-units-record-tvs-biggest-show": "2026-12-25T03:01:26.691832+00:00",
+  "https://deitymic.com/blog/one-set-one-time-one-world": "2026-12-25T03:01:26.691832+00:00"
  },
  "posted": [
   {
@@ -1903,6 +1904,17 @@
    "url": "https://deitymic.com/blog/over-200-pr-2-units-record-tvs-biggest-show/",
    "plink": null,
    "ts": "2026-12-25T04:33:07.127050+00:00"
+  },
+  {
+   "title": "Опыт применения экосистемы Deity на съемках документального проекта",
+   "text": "Звукорежиссер Санхун Пак рассказал об опыте использования оборудования Deity на съемках документального фильма в Южной Корее. В рабочий процесс вошли генераторы тайм-кода DEITY TC-1, передатчики THEOS, рекордеры PR-2 и приемники DIFB, объединенные через приложение Sidus Audio. Использование единой экосистемы позволило упростить синхронизацию звука с нескольких камер и удаленный мониторинг на сложных локациях.\n\n#опыт #документалка #звук",
+   "orig": "One Set, One Time, One World",
+   "image": null,
+   "source": "Deity Microphones",
+   "tg_id": 367,
+   "url": "https://deitymic.com/blog/one-set-one-time-one-world/",
+   "plink": null,
+   "ts": "2026-12-25T05:02:41.631858+00:00"
   }
  ],
  "fails": {},
@@ -3314,7 +3326,7 @@
    ]
   }
  },
- "last_post_ts": 1798173187.1270401,
+ "last_post_ts": 1798174961.6318479,
  "nav_tg": 106,
  "nav_vk": 97
 }
