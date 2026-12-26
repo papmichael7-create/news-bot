@@ -1031,7 +1031,8 @@
   "https://nofilmschool.com/ebenezer-creating-a-new-take-on-a-classic-tale": "2026-12-25T21:01:38.587383+00:00",
   "https://ymcinema.com/2026/12/25/sony-fx5-arri-alexa-35-viewing-platform": "2026-12-25T21:01:38.587383+00:00",
   "https://www.diyphotography.net/five-years-of-james-webb-looking-back-at-the-launch-images": "2026-12-26T03:01:29.935946+00:00",
-  "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle": "2026-12-26T03:01:29.935946+00:00"
+  "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle": "2026-12-26T03:01:29.935946+00:00",
+  "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx": "2026-12-26T03:01:29.935946+00:00"
  },
  "posted": [
   {
@@ -1817,6 +1818,20 @@
    "url": "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle/",
    "plink": null,
    "ts": "2026-12-26T04:14:16.251138+00:00"
+  },
+  {
+   "title": "Анонс пакета плагинов DialogSUITE для работы с диалогами",
+   "text": "Компания Driftwood анонсировала трио аудиоплагинов DialogLAB, DialogDIRECTOR и DialogSOUNDFX для очистки речи, выравнивания уровней и генерации фоновых эффектов. Плагины поддерживают DaVinci Resolve, Final Cut Pro и другие хосты с форматами Audio Unit, VST3 и CLAP. Комплект DialogSUITE стоит 229 долларов, а отдельные модули доступны по цене от 79 до 149 долларов.\n\n#ПО #Driftwood #звук",
+   "orig": "Driftwood DialogLAB, DialogDIRECTOR, & DialogSOUNDFX",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-26-at-8.12.41.png",
+   "source": "Newsshooter",
+   "tg_id": 371,
+   "url": "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx/",
+   "plink": [
+    "DialogSUITE",
+    "https://driftwood-dctl.com/products/dialogsuite"
+   ],
+   "ts": "2026-12-26T05:20:25.439883+00:00"
   }
  ],
  "fails": {},
@@ -3232,9 +3247,21 @@
    "src": [
     "No Film School"
    ]
+  },
+  "driftwood-dctl.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
+  },
+  "driftwoodplugins.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1798258456.2511292,
+ "last_post_ts": 1798262425.4398715,
  "nav_tg": 106,
  "nav_vk": 97
 }
