@@ -1022,7 +1022,8 @@
   "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027": "2026-12-26T15:02:07.941087+00:00",
   "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving": "2026-12-26T15:02:07.941087+00:00",
   "https://www.provideocoalition.com/adobe-camera-raw-19-1-update": "2026-12-26T15:02:07.941087+00:00",
-  "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026": "2026-12-26T15:02:07.941087+00:00"
+  "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026": "2026-12-26T15:02:07.941087+00:00",
+  "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027": "2026-12-26T18:01:26.691142+00:00"
  },
  "posted": [
   {
@@ -1758,6 +1759,17 @@
    "url": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
    "plink": null,
    "ts": "2026-12-26T17:06:34.822296+00:00"
+  },
+  {
+   "title": "ARRI проводит масштабную распродажу склада в преддверии новинок 2027 года",
+   "text": "Компания ARRI запустила распродажу складских остатков со скидками на объективы, системы управления и аксессуары, освобождая место для новых продуктов 2027 года. В каталог вошли линейки Master Prime, Ultra Prime, Master Anamorphic и Alura, при этом цифровые кинокамеры в список не попали. Все позиции являются новыми и реализуются до окончания запасов.\n\n#индустрия #ARRI #кино",
+   "orig": "ARRI Clears Inventory Ahead of New Products in 2027",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/ARRI-Clears-Inventory-Ahead-of-New-Products-in-2027.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 375,
+   "url": "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027/",
+   "plink": null,
+   "ts": "2026-12-26T18:02:51.114255+00:00"
   }
  ],
  "fails": {},
@@ -2072,11 +2084,12 @@
    ]
   },
   "arri.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "CineD",
     "No Film School",
-    "Newsshooter"
+    "Newsshooter",
+    "Y.M.Cinema Magazine"
    ]
   },
   "shop.lomography.com": {
@@ -3187,7 +3200,7 @@
    ]
   }
  },
- "last_post_ts": 1798304794.8222873,
+ "last_post_ts": 1798308171.114241,
  "nav_tg": 106,
  "nav_vk": 97
 }
