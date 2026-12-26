@@ -1023,7 +1023,8 @@
   "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving": "2026-12-26T15:02:07.941087+00:00",
   "https://www.provideocoalition.com/adobe-camera-raw-19-1-update": "2026-12-26T15:02:07.941087+00:00",
   "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026": "2026-12-26T15:02:07.941087+00:00",
-  "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027": "2026-12-26T18:01:26.691142+00:00"
+  "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027": "2026-12-26T18:01:26.691142+00:00",
+  "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote": "2026-12-26T18:01:26.691142+00:00"
  },
  "posted": [
   {
@@ -1770,6 +1771,17 @@
    "url": "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027/",
    "plink": null,
    "ts": "2026-12-26T18:02:51.114255+00:00"
+  },
+  {
+   "title": "GoPro ожидает голосование по слиянию со Starman Optical на фоне предупреждения Nasdaq",
+   "text": "Акционеры GoPro определятся с планами по слиянию со Starman Optical четвертого января 2027 года, незадолго до чего компания получила уведомление от Nasdaq из-за падения акций ниже одного доллара. В случае одобрения сделки основатель компании Николас Вудман покинет свой пост, а руководство перейдет к Чарльзу Тебеле. За третий квартал производитель отгрузил 212 000 камер, что отражает падение показателей на фоне финансовых трудностей.\n\n#индустрия #GoPro #видео",
+   "orig": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
+   "image": "https://www.cined.com/content/uploads/2026/12/gopro-mission-1-pro-ils-nasdaq-notice-merger-vote-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 376,
+   "url": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
+   "plink": null,
+   "ts": "2026-12-26T20:17:01.533277+00:00"
   }
  ],
  "fails": {},
@@ -3198,9 +3210,27 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "sec.gov": {
+   "n": 4,
+   "src": [
+    "CineD"
+   ]
+  },
+  "idc.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "investor.gopro.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798308171.114241,
+ "last_post_ts": 1798316221.533267,
  "nav_tg": 106,
  "nav_vk": 97
 }
