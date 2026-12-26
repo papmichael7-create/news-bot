@@ -1028,7 +1028,8 @@
   "https://ymcinema.com/2026/12/25/sony-fx5-arri-alexa-35-viewing-platform": "2026-12-25T21:01:38.587383+00:00",
   "https://www.diyphotography.net/five-years-of-james-webb-looking-back-at-the-launch-images": "2026-12-26T03:01:29.935946+00:00",
   "https://www.newsshooter.com/2026/12/25/bright-tangerine-chakra-wheel-grip-handle": "2026-12-26T03:01:29.935946+00:00",
-  "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx": "2026-12-26T03:01:29.935946+00:00"
+  "https://www.newsshooter.com/2026/12/25/driftwood-dialoglab-dialogdirector-dialogsoundfx": "2026-12-26T03:01:29.935946+00:00",
+  "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor": "2026-12-26T06:01:25.978761+00:00"
  },
  "posted": [
   {
@@ -1750,6 +1751,17 @@
     "https://driftwood-dctl.com/products/dialogsuite"
    ],
    "ts": "2026-12-26T05:20:25.439883+00:00"
+  },
+  {
+   "title": "Анонсирован монитор LG UltraFine evo AI 40U990C-W",
+   "text": "Компания LG представила изогнутый ультраширокий монитор LG UltraFine evo AI 40U990C-W диагональю 39,7 дюйма с разрешением 5K2K и частотой обновления до 120 Гц. Новинка оснащена панелью Nano IPS Black с охватом 99% DCI-P3, портами Thunderbolt 5 и поддержкой функций искусственного интеллекта. Продажи в Японии начнутся в конце февраля по цене ￥209,800 (около 1295 долларов США).\n\n#мониторы #LG #видео",
+   "orig": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/LG.jpg",
+   "source": "Newsshooter",
+   "tg_id": 372,
+   "url": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
+   "plink": null,
+   "ts": "2026-12-26T07:09:24.420862+00:00"
   }
  ],
  "fails": {},
@@ -3179,7 +3191,7 @@
    ]
   }
  },
- "last_post_ts": 1798262425.4398715,
+ "last_post_ts": 1798268964.4208539,
  "nav_tg": 106,
  "nav_vk": 97
 }
