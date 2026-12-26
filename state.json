@@ -1025,7 +1025,8 @@
   "https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones": "2026-12-26T12:01:33.219204+00:00",
   "https://www.provideocoalition.com/asus-rog-oled-monitors-ces-2027": "2026-12-26T15:02:07.941087+00:00",
   "https://petapixel.com/2026/12/26/photography-deals-are-the-gift-that-keeps-giving": "2026-12-26T15:02:07.941087+00:00",
-  "https://www.provideocoalition.com/adobe-camera-raw-19-1-update": "2026-12-26T15:02:07.941087+00:00"
+  "https://www.provideocoalition.com/adobe-camera-raw-19-1-update": "2026-12-26T15:02:07.941087+00:00",
+  "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026": "2026-12-26T15:02:07.941087+00:00"
  },
  "posted": [
   {
@@ -1761,6 +1762,17 @@
     "https://helpx.adobe.com/camera-raw/desktop/troubleshoot/camera-raw-plug-in-installer.html"
    ],
    "ts": "2026-12-26T15:39:56.754249+00:00"
+  },
+  {
+   "title": "Fujifilm анонсировала гибридную камеру Instax с функцией записи видео",
+   "text": "Компания Fujifilm представила новую гибридную камеру Instax, способную снимать как фотографии, так и видео, но она доступна только в Японии.\n\n#камеры #Fujifilm #фото",
+   "orig": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/gi-year-in-stories-2026-Lead.jpg",
+   "source": "DPReview",
+   "tg_id": 374,
+   "url": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
+   "plink": null,
+   "ts": "2026-12-26T17:06:34.822296+00:00"
   }
  ],
  "fails": {},
@@ -1978,7 +1990,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 61,
+   "n": 63,
    "src": [
     "DPReview"
    ]
@@ -3193,7 +3205,7 @@
    ]
   }
  },
- "last_post_ts": 1798299596.754241,
+ "last_post_ts": 1798304794.8222873,
  "nav_tg": 106,
  "nav_vk": 97
 }
