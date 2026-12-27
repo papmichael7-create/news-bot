@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://nofilmschool.com/american-christmas-movies": "2026-11-27T19:30:44.861316+00:00",
-  "https://nofilmschool.com/sekonic-l-878du-light-meter": "2026-11-27T21:01:02.107354+00:00",
   "https://www.cined.com/new-york-times-photoshop-2027-freelance-photographers-generative-ai-c2pa-metadata": "2026-11-28T00:01:04.391392+00:00",
   "https://ymcinema.com/2026/11/28/canon-eos-r5-c-at-its-lowest-price-of-the-year-on-amazon-for-cyber-monday": "2026-11-28T15:00:59.559872+00:00",
   "https://ymcinema.com/2026/11/28/canon-8k-cinema-camera-is-on-amazon-cyber-monday": "2026-11-28T18:01:15.933791+00:00",
@@ -1013,31 +1011,6 @@
  },
  "posted": [
   {
-   "title": "Приложение AaronFilm для iPhone симулирует физику пленки на уровне кристаллов",
-   "text": "Разработчик Аарон Расмуссен выпустил бесплатное приложение AaronFilm для iPhone, которое вместо применения фильтров симулирует физический процесс экспонирования и проявки 35мм негатива на основе RAW-данных. Программа рассчитывает структуру каждого кристалла и слоя пленки, что требует значительных вычислительных ресурсов и времени на обработку одного кадра. Стоимость разового апгрейда до версии Pro составляет 5 долларов или 6 евро в немецком App Store.\n\n#ПО #AaronFilm #фото",
-   "orig": "AaronFilm iPhone App Simulates Film Physics Down to the Silver Halide Crystal",
-   "image": "https://www.cined.com/content/uploads/2026/12/aanalog-aaronfilm-iphone-app-featured-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 318,
-   "url": "https://www.cined.com/aaronfilm-iphone-app-simulates-film-physics-down-to-the-silver-halide-crystal/",
-   "plink": [
-    "AaronFilm",
-    "https://apps.apple.com/us/app/aaronfilm/id6834455803"
-   ],
-   "ts": "2026-12-20T18:33:14.341811+00:00"
-  },
-  {
-   "title": "Hasselblad представила объектив XCD 65mm f/1.7 E",
-   "text": "Компания Hasselblad анонсировала объектив Hasselblad XCD 65mm f/1.7 E для средноформатных камер. Новинка стала первым светосильным объективом бренда с диафрагмой f/1.7 и системой автофокусировки на базе линейного мотора с голосовой катушкой. Объектив обеспечивает эквивалентное фокусное расстояние около 50 мм и открывает новую серию оптики компании.\n\n#оптика #Hasselblad #фото",
-   "orig": "Hasselblad In 2026: Quality Without Quantity",
-   "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-recap-2026-featured.jpg",
-   "source": "Equipment | PetaPixel",
-   "tg_id": 319,
-   "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
-   "plink": null,
-   "ts": "2026-12-20T20:12:56.392931+00:00"
-  },
-  {
    "title": "Камеры и форматы фильмов претендентов на Оскар 2027",
    "text": "Академия кинематографических искусств и наук опубликовала шорт-лист претендентов в категории «Лучшая операторская работа» на 99-й церемонии «Оскар». Из двадцати отобранных картин семь сняты преимущественно на пленку различных форматов, включая IMAX и VistaVision, а пять проектов созданы на цифровые камеры ARRI. Также в список вошли фильмы, снятые на технику Sony и RED.\n\n#индустрия #фильм #кино",
    "orig": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
@@ -1726,9 +1699,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.litepanels.com/en/feed/": 2
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
