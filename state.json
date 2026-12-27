@@ -1026,7 +1026,8 @@
   "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud": "2026-12-27T00:01:34.355804+00:00",
   "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder": "2026-12-27T00:01:34.355804+00:00",
   "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit": "2026-12-27T03:01:31.444533+00:00",
-  "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone": "2026-12-27T03:01:31.444533+00:00"
+  "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone": "2026-12-27T03:01:31.444533+00:00",
+  "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube": "2026-12-27T03:01:31.444533+00:00"
  },
  "posted": [
   {
@@ -1806,6 +1807,17 @@
    "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
    "plink": null,
    "ts": "2026-12-27T04:55:46.584113+00:00"
+  },
+  {
+   "title": "Bright Tangerine представила компактный крепежный аксессуар Cheese Cube",
+   "text": "Компания Bright Tangerine анонсировала небольшой крепежный элемент Bright Tangerine Cheese Cube, оснащенный резьбой 3/8-16 и 1/4-20 дюймов на всех гранях, а также точками MAP M4. Новинка разработана для использования в сочетании с системой OpenRig и поддерживает установку быстросъемного соединения через опциональный зажим NATO. Устройство доступно для предзаказа по цене 31,50 доллара США.\n\n#аксессуары #BrightTangerine #съемка",
+   "orig": "Bright Tangerine Cheese Cube",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Bright-Tangerine-Cheese-Cube.jpg",
+   "source": "Newsshooter",
+   "tg_id": 379,
+   "url": "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/",
+   "plink": null,
+   "ts": "2026-12-27T05:16:33.851491+00:00"
   }
  ],
  "fails": {},
@@ -3254,7 +3266,7 @@
    ]
   }
  },
- "last_post_ts": 1798347346.5841014,
+ "last_post_ts": 1798348593.8514788,
  "nav_tg": 106,
  "nav_vk": 97
 }
