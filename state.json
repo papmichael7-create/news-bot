@@ -1012,7 +1012,8 @@
   "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production": "2026-12-27T12:01:33.105403+00:00",
   "https://www.dpreview.com/photography/smaller-cameras-bigger-batteries-2026s-emerging-camera-trends": "2026-12-27T15:01:24.838169+00:00",
   "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone": "2026-12-27T15:01:24.838169+00:00",
-  "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback": "2026-12-27T15:01:24.838169+00:00"
+  "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback": "2026-12-27T15:01:24.838169+00:00",
+  "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses": "2026-12-27T15:01:24.838169+00:00"
  },
  "posted": [
   {
@@ -1714,6 +1715,17 @@
    "url": "https://www.newsshooter.com/2026/12/26/bright-tangerine-cheese-cube/",
    "plink": null,
    "ts": "2026-12-27T05:16:33.851491+00:00"
+  },
+  {
+   "title": "Фильм Мстители: Судный день снимают на ARRI ALEXA 265 и новые линзы AKIRA",
+   "text": "Фильм Avengers: Doomsday стал первой полнометражной картиной, снятой на камеры ARRI ALEXA 265 в паре с эксклюзивными объективами ARRI Rental AKIRA. Оператор-постановщик Newton Thomas Sigel также использовал в работе винтажные анаморфотные и советские объективы. Съемочный комплект включает оптику для достижения выразительных визуальных характеристик при сохранении возможностей цифрового сенсора формата 6.5K.\n\n#камеры #ARRI #кино",
+   "orig": "Avengers: Doomsday Shot on ARRI ALEXA 265: The First Film to Use AKIRA Lenses",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Avengers-Doomsday-Shot-on-ARRI-ALEXA-265-The-First-Film-to-Use-AKIRA-Lenses.006.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 381,
+   "url": "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses/",
+   "plink": null,
+   "ts": "2026-12-27T15:47:45.817994+00:00"
   }
  ],
  "fails": {},
@@ -3164,7 +3176,7 @@
    ]
   }
  },
- "last_post_ts": 1798348593.8514788,
+ "last_post_ts": 1798386465.817983,
  "nav_tg": 106,
  "nav_vk": 97
 }
