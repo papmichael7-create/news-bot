@@ -1024,7 +1024,8 @@
   "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027": "2026-12-26T18:01:26.691142+00:00",
   "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote": "2026-12-26T18:01:26.691142+00:00",
   "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud": "2026-12-27T00:01:34.355804+00:00",
-  "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder": "2026-12-27T00:01:34.355804+00:00"
+  "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder": "2026-12-27T00:01:34.355804+00:00",
+  "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit": "2026-12-27T03:01:31.444533+00:00"
  },
  "posted": [
   {
@@ -1782,6 +1783,17 @@
    "url": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
    "plink": null,
    "ts": "2026-12-26T20:17:01.533277+00:00"
+  },
+  {
+   "title": "Анонс комплекта света SmallRig RM 06B Macro Photography LED Light",
+   "text": "Компания SmallRig представила набор освещения SmallRig RM 06B Macro Photography LED Light (2-Light Kit), предназначенный для макросъемки. Приборы поддерживают регулировку цветовой температуры от 2000 до 9000K, индекс CRI 92 и аккумулятор емкостью 2600mAh с автономностью до 140 минут на максимальной яркости. Комплект из двух источников поступил в продажу по цене 139.99 долларов США.\n\n#свет #SmallRig #съемка",
+   "orig": "SmallRig RM 06B Macro Photography LED Light (2-Light Kit)",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SmallRig-RM-06B-Macro-Photography-LED-Light.jpg",
+   "source": "Newsshooter",
+   "tg_id": 377,
+   "url": "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/",
+   "plink": null,
+   "ts": "2026-12-27T04:04:36.498900+00:00"
   }
  ],
  "fails": {},
@@ -3230,7 +3242,7 @@
    ]
   }
  },
- "last_post_ts": 1798316221.533267,
+ "last_post_ts": 1798344276.4988875,
  "nav_tg": 106,
  "nav_vk": 97
 }
