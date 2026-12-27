@@ -1025,7 +1025,8 @@
   "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote": "2026-12-26T18:01:26.691142+00:00",
   "https://www.provideocoalition.com/ai-is-changing-adobes-creative-cloud": "2026-12-27T00:01:34.355804+00:00",
   "https://www.newsshooter.com/2026/12/26/3d-film-parts-13-inch-ipad-holder-with-a-built-in-can-holder": "2026-12-27T00:01:34.355804+00:00",
-  "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit": "2026-12-27T03:01:31.444533+00:00"
+  "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit": "2026-12-27T03:01:31.444533+00:00",
+  "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone": "2026-12-27T03:01:31.444533+00:00"
  },
  "posted": [
   {
@@ -1794,6 +1795,17 @@
    "url": "https://www.newsshooter.com/2026/12/26/smallrig-rm-06b-macro-photography-led-light-2-light-kit/",
    "plink": null,
    "ts": "2026-12-27T04:04:36.498900+00:00"
+  },
+  {
+   "title": "Анонс компактного микрофона-пушки Azden SGM-PX",
+   "text": "Компания Azden представила компактный электретный конденсаторный микрофон Azden SGM-PX с кардиоидной диаграммой направленности. Устройство оснащено алюминиевым корпусом, защитой от радиопомех и работает при фантомном питании от 11 до 50В. Новинка поступила в продажу по цене 179 долларов США.\n\n#звук #Azden #видео",
+   "orig": "Azden SGM-PX Compact Cardioid Shotgun Microphone",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Azden.jpg",
+   "source": "Newsshooter",
+   "tg_id": 378,
+   "url": "https://www.newsshooter.com/2026/12/26/azden-sgm-px-compact-cardioid-shotgun-microphone/",
+   "plink": null,
+   "ts": "2026-12-27T04:55:46.584113+00:00"
   }
  ],
  "fails": {},
@@ -3242,7 +3254,7 @@
    ]
   }
  },
- "last_post_ts": 1798344276.4988875,
+ "last_post_ts": 1798347346.5841014,
  "nav_tg": 106,
  "nav_vk": 97
 }
