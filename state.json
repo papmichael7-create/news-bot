@@ -1020,7 +1020,8 @@
   "https://www.diyphotography.net/fujifilm-instax-square-2-bts-edition": "2026-12-28T18:01:31.928673+00:00",
   "https://britishcinematographer.co.uk/dji-skypixel-12th-annual-photo-video-contest": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/more-fcc-bans-coming-down": "2026-12-28T18:01:31.928673+00:00",
-  "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13": "2026-12-28T18:01:31.928673+00:00"
+  "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13": "2026-12-28T18:01:31.928673+00:00",
+  "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes": "2026-12-28T18:01:31.928673+00:00"
  },
  "posted": [
   {
@@ -1650,6 +1651,17 @@
    "url": "https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support/",
    "plink": null,
    "ts": "2026-12-28T16:06:56.428738+00:00"
+  },
+  {
+   "title": "ARRI распродажи со скидками до 70 процентов на объективы Ultra Primes и Master Primes",
+   "text": "Компания ARRI проводит масштабную распродажу складских запасов, снизив цены на линейки оптики Ultra Primes и Master Primes почти до 70 процентов. В распродажный список вошли 436 позиций, включая накопители данных, аксессуары и комплектующие, а сама акция продлится до окончания товара. Распродажа вызвана подготовкой складских помещений к новым продуктам, выход которых запланирован на 2027 год.\n\n#оптика #ARRI #кино",
+   "orig": "ARRI Clearance Sale – Ultra Primes Almost 70% Off, Master Primes Up to 66%",
+   "image": "https://www.cined.com/content/uploads/2026/12/arri-clearance-sale-master-prime-ultra-prime-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 386,
+   "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
+   "plink": null,
+   "ts": "2026-12-28T18:18:18.124320+00:00"
   }
  ],
  "fails": {},
@@ -1967,7 +1979,7 @@
    ]
   },
   "arri.com": {
-   "n": 7,
+   "n": 11,
    "src": [
     "CineD",
     "No Film School",
@@ -3105,9 +3117,15 @@
    "src": [
     "Newsshooter"
    ]
+  },
+  "shop.arri.com": {
+   "n": 5,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798474016.4287298,
+ "last_post_ts": 1798481898.1243055,
  "nav_tg": 106,
  "nav_vk": 97
 }
