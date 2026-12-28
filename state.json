@@ -1011,7 +1011,8 @@
   "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras": "2026-12-28T03:01:57.778536+00:00",
   "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k": "2026-12-28T03:01:57.778536+00:00",
   "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor": "2026-12-28T06:01:37.002404+00:00",
-  "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight": "2026-12-28T06:01:37.002404+00:00"
+  "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight": "2026-12-28T06:01:37.002404+00:00",
+  "https://deitymic.com/blog/better-sound-smarter-workflow-with-deity": "2026-12-28T09:01:29.355201+00:00"
  },
  "posted": [
   {
@@ -1717,9 +1718,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
