@@ -1009,20 +1009,11 @@
   "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing": "2026-12-27T18:01:27.692078+00:00",
   "https://www.diyphotography.net/meerkat-captures-its-sharpest-ever-image-of-the-africa-nebula": "2026-12-28T00:01:33.156518+00:00",
   "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras": "2026-12-28T03:01:57.778536+00:00",
-  "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k": "2026-12-28T03:01:57.778536+00:00"
+  "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k": "2026-12-28T03:01:57.778536+00:00",
+  "https://www.newsshooter.com/2026/12/27/save-2500-usd-on-the-smallhd-ultra-7-bolt-6-rx-1500-monitor": "2026-12-28T06:01:37.002404+00:00",
+  "https://www.newsshooter.com/2026/12/27/save-910-usd-on-the-colbor-cl600-bi-color-led-monolight": "2026-12-28T06:01:37.002404+00:00"
  },
  "posted": [
-  {
-   "title": "Камеры и форматы фильмов претендентов на Оскар 2027",
-   "text": "Академия кинематографических искусств и наук опубликовала шорт-лист претендентов в категории «Лучшая операторская работа» на 99-й церемонии «Оскар». Из двадцати отобранных картин семь сняты преимущественно на пленку различных форматов, включая IMAX и VistaVision, а пять проектов созданы на цифровые камеры ARRI. Также в список вошли фильмы, снятые на технику Sony и RED.\n\n#индустрия #фильм #кино",
-   "orig": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
-   "image": "https://www.cined.com/content/uploads/2026/11/camerimage-2026-disclosure-day-janusz-kaminski-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 320,
-   "url": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
-   "plink": null,
-   "ts": "2026-12-21T04:53:09.838296+00:00"
-  },
   {
    "title": "Frame.io добавил функцию Upload Links для сбора файлов без регистрации",
    "text": "Платформа Frame.io представила новую функцию Upload Links, позволяющую фрилансерам и клиентам загружать видео, аудио и документы прямо в проектную папку без создания аккаунта. Для отправки файлов достаточно перейти по ссылке, подтвердить почту одноразовым кодом и перетащить нужные данные с сохранением исходной структуры папок. Инструмент доступен в планах Pro, Team и Enterprise, но отсутствует на бесплатном тарифе и во время пробного периода.\n\n#ПО #Frameio #видео",
@@ -1727,8 +1718,7 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://ymcinema.com/feed/": 1,
-   "https://www.diyphotography.net/feed/": 1
+   "https://www.litepanels.com/en/feed/": 1
   },
   "gemini": 0
  },
