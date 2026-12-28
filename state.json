@@ -1700,7 +1700,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://www.litepanels.com/en/feed/": 1
+   "https://ymcinema.com/feed/": 1,
+   "https://www.diyphotography.net/feed/": 1
   },
   "gemini": 0
  },
