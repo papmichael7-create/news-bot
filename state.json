@@ -1007,7 +1007,8 @@
   "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback": "2026-12-27T15:01:24.838169+00:00",
   "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses": "2026-12-27T15:01:24.838169+00:00",
   "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing": "2026-12-27T18:01:27.692078+00:00",
-  "https://www.diyphotography.net/meerkat-captures-its-sharpest-ever-image-of-the-africa-nebula": "2026-12-28T00:01:33.156518+00:00"
+  "https://www.diyphotography.net/meerkat-captures-its-sharpest-ever-image-of-the-africa-nebula": "2026-12-28T00:01:33.156518+00:00",
+  "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras": "2026-12-28T03:01:57.778536+00:00"
  },
  "posted": [
   {
@@ -1695,6 +1696,20 @@
    "url": "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses/",
    "plink": null,
    "ts": "2026-12-27T15:47:45.817994+00:00"
+  },
+  {
+   "title": "Анонсирован цифровой мотор Bolo BoloTie для камер Bolex",
+   "text": "Разработчики представили цифровой мотор Bolo BoloTie, обеспечивающий точную синхронизацию звука и управление частотой кадров от 0,01 до 64 fps для всех моделей камер Bolex. Устройство оснащено встроенным экспонометром, поддержкой Wi-Fi и Bluetooth, а также разъемами LEMO и USB-C для питания. Новинка поступит в продажу весной 2027 года по цене менее 1000 долларов США.\n\n#аксессуары #Bolo #кино",
+   "orig": "Bolo BoloTie– a digitally controlled motor for Bolex cameras",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Bolo.jpg",
+   "source": "Newsshooter",
+   "tg_id": 383,
+   "url": "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras/",
+   "plink": [
+    "Bolo BoloTie",
+    "https://bolo.ltd/"
+   ],
+   "ts": "2026-12-28T04:16:20.953725+00:00"
   }
  ],
  "fails": {},
@@ -3144,9 +3159,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "bolo.ltd": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1798386465.817983,
+ "last_post_ts": 1798431380.9537158,
  "nav_tg": 106,
  "nav_vk": 97
 }
