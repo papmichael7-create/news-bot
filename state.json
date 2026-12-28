@@ -1018,7 +1018,8 @@
   "https://www.provideocoalition.com/chris-gunn-nasa-webb-roman-telescope-photography": "2026-12-28T15:01:44.158425+00:00",
   "https://www.diyphotography.net/subaru-telescope-captures-two-galaxies-pulling-each-other-apart": "2026-12-28T15:01:44.158425+00:00",
   "https://www.provideocoalition.com/osmo-film-set-mcp-ai-camera-control": "2026-12-28T15:01:44.158425+00:00",
-  "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung": "2026-12-28T15:01:44.158425+00:00"
+  "https://www.provideocoalition.com/new-200mp-isocell-hpu-the-biggest-sensor-from-samsung": "2026-12-28T15:01:44.158425+00:00",
+  "https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support": "2026-12-28T15:01:44.158425+00:00"
  },
  "posted": [
   {
@@ -1684,6 +1685,17 @@
    "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
    "plink": null,
    "ts": "2026-12-28T05:06:24.419358+00:00"
+  },
+  {
+   "title": "Fujifilm выпустила обновление FUJIFILM X RAW STUDIO версии 1.29.0",
+   "text": "Компания Fujifilm выпустила обновление FUJIFILM X RAW STUDIO версии 1.29.0, в котором добавлена поддержка камеры X-T6. Новая версия ПО включает настройку размера изображения instax, пленочную симуляцию FORTE CHROME и функции AREA OPTIMAL D RANGE и AREA OPTIMAL D RANGE NIGHT. Программа использует для конвертации RAW-файлов процессор подключенной камеры, а не центральный процессор компьютера.\n\n#ПО #Fujifilm #фото",
+   "orig": "FUJIFILM X RAW STUDIO 1.29.0 Adds X-T6 Support",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2b40c-800x800.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 385,
+   "url": "https://www.provideocoalition.com/fujifilm-x-raw-studio-1-29-x-t6-support/",
+   "plink": null,
+   "ts": "2026-12-28T16:06:56.428738+00:00"
   }
  ],
  "fails": {},
@@ -1741,7 +1753,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 36,
+   "n": 37,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3138,7 +3150,7 @@
    ]
   }
  },
- "last_post_ts": 1798434384.4193504,
+ "last_post_ts": 1798474016.4287298,
  "nav_tg": 106,
  "nav_vk": 97
 }
