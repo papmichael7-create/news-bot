@@ -1026,7 +1026,8 @@
   "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/vegas-pro-update-2027-0-2": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/spielberg-face": "2026-12-28T18:01:31.928673+00:00",
-  "https://nofilmschool.com/light-scene-christmas-lights": "2026-12-28T18:01:31.928673+00:00"
+  "https://nofilmschool.com/light-scene-christmas-lights": "2026-12-28T18:01:31.928673+00:00",
+  "https://nofilmschool.com/paper-tiger-and-the-american-dream": "2026-12-28T18:01:31.928673+00:00"
  },
  "posted": [
   {
@@ -1722,6 +1723,17 @@
    "url": "https://nofilmschool.com/light-scene-christmas-lights",
    "plink": null,
    "ts": "2026-12-28T19:58:25.008056+00:00"
+  },
+  {
+   "title": "Джеймс Грей завершил работу над новой криминальной драмой Paper Tiger",
+   "text": "Режиссер Джеймс Грей представил новый фильм Paper Tiger, рассказывающий о двух братьях, чье опасное совместное предприятие угрожает безопасности их семей. Главные роли в картине исполнили Адам Драйвер и Майлз Теллер, а также в актерский состав вошла Скарлетт Йоханссон. Сюжет исследует темы амбиций и изнанку американской мечты через противостояние и поступки центральных персонажей.\n\n#опыт #фильм #кино",
+   "orig": "How 'Paper Tiger' Examines the Dark Side of the American Dream",
+   "image": "https://nofilmschool.com/media-library/miles-teller-and-adam-driver-in-paper-tiger.jpg?id=68890548&width=980",
+   "source": "No Film School",
+   "tg_id": 392,
+   "url": "https://nofilmschool.com/paper-tiger-and-the-american-dream",
+   "plink": null,
+   "ts": "2026-12-28T20:21:47.783700+00:00"
   }
  ],
  "fails": {},
@@ -3215,7 +3227,7 @@
    ]
   }
  },
- "last_post_ts": 1798487905.0080478,
+ "last_post_ts": 1798489307.783692,
  "nav_tg": 106,
  "nav_vk": 97
 }
