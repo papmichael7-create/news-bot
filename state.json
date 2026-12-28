@@ -1022,7 +1022,8 @@
   "https://nofilmschool.com/more-fcc-bans-coming-down": "2026-12-28T18:01:31.928673+00:00",
   "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13": "2026-12-28T18:01:31.928673+00:00",
   "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes": "2026-12-28T18:01:31.928673+00:00",
-  "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban": "2026-12-28T18:01:31.928673+00:00"
+  "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban": "2026-12-28T18:01:31.928673+00:00",
+  "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home": "2026-12-28T18:01:31.928673+00:00"
  },
  "posted": [
   {
@@ -1674,6 +1675,17 @@
    "url": "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban/",
    "plink": null,
    "ts": "2026-12-28T18:26:16.532593+00:00"
+  },
+  {
+   "title": "NordicLab выпустила проект PanterLA 1.1 для проявки пленки",
+   "text": "NordicLab представила версию 1.1 проекта PanterLA, представляющего собой устройство для домашней проявки пленки с контролем температуры. Система использует бак JOBO 1500-series, погружной нагреватель и шаговый двигатель для автоматизации процесса перемешивания и поддержания температуры. Проект распространяется по открытой лицензии с использованием доступных компонентов и деталей, напечатанных на 3D-принтере.\n\n#аксессуары #NordicLab #фото",
+   "orig": "You Can Build This Open-Source Film Processor at Home",
+   "image": "https://petapixel.com/assets/uploads/2026/12/PanterLA-PetaPixel-Cover.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 388,
+   "url": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
+   "plink": null,
+   "ts": "2026-12-28T18:58:16.911625+00:00"
   }
  ],
  "fails": {},
@@ -3135,9 +3147,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "nordiclab.org": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1798482376.5325782,
+ "last_post_ts": 1798484296.9116147,
  "nav_tg": 106,
  "nav_vk": 97
 }
