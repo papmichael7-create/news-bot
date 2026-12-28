@@ -1023,7 +1023,8 @@
   "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13": "2026-12-28T18:01:31.928673+00:00",
   "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes": "2026-12-28T18:01:31.928673+00:00",
   "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban": "2026-12-28T18:01:31.928673+00:00",
-  "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home": "2026-12-28T18:01:31.928673+00:00"
+  "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home": "2026-12-28T18:01:31.928673+00:00",
+  "https://nofilmschool.com/vegas-pro-update-2027-0-2": "2026-12-28T18:01:31.928673+00:00"
  },
  "posted": [
   {
@@ -1686,6 +1687,17 @@
    "url": "https://petapixel.com/2026/12/28/you-can-build-this-open-source-film-processor-at-home/",
    "plink": null,
    "ts": "2026-12-28T18:58:16.911625+00:00"
+  },
+  {
+   "title": "Вышло обновление программы Vegas Pro 2027.0.2",
+   "text": "Разработчики выпустили обновление программного обеспечения Vegas Pro 2027.0.2 с улучшенным экспортом через GPU, ускоренным сканированием плагинов VST3 и исправлением ошибок рендеринга, монтажа на таймлайне, работы с аудио, эффектами и текстом.\n\n#ПО #VegasPro #видео",
+   "orig": "Vegas Pro Gets Improved GPU Exporting, Faster VST3 Plug-In Scanning, and Other Updates",
+   "image": "https://nofilmschool.com/media-library/vegas-pro-2027-0-2-logo-and-title-over-a-blurred-video-editing-timeline.jpg?id=69029107&width=980",
+   "source": "No Film School",
+   "tg_id": 389,
+   "url": "https://nofilmschool.com/vegas-pro-update-2027-0-2",
+   "plink": null,
+   "ts": "2026-12-28T19:23:21.311151+00:00"
   }
  ],
  "fails": {},
@@ -3155,7 +3167,7 @@
    ]
   }
  },
- "last_post_ts": 1798484296.9116147,
+ "last_post_ts": 1798485801.3111384,
  "nav_tg": 106,
  "nav_vk": 97
 }
