@@ -1027,23 +1027,13 @@
   "https://nofilmschool.com/vegas-pro-update-2027-0-2": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/spielberg-face": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/light-scene-christmas-lights": "2026-12-28T18:01:31.928673+00:00",
-  "https://nofilmschool.com/paper-tiger-and-the-american-dream": "2026-12-28T18:01:31.928673+00:00"
+  "https://nofilmschool.com/paper-tiger-and-the-american-dream": "2026-12-28T18:01:31.928673+00:00",
+  "https://www.dpreview.com/news/leica-says-it-was-working-on-a-mirrorless-camera-years-before-the-panasonic-g1": "2026-12-28T21:01:32.101959+00:00",
+  "https://nofilmschool.com/how-a-simple-prop-can-make-your-screenplay-more-dynamic": "2026-12-28T21:01:32.101959+00:00",
+  "https://petapixel.com/2026/12/28/nfl-qb-bryce-young-gave-his-o-line-fujifilm-x-t30-iii-kits-for-christmas": "2026-12-28T21:01:32.101959+00:00",
+  "https://nofilmschool.com/architectural-spatial-terms-for-screenwriting": "2026-12-28T21:01:32.101959+00:00"
  },
  "posted": [
-  {
-   "title": "Веб-приложение Rigbox для планирования коммутации на съемочной площадке",
-   "text": "Разработчики из Парижа представили <a href=\"https://rigbox.app/en\">Rigbox</a> — новое веб-приложение для проверки схем подключения оборудования на многокамерных съемках и трансляциях. Программа автоматически анализирует соединения, выявляет ошибки интерфейсов и формирует патч-листы, ведомости оборудования и запросы на аренду. Приложение доступно в браузере в трех тарифных планах с раннего декабря.\n\n#ПО #Rigbox #видео",
-   "orig": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
-   "image": "https://www.cined.com/content/uploads/2026/12/rigbox-wiring-plan-3d-camera-view-featured-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 329,
-   "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/",
-   "plink": [
-    "Rigbox",
-    "https://rigbox.app/en"
-   ],
-   "ts": "2026-12-21T18:36:20.152562+00:00"
-  },
   {
    "title": "Вышло открытое ПО Osmo Film Set MCP для управления съемочным процессом через ИИ",
    "text": "Разработчик Уилл Хоппин создал open-source софт Osmo Film Set MCP, позволяющий агентам искусственного интеллекта управлять камерами ARRI, RED и Sony. Программа дает возможность проверять статус устройств, менять настройки и запускать одновременную запись на разнородных камерах. Проект распространяется с дисклеймером об использовании на свой страх и риск.\n\n#ПО #Osmo #видео",
@@ -1738,10 +1728,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.dpreview.com/feed/": 1,
-   "https://www.litepanels.com/en/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
