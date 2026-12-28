@@ -1008,7 +1008,8 @@
   "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses": "2026-12-27T15:01:24.838169+00:00",
   "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing": "2026-12-27T18:01:27.692078+00:00",
   "https://www.diyphotography.net/meerkat-captures-its-sharpest-ever-image-of-the-africa-nebula": "2026-12-28T00:01:33.156518+00:00",
-  "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras": "2026-12-28T03:01:57.778536+00:00"
+  "https://www.newsshooter.com/2026/12/27/bolo-bolotie-a-digitally-controlled-motor-for-bolex-cameras": "2026-12-28T03:01:57.778536+00:00",
+  "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k": "2026-12-28T03:01:57.778536+00:00"
  },
  "posted": [
   {
@@ -1710,6 +1711,17 @@
     "https://bolo.ltd/"
    ],
    "ts": "2026-12-28T04:16:20.953725+00:00"
+  },
+  {
+   "title": "Как создавался 4K-ремастеринг сериала Клан Сопрано",
+   "text": "Компания HBO выпустила видеоматериал о процессе 4K-ремастеринга сериала Клан Сопрано, выходившего с 1999 по 2007 год. Оригинальные серии снимались на 35mm кинопленку Kodak и монтировались на стандартном разрешении, а для новой версии специалисты вернулись к физическим оригинальным негативам. Все 86 эпизодов отсканировали в 4K с по кадровую сверку, удалив пыль и царапины с сохранением пленочного зерна и оригинальной цветовой палитры операторов.\n\n#опыт #сериал #кино",
+   "orig": "The process of remastering The Sopranos in 4K",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Sopranos.jpg",
+   "source": "Newsshooter",
+   "tg_id": 384,
+   "url": "https://www.newsshooter.com/2026/12/27/the-process-of-remastering-the-sopranos-in-4k/",
+   "plink": null,
+   "ts": "2026-12-28T05:06:24.419358+00:00"
   }
  ],
  "fails": {},
@@ -3167,7 +3179,7 @@
    ]
   }
  },
- "last_post_ts": 1798431380.9537158,
+ "last_post_ts": 1798434384.4193504,
  "nav_tg": 106,
  "nav_vk": 97
 }
