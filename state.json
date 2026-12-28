@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.cined.com/new-york-times-photoshop-2027-freelance-photographers-generative-ai-c2pa-metadata": "2026-11-28T00:01:04.391392+00:00",
   "https://ymcinema.com/2026/11/28/canon-eos-r5-c-at-its-lowest-price-of-the-year-on-amazon-for-cyber-monday": "2026-11-28T15:00:59.559872+00:00",
   "https://ymcinema.com/2026/11/28/canon-8k-cinema-camera-is-on-amazon-cyber-monday": "2026-11-28T18:01:15.933791+00:00",
   "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play": "2026-11-28T18:01:15.933791+00:00",
@@ -1007,7 +1006,8 @@
   "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone": "2026-12-27T15:01:24.838169+00:00",
   "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback": "2026-12-27T15:01:24.838169+00:00",
   "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses": "2026-12-27T15:01:24.838169+00:00",
-  "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing": "2026-12-27T18:01:27.692078+00:00"
+  "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing": "2026-12-27T18:01:27.692078+00:00",
+  "https://www.diyphotography.net/meerkat-captures-its-sharpest-ever-image-of-the-africa-nebula": "2026-12-28T00:01:33.156518+00:00"
  },
  "posted": [
   {
@@ -1699,7 +1699,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://www.litepanels.com/en/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W52",
