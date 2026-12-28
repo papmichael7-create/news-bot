@@ -1021,7 +1021,8 @@
   "https://britishcinematographer.co.uk/dji-skypixel-12th-annual-photo-video-contest": "2026-12-28T18:01:31.928673+00:00",
   "https://nofilmschool.com/more-fcc-bans-coming-down": "2026-12-28T18:01:31.928673+00:00",
   "https://www.provideocoalition.com/the-new-motionvfx-tools-in-final-cut-pro-13": "2026-12-28T18:01:31.928673+00:00",
-  "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes": "2026-12-28T18:01:31.928673+00:00"
+  "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes": "2026-12-28T18:01:31.928673+00:00",
+  "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban": "2026-12-28T18:01:31.928673+00:00"
  },
  "posted": [
   {
@@ -1662,6 +1663,17 @@
    "url": "https://www.cined.com/arri-clearance-sale-ultra-primes-master-primes/",
    "plink": null,
    "ts": "2026-12-28T18:18:18.124320+00:00"
+  },
+  {
+   "title": "FCC запретила продажи камер и дронов девяти брендов, связанных с DJI",
+   "text": "Федеральная комиссия по связи США ввела ограничения на импорт и маркетинг оборудования девяти компаний, связанных с DJI, а также продукции производителя XAG. Под запрет попали в том числе компактные и экшн-камеры от Xtra Technology, а также дроны WaveGo и Anzu Robotics. Существующие владельцы могут продолжить использование оборудования, а соблюдение новых правил компаниями должно начаться через 60 дней после публикации в Федеральном реестре.\n\n#индустрия #DJI #видео",
+   "orig": "US Bans Sales of DJI-Linked Cameras and Drones From Nine Brands",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2025/12/dji-logo-0.jpg",
+   "source": "DIY Photography",
+   "tg_id": 387,
+   "url": "https://www.diyphotography.net/fcc-dji-linked-camera-drone-sales-ban/",
+   "plink": null,
+   "ts": "2026-12-28T18:26:16.532593+00:00"
   }
  ],
  "fails": {},
@@ -3125,7 +3137,7 @@
    ]
   }
  },
- "last_post_ts": 1798481898.1243055,
+ "last_post_ts": 1798482376.5325782,
  "nav_tg": 106,
  "nav_vk": 97
 }
