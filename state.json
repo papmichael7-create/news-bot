@@ -1036,7 +1036,8 @@
   "https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio": "2026-12-29T00:01:40.654488+00:00",
   "https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack": "2026-12-29T00:01:40.654488+00:00",
   "https://www.dpreview.com/photography/the-leica-q3-43-monochrom-incredible-sensor-sharp-lens-any-questions": "2026-12-29T03:01:30.569721+00:00",
-  "https://www.diyphotography.net/svbony-introduces-sv242-electronic-focuser-with-wi-fi-hotspot": "2026-12-29T03:01:30.569721+00:00"
+  "https://www.diyphotography.net/svbony-introduces-sv242-electronic-focuser-with-wi-fi-hotspot": "2026-12-29T03:01:30.569721+00:00",
+  "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department": "2026-12-29T03:01:30.569721+00:00"
  },
  "posted": [
   {
@@ -1729,6 +1730,20 @@
    "url": "https://nofilmschool.com/paper-tiger-and-the-american-dream",
    "plink": null,
    "ts": "2026-12-28T20:21:47.783700+00:00"
+  },
+  {
+   "title": "Представлен CamTag на базе e-paper для камерного цеха",
+   "text": "Представлен CamTag — бесплатный инструмент с открытым исходным кодом для отображения информации об объективах, фильтрах и настройках камеры на съемочной площадке. Программа работает на базе устройства Xteink X3, которое можно закрепить на камере для быстрого доступа ассистентов. Стоимость XTEINK X3 Pocket eReader составляет 69 долларов США.\n\n#аксессуары #CamTag #съемка",
+   "orig": "CamTag– an e-paper badge for the camera department",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
+   "source": "Newsshooter",
+   "tg_id": 393,
+   "url": "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department/",
+   "plink": [
+    "CamTag",
+    "https://github.com/Trunk-Studio-Production/camtag"
+   ],
+   "ts": "2026-12-29T04:05:43.503055+00:00"
   }
  ],
  "fails": {},
@@ -3217,9 +3232,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "xteink.com": {
+   "n": 1,
+   "src": [
+    "Newsshooter"
+   ]
   }
  },
- "last_post_ts": 1798489307.783692,
+ "last_post_ts": 1798517143.503041,
  "nav_tg": 106,
  "nav_vk": 97
 }
