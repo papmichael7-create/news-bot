@@ -1044,59 +1044,6 @@
  },
  "posted": [
   {
-   "title": "Вышло открытое ПО Osmo Film Set MCP для управления съемочным процессом через ИИ",
-   "text": "Разработчик Уилл Хоппин создал open-source софт Osmo Film Set MCP, позволяющий агентам искусственного интеллекта управлять камерами ARRI, RED и Sony. Программа дает возможность проверять статус устройств, менять настройки и запускать одновременную запись на разнородных камерах. Проект распространяется с дисклеймером об использовании на свой страх и риск.\n\n#ПО #Osmo #видео",
-   "orig": "Osmo Film Set MCP",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
-   "source": "Newsshooter",
-   "tg_id": 330,
-   "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
-   "plink": [
-    "Osmo Film Set MCP",
-    "https://github.com/osmo-media/osmo-film-set-mcp"
-   ],
-   "ts": "2026-12-22T04:06:52.045524+00:00"
-  },
-  {
-   "title": "Sony отозвала предложение о покупке Tamron",
-   "text": "Компания Sony официально отозвала свое предложение о приобретении Tamron в качестве дочерней структуры. Решение принято для сохранения партнерских отношений и во избежание затягивания переговоров. При этом Sony по-прежнему владеет пакетом акций Tamron в размере 15,35 процента.\n\n#индустрия #Sony #кино",
-   "orig": "Sony pulls out of acquiring Tamron",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Tamron-Sony.jpg",
-   "source": "Newsshooter",
-   "tg_id": 331,
-   "url": "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/",
-   "plink": null,
-   "ts": "2026-12-22T04:32:49.655223+00:00"
-  },
-  {
-   "title": "Медиасеть AyM Sports задействовала 60 камер Blackmagic URSA Broadcast G2",
-   "text": "Мексиканский вещатель AyM Sports использует парк из 60 камер Blackmagic URSA Broadcast G2 и более 40 видеомикшеров ATEM для освещения национальных спортивных турниров. Технический комплекс компании включает 10 передвижных телевизионных станций, обеспечивающих параллельную трансляцию соревнований. Оборудование задействовано в полевых условиях для трансляции бейсбола, баскетбола и других спортивных событий.\n\n#трансляции #Blackmagic #видео",
-   "orig": "AyM Sports Uses 60 Blackmagic URSA Broadcast G2 Cameras for Mexican League Coverage",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a27699.jpg",
-   "source": "ProVideo Coalition",
-   "tg_id": 332,
-   "url": "https://www.provideocoalition.com/aym-sports-blackmagic-cameras/",
-   "plink": [
-    "Blackmagic URSA Broadcast G2",
-    "https://www.blackmagicdesign.com/products/blackmagicursabroadcast"
-   ],
-   "ts": "2026-12-22T05:01:05.048401+00:00"
-  },
-  {
-   "title": "Анонс наплечной сумки SmallRig 12L Shoulder Storage Camera Bag",
-   "text": "Компания SmallRig представила наплечную сумку 12L Shoulder Storage Camera Bag с модульным внутренним пространством и быстрым доступом к оборудованию. Модель выполнена из баллистического нейлона 1680D с водоотталкивающими молниями YKK и оснащена регулируемыми разделителями для оптики и камер. Новинка уже поступила в продажу по цене 99,99 долларов США.\n\n#сумки #SmallRig #съемка",
-   "orig": "SmallRig 12L Shoulder Storage Camera Bag",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.01.38-740x414.webp",
-   "source": "Newsshooter",
-   "tg_id": 333,
-   "url": "https://www.newsshooter.com/2026/12/21/smallrig-12l-shoulder-storage-camera-bag/",
-   "plink": [
-    "12L Shoulder Storage Camera Bag",
-    "https://www.smallrig.com/shoulder-storage-bag-12l-camera-bag-quick-top-access-custom-panel-modular-interior-for-backpack.html"
-   ],
-   "ts": "2026-12-22T05:30:36.941549+00:00"
-  },
-  {
    "title": "Вышло обновление Camera 10.4 от Blackmagic Design",
    "text": "Компания Blackmagic Design выпустила обновление Camera 10.4. Новая версия доступна в официальном центре поддержки производителя.\n\n#ПО #Blackmagic #видео",
    "orig": "New Camera 10.4 Update!",
