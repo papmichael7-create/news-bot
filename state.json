@@ -1052,7 +1052,8 @@
   "https://www.provideocoalition.com/cutefish-reef-and-vellum-not-yet-working-together": "2026-12-29T18:01:35.853500+00:00",
   "https://www.provideocoalition.com/update-tests-gopro-mission-1-pro-ils": "2026-12-29T18:01:35.853500+00:00",
   "https://nofilmschool.com/classic-overbudget-movies": "2026-12-29T18:01:35.853500+00:00",
-  "https://www.provideocoalition.com/vegas-pro-2027-0-2-update": "2026-12-29T18:01:35.853500+00:00"
+  "https://www.provideocoalition.com/vegas-pro-2027-0-2-update": "2026-12-29T18:01:35.853500+00:00",
+  "https://www.cined.com/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55": "2026-12-29T18:01:35.853500+00:00"
  },
  "posted": [
   {
@@ -1736,6 +1737,20 @@
    "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
    "plink": null,
    "ts": "2026-12-29T18:15:01.918028+00:00"
+  },
+  {
+   "title": "Оператор Гай Раз снял эпизод сериала The Chef на FUJIFILM GFX ETERNA 55",
+   "text": "Оператор Гай Раз снял один из эпизодов третьего сезона сериала The Chef в черно-белом формате на среднеформатную камеру FUJIFILM GFX ETERNA 55. Съемки велись в ProRes 422 HQ в логарифме F-Log2C с применением симуляции пленки ACROS на мониторах для контроля контраста в сложных световых условиях. Стоимость корпуса камеры составляет около 9999,95 долларов США.\n\n#камеры #Fujifilm #кино",
+   "orig": "Why “The Chef” Went Black and White on the FUJIFILM ETERNA 55",
+   "image": "https://www.cined.com/content/uploads/2026/12/fujifilm-gfx-eterna-55-the-chef-black-and-white-set-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 404,
+   "url": "https://www.cined.com/guy-raz-the-chef-black-and-white-fujifilm-gfx-eterna-55/",
+   "plink": [
+    "FUJIFILM GFX ETERNA 55",
+    "https://www.bhphotovideo.com/c/product/2015385-REG/fujifilm_17024445_gfx_eterna_55_cinema.html/BI/7953/KBID/8488/"
+   ],
+   "ts": "2026-12-29T20:12:55.089130+00:00"
   }
  ],
  "fails": {},
@@ -1789,7 +1804,7 @@
    ]
   },
   "mzed.com": {
-   "n": 10,
+   "n": 11,
    "src": [
     "CineD"
    ]
@@ -1819,7 +1834,7 @@
    ]
   },
   "cvp.com": {
-   "n": 12,
+   "n": 13,
    "src": [
     "CineD"
    ]
@@ -3256,9 +3271,27 @@
    "src": [
     "CineD"
    ]
+  },
+  "guyrazdp.com": {
+   "n": 4,
+   "src": [
+    "CineD"
+   ]
+  },
+  "adamymotherthearchitect.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "leitz-cine.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798568101.9180167,
+ "last_post_ts": 1798575175.0891154,
  "nav_tg": 106,
  "nav_vk": 97
 }
