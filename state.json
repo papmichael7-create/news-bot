@@ -1039,7 +1039,8 @@
   "https://www.diyphotography.net/svbony-introduces-sv242-electronic-focuser-with-wi-fi-hotspot": "2026-12-29T03:01:30.569721+00:00",
   "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department": "2026-12-29T03:01:30.569721+00:00",
   "https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel": "2026-12-29T03:01:30.569721+00:00",
-  "https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom": "2026-12-29T03:01:30.569721+00:00"
+  "https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom": "2026-12-29T03:01:30.569721+00:00",
+  "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom": "2026-12-29T03:01:30.569721+00:00"
  },
  "posted": [
   {
@@ -1768,6 +1769,17 @@
    "url": "https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom/",
    "plink": null,
    "ts": "2026-12-29T05:06:30.822236+00:00"
+  },
+  {
+   "title": "Songdian анонсировала свой первый объектив формата Micro Four Thirds",
+   "text": "Компания Songdian представила зум-объектив SDM 14-100mm f/2.8-4.5 для байонета Micro Four Thirds. Оптическая схема новинки включает 15 элементов в 12 группах, корпус получил защиту от непогоды и порт USB-C для обновления прошивки. Эквивалентное фокусное расстояние объектива составляет 28-200mm в полнокадровом эквиваленте.\n\n#оптика #Songdian #видео",
+   "orig": "Songdian Shows Off Its First Micro Four Thirds Lens, a 14-100mm f/2.8-4.5 Zoom",
+   "image": "https://petapixel.com/assets/uploads/2026/04/songdian-opinion-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 396,
+   "url": "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom/",
+   "plink": null,
+   "ts": "2026-12-29T05:29:17.373226+00:00"
   }
  ],
  "fails": {},
@@ -3268,9 +3280,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "43rumors.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1798520790.8222272,
+ "last_post_ts": 1798522157.3732154,
  "nav_tg": 106,
  "nav_vk": 97
 }
