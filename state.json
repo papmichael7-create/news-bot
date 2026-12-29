@@ -1051,7 +1051,8 @@
   "https://nofilmschool.com/film-quote-of-the-day-madame-web": "2026-12-29T18:01:35.853500+00:00",
   "https://www.provideocoalition.com/cutefish-reef-and-vellum-not-yet-working-together": "2026-12-29T18:01:35.853500+00:00",
   "https://www.provideocoalition.com/update-tests-gopro-mission-1-pro-ils": "2026-12-29T18:01:35.853500+00:00",
-  "https://nofilmschool.com/classic-overbudget-movies": "2026-12-29T18:01:35.853500+00:00"
+  "https://nofilmschool.com/classic-overbudget-movies": "2026-12-29T18:01:35.853500+00:00",
+  "https://www.provideocoalition.com/vegas-pro-2027-0-2-update": "2026-12-29T18:01:35.853500+00:00"
  },
  "posted": [
   {
@@ -1724,6 +1725,17 @@
    "url": "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
    "plink": null,
    "ts": "2026-12-29T15:18:22.404508+00:00"
+  },
+  {
+   "title": "Вышло обновление Vegas Pro 2027.0.2 с исправлениями экспорта и воспроизведения",
+   "text": "Компания Boris FX выпустила обновление Vegas Pro 2027.0.2 для операционной системы Windows. Новая версия оптимизирует экспорт через GPU, а также устраняет ошибки воспроизведения файлов AVC и AV1. Кроме того, разработчики исправили проблемы с предпросмотром при использовании аппаратного ускорения NVIDIA и сократили время сканирования VST3.\n\n#ПО #BorisFX #видео",
+   "orig": "Boris FX releases Vegas Pro 2027.0.2 with GPU export and playback fixes",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2b7ee.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 403,
+   "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
+   "plink": null,
+   "ts": "2026-12-29T18:15:01.918028+00:00"
   }
  ],
  "fails": {},
@@ -1783,7 +1795,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 37,
+   "n": 38,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3246,7 +3258,7 @@
    ]
   }
  },
- "last_post_ts": 1798557502.4044955,
+ "last_post_ts": 1798568101.9180167,
  "nav_tg": 106,
  "nav_vk": 97
 }

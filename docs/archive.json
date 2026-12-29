@@ -1,5 +1,17 @@
 [
  {
+  "title": "Вышло обновление Vegas Pro 2027.0.2 с исправлениями экспорта и воспроизведения",
+  "text": "Компания Boris FX выпустила обновление Vegas Pro 2027.0.2 для операционной системы Windows. Новая версия оптимизирует экспорт через GPU, а также устраняет ошибки воспроизведения файлов AVC и AV1. Кроме того, разработчики исправили проблемы с предпросмотром при использовании аппаратного ускорения NVIDIA и сократили время сканирования VST3.\n\n#ПО #BorisFX #видео",
+  "orig": "Boris FX releases Vegas Pro 2027.0.2 with GPU export and playback fixes",
+  "source": "ProVideo Coalition",
+  "ts": "2026-12-29T18:15:01.918028+00:00",
+  "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2b7ee.jpg",
+  "url": "https://www.provideocoalition.com/vegas-pro-2027-0-2-update/",
+  "plink": null,
+  "tg_id": 403,
+  "slug": "2026-12-29-vyshlo-obnovlenie-vegas-pro-2027-0-2-s-ispravleniyami-eksporta-i-vospr-a764f"
+ },
+ {
   "title": "Как Wētā FX создавали визуальные эффекты для финального сезона Stranger Things",
   "text": "Супервайзер визуальных эффектов Мартин Хилл и ведущий технический директор Джонатан Дайзарт из Wētā FX рассказали о работе над финальным сезоном сериала Stranger Things. Команда заново переработала существ из предыдущих сезонов, добавив детализацию кожи и мышц, а также обновила образ главного антагониста Векны. Для сохранения динамики на площадке создатели отказались от систем motion control, что позволило операторам свободно использовать ручные камеры, краны и стедикамы.\n\n#опыт #сериал #кино",
   "orig": "“Stranger Things” Season 5 VFX – How Wētā FX Rebuilt Vecna and the Demogorgons",
