@@ -1041,7 +1041,8 @@
   "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit": "2026-12-29T09:01:29.641370+00:00",
   "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm": "2026-12-29T09:01:29.641370+00:00",
   "https://ymcinema.com/2026/12/29/nikon-z9-ii-rumored-specs-2027": "2026-12-29T12:43:38.466225+00:00",
-  "https://www.diyphotography.net/these-images-capture-engineers-reinstalling-a-giant-telescope-mirror": "2026-12-29T15:01:36.405008+00:00"
+  "https://www.diyphotography.net/these-images-capture-engineers-reinstalling-a-giant-telescope-mirror": "2026-12-29T15:01:36.405008+00:00",
+  "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons": "2026-12-29T15:01:36.405008+00:00"
  },
  "posted": [
   {
@@ -1725,6 +1726,17 @@
    "url": "https://ymcinema.com/2026/12/29/nikon-z9-ii-rumored-specs-2027/",
    "plink": null,
    "ts": "2026-12-29T14:04:33.347335+00:00"
+  },
+  {
+   "title": "Как Wētā FX создавали визуальные эффекты для финального сезона Stranger Things",
+   "text": "Супервайзер визуальных эффектов Мартин Хилл и ведущий технический директор Джонатан Дайзарт из Wētā FX рассказали о работе над финальным сезоном сериала Stranger Things. Команда заново переработала существ из предыдущих сезонов, добавив детализацию кожи и мышц, а также обновила образ главного антагониста Векны. Для сохранения динамики на площадке создатели отказались от систем motion control, что позволило операторам свободно использовать ручные камеры, краны и стедикамы.\n\n#опыт #сериал #кино",
+   "orig": "“Stranger Things” Season 5 VFX – How Wētā FX Rebuilt Vecna and the Demogorgons",
+   "image": "https://www.cined.com/content/uploads/2026/12/stranger-things-5-mind-flayer-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 402,
+   "url": "https://www.cined.com/stranger-things-season-5-vfx-how-weta-fx-rebuilt-vecna-and-the-demogorgons/",
+   "plink": null,
+   "ts": "2026-12-29T15:18:22.404508+00:00"
   }
  ],
  "fails": {},
@@ -3237,9 +3249,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "filmundtvkamera.de": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798553073.347325,
+ "last_post_ts": 1798557502.4044955,
  "nav_tg": 106,
  "nav_vk": 97
 }
