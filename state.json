@@ -1040,7 +1040,8 @@
   "https://www.diyphotography.net/insta360-mirrorless-camera-system-lens-mount": "2026-12-29T06:01:48.528869+00:00",
   "https://www.newsshooter.com/2026/12/28/save-700-usd-on-the-apple-mac-studio-with-m4-max": "2026-12-29T09:01:29.641370+00:00",
   "https://www.newsshooter.com/2026/12/29/7artisans-floral-bloom-t2-9-3-lens-kit": "2026-12-29T09:01:29.641370+00:00",
-  "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm": "2026-12-29T09:01:29.641370+00:00"
+  "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm": "2026-12-29T09:01:29.641370+00:00",
+  "https://ymcinema.com/2026/12/29/nikon-z9-ii-rumored-specs-2027": "2026-12-29T12:43:38.466225+00:00"
  },
  "posted": [
   {
@@ -1724,6 +1725,17 @@
    "url": "https://www.newsshooter.com/2026/12/29/bright-tangerine-15mm-sideways-rod-mount-m4-x-10mm/",
    "plink": null,
    "ts": "2026-12-29T10:23:10.367825+00:00"
+  },
+  {
+   "title": "Появились слухи о характеристиках флагманской камеры Nikon Z9 II",
+   "text": "В сети появились предварительные спецификации флагманской беззеркальной камеры Nikon Z9 II, анонс которой ожидается в 2027 году. Устройство должно получить новый 46-мегапиксельный сенсор со скоростью считывания в 3,5 раза выше, чем у предшественницы, и поддержку 12-битной записи 8.3K 60p Open Gate RAW (12-bit R3D NE) с технологиями RED. Официальных данных о дате релиза и стоимости пока нет.\n\n#камеры #Nikon #съемка",
+   "orig": "Nikon Z9 II: A Faster Sensor, Deeper RED Integration, and a 2027 Launch",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Z9-II-A-Faster-Sensor-Deeper-RED-Integration-and-a-2027-Launch.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 401,
+   "url": "https://ymcinema.com/2026/12/29/nikon-z9-ii-rumored-specs-2027/",
+   "plink": null,
+   "ts": "2026-12-29T14:04:33.347335+00:00"
   }
  ],
  "fails": {},
@@ -3238,7 +3250,7 @@
    ]
   }
  },
- "last_post_ts": 1798539790.3678126,
+ "last_post_ts": 1798553073.347325,
  "nav_tg": 106,
  "nav_vk": 97
 }
