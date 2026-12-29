@@ -1040,7 +1040,8 @@
   "https://www.newsshooter.com/2026/12/28/camtag-an-e-paper-badge-for-the-camera-department": "2026-12-29T03:01:30.569721+00:00",
   "https://www.newsshooter.com/2026/12/28/samsung-83-inch-5200-nit-qd-oled-panel": "2026-12-29T03:01:30.569721+00:00",
   "https://petapixel.com/2026/12/28/haidas-new-kit-lets-you-use-filters-with-sonys-8-14mm-fisheye-zoom": "2026-12-29T03:01:30.569721+00:00",
-  "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom": "2026-12-29T03:01:30.569721+00:00"
+  "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom": "2026-12-29T03:01:30.569721+00:00",
+  "https://www.diyphotography.net/insta360-mirrorless-camera-system-lens-mount": "2026-12-29T06:01:48.528869+00:00"
  },
  "posted": [
   {
@@ -1727,6 +1728,17 @@
    "url": "https://petapixel.com/2026/12/28/songdian-shows-off-its-first-micro-four-thirds-lens-a-14-100mm-f-2-8-4-5-zoom/",
    "plink": null,
    "ts": "2026-12-29T05:29:17.373226+00:00"
+  },
+  {
+   "title": "Insta360 разрабатывает беззеркальную камеру с собственным байонетом",
+   "text": "Компания Arashi Vision планирует разработать беззеркальную камеру со сменной оптикой и собственным байонетом под брендом Insta360. Проект финансируется за счет публичного размещения акций на сумму 105,47 миллиона юаней, а завершение разработки запланировано на июль 2028 года. Устройство получит матричную стабилизацию изображения и функции на базе искусственного интеллекта.\n\n#камеры #Insta360 #фото",
+   "orig": "Insta360 May Be Building an Entire Mirrorless Camera System From Scratch",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/08/insta360-logo.jpg",
+   "source": "DIY Photography",
+   "tg_id": 398,
+   "url": "https://www.diyphotography.net/insta360-mirrorless-camera-system-lens-mount/",
+   "plink": null,
+   "ts": "2026-12-29T06:55:18.343475+00:00"
   }
  ],
  "fails": {},
@@ -3233,9 +3245,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "static.sse.com.cn": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1798522157.3732154,
+ "last_post_ts": 1798527318.3434668,
  "nav_tg": 106,
  "nav_vk": 97
 }
