@@ -1059,7 +1059,8 @@
   "https://petapixel.com/2026/12/29/canon-in-2026-exciting-ultra-wides-and-a-winning-entry-level-camera": "2026-12-30T00:01:34.113262+00:00",
   "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates": "2026-12-30T00:01:34.113262+00:00",
   "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated": "2026-12-30T03:01:32.192359+00:00",
-  "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7": "2026-12-30T03:01:32.192359+00:00"
+  "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7": "2026-12-30T03:01:32.192359+00:00",
+  "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027": "2026-12-30T03:01:32.192359+00:00"
  },
  "posted": [
   {
@@ -1710,6 +1711,17 @@
     "https://www.bhphotovideo.com/c/product/2015385-REG/fujifilm_17024445_gfx_eterna_55_cinema.html/BI/7953/KBID/8488/"
    ],
    "ts": "2026-12-29T20:12:55.089130+00:00"
+  },
+  {
+   "title": "Адам Шифф планирует возобновить борьбу за федеральный налоговый кредит в 2027 году",
+   "text": "Американский сенатор Адам Шифф заявил, что усилия по принятию федерального налогового кредита для кино- и телепроизводства возобновятся в 2027 году. Законопроект предполагает предоставление налогового вычета в размере от 20% до 30% на внутренние затраты на оплату труда. Инициатива направлена на борьбу с оттоком производства из-за субсидий в такие места, как Лондон и Торонто.\n\n#индустрия #политика #кино",
+   "orig": "Adam Schiff to Renew Push for Federal Film and TV Tax Credit in 2027",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2c326.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 405,
+   "url": "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027/",
+   "plink": null,
+   "ts": "2026-12-30T04:08:54.256613+00:00"
   }
  ],
  "fails": {},
@@ -1767,7 +1779,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 38,
+   "n": 39,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3246,9 +3258,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "schiff.senate.gov": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1798575175.0891154,
+ "last_post_ts": 1798603734.2566023,
  "nav_tg": 106,
  "nav_vk": 97
 }
