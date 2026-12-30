@@ -1060,7 +1060,8 @@
   "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates": "2026-12-30T00:01:34.113262+00:00",
   "https://www.dpreview.com/opinion/opinion-reports-of-photographys-death-are-greatly-exaggerated": "2026-12-30T03:01:32.192359+00:00",
   "https://www.newsshooter.com/2026/12/29/thank-you-to-our-readers-7": "2026-12-30T03:01:32.192359+00:00",
-  "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027": "2026-12-30T03:01:32.192359+00:00"
+  "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027": "2026-12-30T03:01:32.192359+00:00",
+  "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown": "2026-12-30T03:01:32.192359+00:00"
  },
  "posted": [
   {
@@ -1722,6 +1723,17 @@
    "url": "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027/",
    "plink": null,
    "ts": "2026-12-30T04:08:54.256613+00:00"
+  },
+  {
+   "title": "Создание грима для сериала The Lowdown",
+   "text": "Группа гримеров сериала The Lowdown поделилась опытом работы над травмами персонажа МакМанна во втором сезоне. Для создания образа головы и лица использовалось 5 частей на лице от Стивена Проути из Prouty FX в Лос-Анджелесе. Специалистам пришлось решать задачи по совмещению накладок с густыми волосами актера Шейна МакРэя и сохранению стойкости грима в условиях жары в Оклахоме.\n\n#опыт #сериал #съемка",
+   "orig": "Making the Unreal Look Real: Behind the Prosthetic Makeup of FX's The Lowdown",
+   "image": "https://nofilmschool.com/media-library/the-lowdown.webp?id=69040354&width=980",
+   "source": "No Film School",
+   "tg_id": 406,
+   "url": "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown",
+   "plink": null,
+   "ts": "2026-12-30T04:33:15.090405+00:00"
   }
  ],
  "fails": {},
@@ -3266,7 +3278,7 @@
    ]
   }
  },
- "last_post_ts": 1798603734.2566023,
+ "last_post_ts": 1798605195.0903957,
  "nav_tg": 106,
  "nav_vk": 97
 }
