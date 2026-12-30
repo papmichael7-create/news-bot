@@ -1063,7 +1063,8 @@
   "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027": "2026-12-30T03:01:32.192359+00:00",
   "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown": "2026-12-30T03:01:32.192359+00:00",
   "https://www.newsshooter.com/2026/12/29/shape-dry-camera-bag-36l": "2026-12-30T03:01:32.192359+00:00",
-  "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers": "2026-12-30T03:01:32.192359+00:00"
+  "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers": "2026-12-30T03:01:32.192359+00:00",
+  "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative": "2026-12-30T03:01:32.192359+00:00"
  },
  "posted": [
   {
@@ -1758,6 +1759,17 @@
    "url": "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers/",
    "plink": null,
    "ts": "2026-12-30T05:16:09.558243+00:00"
+  },
+  {
+   "title": "Эксперименты с недоэкспонированием и пуш-процессом пленки",
+   "text": "Операторы делятся опытом нестандартной работы с кинопленкой для достижения живописного изображения с мягкими тенями. Метод основан на намеренном недоэкспонировании материала и последующей проявке с изменениями времени или температуры в лаборатории. Подход позволяет уйти от излишней резкости и контрастности современных киноэмульсий.\n\n#опыт #фильм #кино",
+   "orig": "Don’t Be Afraid of Beating Up Your Film Negative",
+   "image": "https://nofilmschool.com/media-library/celluloid.jpg?id=34060041&width=980",
+   "source": "No Film School",
+   "tg_id": 409,
+   "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
+   "plink": null,
+   "ts": "2026-12-30T05:31:05.395529+00:00"
   }
  ],
  "fails": {},
@@ -3302,7 +3314,7 @@
    ]
   }
  },
- "last_post_ts": 1798607769.5582342,
+ "last_post_ts": 1798608665.395512,
  "nav_tg": 106,
  "nav_vk": 97
 }
