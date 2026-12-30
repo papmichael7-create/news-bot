@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.tvtechnology.com/events/nab-show-registration-opens-tomorrow": "2026-11-30T15:01:51.843175+00:00",
-  "https://britishcinematographer.co.uk/focus-2026": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/sigma-85mm-f1-2-dg-art-now-available-dual-hla-af-13-blades-minimal-focus-breathing": "2026-11-30T15:01:51.843175+00:00",
-  "https://www.cined.com/zoom-h6essential-firmware-4-0-released-multitrack-mode-with-overdub-punch-in-and-32-bit-float-mixdown": "2026-11-30T15:01:51.843175+00:00",
   "https://ymcinema.com/2026/11/30/one-of-best-nikon-superzoom-full-frame-lens-is-on-amazon-cyber-monday": "2026-11-30T18:01:53.448979+00:00",
   "https://www.provideocoalition.com/zoom-h6essential-firmware-4-0-multitrack-mode": "2026-11-30T18:01:53.448979+00:00",
   "https://www.provideocoalition.com/sigma-85mm-f1-2-dg-art-now-on-sale": "2026-11-30T18:01:53.448979+00:00",
@@ -1066,45 +1061,20 @@
   "https://ymcinema.com/2026/12/30/insta360-mirrorless-camera-strategy": "2026-12-30T09:01:33.112011+00:00",
   "https://www.dpreview.com/articles/2026-by-the-numbers-13-cameras-one-new-site-and-almost-a-thousand-articles": "2026-12-30T15:01:29.426968+00:00",
   "https://www.diyphotography.net/nye-fireworks-photography-tips": "2026-12-30T15:01:29.426968+00:00",
-  "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size": "2026-12-30T15:01:29.426968+00:00"
+  "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size": "2026-12-30T15:01:29.426968+00:00",
+  "https://www.provideocoalition.com/adobe-firefly-ai-video-generator": "2026-12-30T18:01:28.591794+00:00",
+  "https://www.provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion": "2026-12-30T18:01:28.591794+00:00",
+  "https://www.dpreview.com/articles/what-are-your-2027-new-years-photography-resolutions": "2026-12-30T18:01:28.591794+00:00",
+  "https://www.diyphotography.net/you-can-become-a-tester-for-two-new-7artisans-f-0-95-lens-heres-how": "2026-12-30T18:01:28.591794+00:00",
+  "https://petapixel.com/2026/12/30/insta360s-long-awaited-mirrorless-camera-eyes-the-entry-level-market": "2026-12-30T18:01:28.591794+00:00",
+  "https://www.provideocoalition.com/fujifilm-tether-app-1-35-0-x-t6-compatibility": "2026-12-30T18:01:28.591794+00:00",
+  "https://nofilmschool.com/shape-dry-camera-bag": "2026-12-30T18:01:28.591794+00:00",
+  "https://www.diyphotography.net/google-is-removing-camera-coach-from-pixel-10-and-pixel-11": "2026-12-30T18:01:28.591794+00:00",
+  "https://nofilmschool.com/azden-sgm-px-compact-cardioid-shotgun": "2026-12-30T18:01:28.591794+00:00",
+  "https://petapixel.com/2026/12/30/unoscra-lets-you-view-the-world-through-a-camera-lens-without-taking-photos": "2026-12-30T18:01:28.591794+00:00",
+  "https://nofilmschool.com/writing-habits-past-january": "2026-12-30T18:01:28.591794+00:00"
  },
  "posted": [
-  {
-   "title": "Результаты лабораторных тестов Kinefinity VISTA 6K",
-   "text": "Издание CineD опубликовало результаты лабораторных тестов полнокадровой кинокамеры Kinefinity VISTA 6K. Устройство оснащено сензором с поддержкой 6K 3:2 open-gate, двойным базовым ISO 800/5120 и встроенным накопителем на 220GB. Стоимость камеры составляет 2499 долларов.\n\n#камеры #Kinefinity #кино",
-   "orig": "Kinefinity VISTA 6K – Rolling Shutter, Dynamic Range and Exposure Latitude",
-   "image": "https://www.cined.com/content/uploads/2026/12/Kinefinity-VISTA-6K-Lab-Thumbnail_2.1.1-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 352,
-   "url": "https://www.cined.com/kinefinity-vista-6k-rolling-shutter-dynamic-range-and-exposure-latitude/",
-   "plink": null,
-   "ts": "2026-12-23T15:06:46.526841+00:00"
-  },
-  {
-   "title": "Обновление прошивки 1.5 для линейки RØDECaster Video",
-   "text": "Компания RØDE выпустила бесплатное обновление прошивки версии 1.5 для устройств RØDECaster Video, RØDECaster Video S и RØDECaster Video Core. Новая версия добавляет режим переключения с сохранением монтажной таймлайн-линии OTIO для DaVinci Resolve и Adobe Premiere Pro, а также расширяет поддержку USB-C и UVC устройств. Обновление доступно бесплатно через фирменное приложение RØDECaster App.\n\n#ПО #Rode #видео",
-   "orig": "RØDE firmware update adds USB-C 4K ISO recording & more to RØDEcaster Video capture modes with version 1.5",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/Rode-firmeware-2026.jpeg",
-   "source": "ProVideo Coalition",
-   "tg_id": 353,
-   "url": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
-   "plink": null,
-   "ts": "2026-12-23T16:00:28.494499+00:00"
-  },
-  {
-   "title": "Анонс пакета приложений Apple Creator Studio",
-   "text": "Компания Apple представила подписочный пакет Apple Creator Studio, объединяющий программы для монтажа, работы со звуком и графикой. В состав комплекта вошли Final Cut Pro, Logic Pro, Motion, Compressor, Pixelmator Pro и MainStage с интегрированной библиотекой плагинов. Стоимость подписки составляет $12.99 / €12.99 в месяц или $129 / €129 в год, также доступен месячный пробный период.\n\n#ПО #Apple #видео",
-   "orig": "Apple Creator Studio Challenges Adobe Creative Cloud – Who Should Switch, and Who Should Not",
-   "image": "https://www.cined.com/content/uploads/2026/12/apple-creator-studio-final-cut-pro-13-featured-300x169.jpg",
-   "source": "CineD",
-   "tg_id": 354,
-   "url": "https://www.cined.com/apple-creator-studio-challenges-adobe-creative-cloud-who-should-switch-and-who-should-not/",
-   "plink": [
-    "Apple Creator Studio",
-    "https://apps.apple.com/us/app-bundle/apple-creator-studio/id1868448255?mt=12&pt=2003&at=1010l3Qyp&ct=aff-1010l3Qyp-content-na&itscg=30200&itsct=cined_cs"
-   ],
-   "ts": "2026-12-23T17:21:52.062848+00:00"
-  },
   {
    "title": "Оператор Эндрю Веде о визуальном стиле пятого сезона сериала The Bear",
    "text": "Оператор Эндрю Веде и шоураннер Кристофер Сторер изменили визуальный язык финального пятого сезона сериала The Bear. Премьерный эпизод снят в анаморфотном формате 2.39:1 с использованием оптики Panavision Expanded B-series и световой установки Pixelbrute LED размером 40 на 12 футов.\n\n#опыт #сериал #кино",
