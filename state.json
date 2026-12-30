@@ -1057,7 +1057,10 @@
   "https://www.provideocoalition.com/leica-maestro-a-25-year-old-four-thirds-camera-project": "2026-12-29T21:01:55.292170+00:00",
   "https://petapixel.com/2026/12/29/years-before-micro-four-thirds-leica-had-a-mirrorless-camera-that-went-up-in-smoke": "2026-12-29T21:01:55.292170+00:00",
   "https://nofilmschool.com/action-beats-screenwriting": "2026-12-29T21:01:55.292170+00:00",
-  "https://nofilmschool.com/movie-quotes-everyone-should-know": "2026-12-29T21:01:55.292170+00:00"
+  "https://nofilmschool.com/movie-quotes-everyone-should-know": "2026-12-29T21:01:55.292170+00:00",
+  "https://petapixel.com/2026/12/29/telesin-launches-camera-grip-for-iphone-18-pro-with-optional-400mm-telephoto-lens": "2026-12-30T00:01:34.113262+00:00",
+  "https://petapixel.com/2026/12/29/canon-in-2026-exciting-ultra-wides-and-a-winning-entry-level-camera": "2026-12-30T00:01:34.113262+00:00",
+  "https://www.provideocoalition.com/week-in-review-dji-sony-tamron-updates": "2026-12-30T00:01:34.113262+00:00"
  },
  "posted": [
   {
@@ -1712,9 +1715,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://tilta.com/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
