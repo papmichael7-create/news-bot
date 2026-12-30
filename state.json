@@ -1064,23 +1064,13 @@
   "https://nofilmschool.com/making-the-unreal-look-real-behind-the-prosthetic-makeup-of-fx-s-the-lowdown": "2026-12-30T03:01:32.192359+00:00",
   "https://www.newsshooter.com/2026/12/29/shape-dry-camera-bag-36l": "2026-12-30T03:01:32.192359+00:00",
   "https://www.newsshooter.com/2026/12/29/smallrig-auto-deploy-mini-tripod-for-stabilizers": "2026-12-30T03:01:32.192359+00:00",
-  "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative": "2026-12-30T03:01:32.192359+00:00"
+  "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative": "2026-12-30T03:01:32.192359+00:00",
+  "https://www.diyphotography.net/roman-telescope-blocks-99-9999-of-a-stars-light-a-deep-dive": "2026-12-30T09:01:33.112011+00:00",
+  "https://www.newsshooter.com/2026/12/29/save-280-usd-on-the-nanuk-933-hard-case-pro-photo-kit-yellow-36-4l": "2026-12-30T09:01:33.112011+00:00",
+  "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light": "2026-12-30T09:01:33.112011+00:00",
+  "https://ymcinema.com/2026/12/30/insta360-mirrorless-camera-strategy": "2026-12-30T09:01:33.112011+00:00"
  },
  "posted": [
-  {
-   "title": "Вышло обновление AtomOS 12.9.0 для мониторов-рекордеров Atomos",
-   "text": "Компания Atomos выпустила обновление AtomOS 12.9.0 для устройств Ninja RAW, Ninja TX GO и Ninja TX. Новая прошивка добавляет калибровку экрана на самом устройстве с помощью совместимых колориметров, расширенное управление камерами и сенсорный автофокус для 16 новых моделей, а также поддержку HDMI RAW для Panasonic AU-SHX1. Обновление уже доступно для скачивания.\n\n#ПО #Atomos #видео",
-   "orig": "Atomos AtomOS 12.9.0",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Atomos-AtomOS-12.9.0-.jpg",
-   "source": "Newsshooter",
-   "tg_id": 349,
-   "url": "https://www.newsshooter.com/2026/12/22/atomos-atomos-12-9-0/",
-   "plink": [
-    "AtomOS 12.9.0",
-    "https://www.atomos.com/product-support/?country=LV"
-   ],
-   "ts": "2026-12-23T06:56:05.899419+00:00"
-  },
   {
    "title": "Оператор Оливер Стейплтон размышляет об эволюции кинотехнологий",
    "text": "Известный оператор Оливер Стейплтон поделился размышлениями об изменениях на рынке кинопроизводства, стремительном развитии китайских производителей оборудования и влиянии искусственного интеллекта на профессию. По его мнению, несмотря на появление новых технологий, ключевую роль в создании кино по-прежнему играют человеческий фактор, совместная работа и инстинкт. Также он обратил внимание на инициативы по маркировке контента, созданного с помощью нейросетей.\n\n#индустрия #фильм #кино",
@@ -1724,9 +1714,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.diyphotography.net/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
