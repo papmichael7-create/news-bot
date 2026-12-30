@@ -1065,7 +1065,8 @@
   "https://www.newsshooter.com/2026/12/29/save-600-usd-on-the-fotodiox-pro-factor-radius2-2x2-curved-bi-color-dimmable-led-studio-light": "2026-12-30T09:01:33.112011+00:00",
   "https://ymcinema.com/2026/12/30/insta360-mirrorless-camera-strategy": "2026-12-30T09:01:33.112011+00:00",
   "https://www.dpreview.com/articles/2026-by-the-numbers-13-cameras-one-new-site-and-almost-a-thousand-articles": "2026-12-30T15:01:29.426968+00:00",
-  "https://www.diyphotography.net/nye-fireworks-photography-tips": "2026-12-30T15:01:29.426968+00:00"
+  "https://www.diyphotography.net/nye-fireworks-photography-tips": "2026-12-30T15:01:29.426968+00:00",
+  "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size": "2026-12-30T15:01:29.426968+00:00"
  },
  "posted": [
   {
@@ -1685,6 +1686,17 @@
    "url": "https://nofilmschool.com/dont-be-afraid-of-beating-up-your-film-negative",
    "plink": null,
    "ts": "2026-12-30T05:31:05.395529+00:00"
+  },
+  {
+   "title": "Особенности работы над документальными проектами в одиночку",
+   "text": "Кинооператор Лукас Вуншик рассказал об особенностях съемок документальных проектов в экстремальных условиях без звукорежиссера. По его словам, современные беспроводные системы и портативные рекордеры позволяют эффективно записывать качественный звук самостоятельно. Однако в сложных экспедициях отказ от профильных специалистов часто создает серьезные риски для проектов.\n\n#опыт #документалка #кино",
+   "orig": "Shooting Documentaries Alone – Lukas Wunschik on Sound, Risk, and Crew Size",
+   "image": "https://www.cined.com/content/uploads/2026/12/lukas-wunschik-documentary-shoot-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 410,
+   "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
+   "plink": null,
+   "ts": "2026-12-30T16:20:11.665175+00:00"
   }
  ],
  "fails": {},
@@ -3199,7 +3211,7 @@
    ]
   },
   "filmundtvkamera.de": {
-   "n": 1,
+   "n": 2,
    "src": [
     "CineD"
    ]
@@ -3229,7 +3241,7 @@
    ]
   }
  },
- "last_post_ts": 1798608665.395512,
+ "last_post_ts": 1798647611.665163,
  "nav_tg": 106,
  "nav_vk": 97
 }
