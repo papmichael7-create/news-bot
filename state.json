@@ -1030,7 +1030,8 @@
   "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026": "2026-12-31T18:01:33.473296+00:00",
   "https://nofilmschool.com/iconic-opening-lines-in-movies": "2026-12-31T18:01:33.473296+00:00",
   "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149": "2026-12-31T18:01:33.473296+00:00",
-  "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens": "2026-12-31T18:01:33.473296+00:00"
+  "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens": "2026-12-31T18:01:33.473296+00:00",
+  "https://nofilmschool.com/pixeltools-hot-splice": "2026-12-31T18:01:33.473296+00:00"
  },
  "posted": [
   {
@@ -1581,6 +1582,20 @@
    "url": "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens/",
    "plink": null,
    "ts": "2026-12-31T19:03:41.897358+00:00"
+  },
+  {
+   "title": "Инструмент Hot/Splice для быстрого исправления готовых мастер-файлов",
+   "text": "Компания PixelTools выпустила бесплатный инструмент Hot/Splice для точечного внесения правок в видео или PCM аудио готового мастер-файла без рендеринга всего проекта. Программа работает с мастерами ProRes, DNxHD и DNxHR в контейнерах MOV и MXF, оставляя исходный файл неизменным. Решение доступно для операционных систем Mac, Windows и Linux.\n\n#ПО #PixelTools #видео",
+   "orig": "Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix",
+   "image": "https://nofilmschool.com/media-library/film-editing-diagram-shows-an-offline-clip-replaced-by-a-corrected-frame-then-used-in-a-new-film-file.png?id=69054692&width=980",
+   "source": "No Film School",
+   "tg_id": 416,
+   "url": "https://nofilmschool.com/pixeltools-hot-splice",
+   "plink": [
+    "Hot/Splice",
+    "https://pixeltoolspost.com/products/hotsplice"
+   ],
+   "ts": "2026-12-31T19:51:38.376924+00:00"
   }
  ],
  "fails": {},
@@ -3150,9 +3165,15 @@
    "src": [
     "DIY Photography"
    ]
+  },
+  "pixeltoolspost.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1798743821.8973463,
+ "last_post_ts": 1798746698.37691,
  "nav_tg": 106,
  "nav_vk": 97
 }
