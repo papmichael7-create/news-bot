@@ -1028,7 +1028,8 @@
   "https://nofilmschool.com/movie-midnight-countdown": "2026-12-31T18:01:33.473296+00:00",
   "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years": "2026-12-31T18:01:33.473296+00:00",
   "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026": "2026-12-31T18:01:33.473296+00:00",
-  "https://nofilmschool.com/iconic-opening-lines-in-movies": "2026-12-31T18:01:33.473296+00:00"
+  "https://nofilmschool.com/iconic-opening-lines-in-movies": "2026-12-31T18:01:33.473296+00:00",
+  "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149": "2026-12-31T18:01:33.473296+00:00"
  },
  "posted": [
   {
@@ -1557,6 +1558,17 @@
     "https://www.gpixel.com/en/details_248.html"
    ],
    "ts": "2026-12-31T16:21:57.260669+00:00"
+  },
+  {
+   "title": "Итоги тестирования кинокамер 2026 года",
+   "text": "Команда CineD опубликовала итоговый выпуск подкаста с результатами лабораторных тестов одиннадцати устройств, протестированных за год. Главным сюрпризом стал DJI Osmo Pocket 4P, показавший 16 стопов выше уровня шума благодаря новому сенсору с технологией LOFIC. Все измерения и данные по камерам от четырнадцати брендов также вошли в обновленный сборник в формате электронной книги.\n\n#индустрия #CineD #кино",
+   "orig": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
+   "image": "https://www.cined.com/content/uploads/2026/12/Focus-Check_ep149_1920x1080-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 414,
+   "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
+   "plink": null,
+   "ts": "2026-12-31T18:31:04.652709+00:00"
   }
  ],
  "fails": {},
@@ -2194,19 +2206,19 @@
    ]
   },
   "cined.co": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
   },
   "player.fm": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
   },
   "iheart.com": {
-   "n": 2,
+   "n": 3,
    "src": [
     "CineD"
    ]
@@ -3114,9 +3126,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "cined-lab-test-compendium.kotobee.com": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798734117.2606592,
+ "last_post_ts": 1798741864.6526976,
  "nav_tg": 106,
  "nav_vk": 97
 }
