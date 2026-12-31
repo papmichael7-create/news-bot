@@ -1049,7 +1049,8 @@
   "https://www.cined.com/insta360-mirrorless-camera-quick-release-lens-mount": "2026-12-31T15:01:26.954495+00:00",
   "https://www.dpreview.com/opinion/looking-for-something-to-do-try-watching-a-documentary-about-photography": "2026-12-31T15:01:26.954495+00:00",
   "https://www.diyphotography.net/the-art-of-golf-the-masters-through-the-lens-of-adam-glanzman": "2026-12-31T15:01:26.954495+00:00",
-  "https://petapixel.com/2026/12/31/the-best-of-the-rest-2026-gear-we-love-but-didnt-talk-about": "2026-12-31T15:01:26.954495+00:00"
+  "https://petapixel.com/2026/12/31/the-best-of-the-rest-2026-gear-we-love-but-didnt-talk-about": "2026-12-31T15:01:26.954495+00:00",
+  "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem": "2026-12-31T15:01:26.954495+00:00"
  },
  "posted": [
   {
@@ -1586,6 +1587,20 @@
    "url": "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/",
    "plink": null,
    "ts": "2026-12-31T12:22:30.938596+00:00"
+  },
+  {
+   "title": "Gpixel представила сенсор GCINE2252 стандарта Micro Four Thirds на 52 Мп",
+   "text": "Компания Gpixel анонсировала сенсор GCINE2252 формата Micro Four Thirds разрешением 52 мегапикселя с поддержкой записи видео 8Kp30 и 4Kp120. Новинка с обратной засветкой обеспечивает 15 стопов динамического диапазона в видеорежиме и фазовый автофокус по всей матрице. Инженерные образцы сенсора уже доступны для заказа.\n\n#камеры #Gpixel #видео",
+   "orig": "Gpixel’s New 52MP Micro Four Thirds Sensor Could Fix the Format’s Resolution Problem",
+   "image": "https://petapixel.com/assets/uploads/2026/12/gpixel-52mp-micro-four-thirds-sensor-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 413,
+   "url": "https://petapixel.com/2026/12/31/gpixels-new-52mp-micro-four-thirds-sensor-could-fix-the-formats-resolution-problem/",
+   "plink": [
+    "GCINE2252",
+    "https://www.gpixel.com/en/details_248.html"
+   ],
+   "ts": "2026-12-31T16:21:57.260669+00:00"
   }
  ],
  "fails": {},
@@ -3088,7 +3103,7 @@
    ]
   },
   "43rumors.com": {
-   "n": 1,
+   "n": 2,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -3134,9 +3149,15 @@
    "src": [
     "Y.M.Cinema Magazine"
    ]
+  },
+  "gpixel.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1798719750.9385822,
+ "last_post_ts": 1798734117.2606592,
  "nav_tg": 106,
  "nav_vk": 97
 }
