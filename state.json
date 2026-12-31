@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.cined.com/cmotion-clink-cpro-lens-data-overlay-smallhd-monitors": "2026-12-01T12:01:22.232111+00:00",
-  "https://britishcinematographer.co.uk/a-new-study-of-technicolor": "2026-12-01T12:01:22.232111+00:00",
-  "https://britishcinematographer.co.uk/joshua-carrington-birch-i-am-the-prize": "2026-12-01T12:01:22.232111+00:00",
-  "https://www.cined.com/blackmagic-desktop-video-16-6-released-nmos-network-fixes-av-sync-decklink-ip": "2026-12-01T12:01:22.232111+00:00",
-  "https://britishcinematographer.co.uk/one-stop-films-brand-new-hq": "2026-12-01T12:01:22.232111+00:00",
   "https://britishcinematographer.co.uk/building-a-place-for-womens-stories-ksenia-bugrimova-on-women-and-the-world": "2026-12-01T15:01:22.006772+00:00",
   "https://www.provideocoalition.com/blackmagic-desktop-video-16-6-release": "2026-12-01T15:01:22.006772+00:00",
   "https://britishcinematographer.co.uk/bfi-and-film4-second-round-of-future-takes": "2026-12-01T15:01:22.006772+00:00",
@@ -1057,20 +1052,11 @@
   "https://www.diyphotography.net/esas-hera-captures-dimorphos-and-didymos-in-direct-sunlight": "2026-12-31T03:01:31.264049+00:00",
   "https://www.newsshooter.com/2026/12/30/save-190-usd-on-the-lexar-1tb-professional-go-usb-3-2-gen-2-portable-ssd": "2026-12-31T09:01:34.407039+00:00",
   "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd": "2026-12-31T09:01:34.407039+00:00",
-  "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home": "2026-12-31T09:01:34.407039+00:00"
+  "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home": "2026-12-31T09:01:34.407039+00:00",
+  "https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app": "2026-12-31T12:01:27.976993+00:00",
+  "https://deitymic.com/blog/how-deity-makes-solo-sound-mixing-easier": "2026-12-31T12:01:27.976993+00:00"
  },
  "posted": [
-  {
-   "title": "Патент Nikon описывает кинокамеру для многопоточной виртуальной продакшн-съемки",
-   "text": "Компания Nikon получила патент на технологию кинокамеры для виртуального продакшна, позволяющую записывать несколько вариантов одной сцены с разными виртуальными фонами и освещением за один дубль. Система использует высокоскоростную съемку с покадровым разделением потоков, распределяя кадры по независимым видеодорожкам. В описании также упоминаются сжатая RAW-запись и оптическая передача данных.\n\n#камеры #Nikon #кино",
-   "orig": "Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Patents-Cinema-Camera-Technology-for-Advanced-LED-Wall-Filming.001.webp",
-   "source": "Y.M.Cinema Magazine",
-   "tg_id": 358,
-   "url": "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent/",
-   "plink": null,
-   "ts": "2026-12-24T10:44:30.897310+00:00"
-  },
   {
    "title": "Вышло обновление AtomOS 12.9 для мониторов-рекордеров Atomos",
    "text": "Компания Atomos выпустила бесплатное обновление AtomOS 12.9.0 для мониторов-рекордеров Ninja TX, Ninja TX GO и Ninja RAW. Главным нововведением стала возможность калибровки дисплея прямо на устройстве с помощью USB-колориметра без использования компьютера. Прошивка также добавляет поддержку записи ProRes RAW с камеры Panasonic LUMIX SHX1 и расширяет управление камерой и касанием для ряда новых моделей камер.\n\n#ПО #Atomos #видео",
@@ -1620,7 +1606,9 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://britishcinematographer.co.uk/feed/": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W52",
