@@ -1029,7 +1029,8 @@
   "https://www.dpreview.com/articles/from-paris-to-the-grand-canyon-this-reader-has-photographed-whatever-catches-his-eye-for-66-years": "2026-12-31T18:01:33.473296+00:00",
   "https://petapixel.com/2026/12/31/the-sony-a7-v-is-the-best-selling-camera-of-2026": "2026-12-31T18:01:33.473296+00:00",
   "https://nofilmschool.com/iconic-opening-lines-in-movies": "2026-12-31T18:01:33.473296+00:00",
-  "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149": "2026-12-31T18:01:33.473296+00:00"
+  "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149": "2026-12-31T18:01:33.473296+00:00",
+  "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens": "2026-12-31T18:01:33.473296+00:00"
  },
  "posted": [
   {
@@ -1569,6 +1570,17 @@
    "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
    "plink": null,
    "ts": "2026-12-31T18:31:04.652709+00:00"
+  },
+  {
+   "title": "Редкий кинообъектив Tochigi Nikon 300mm T2.2 выставлен на продажу в Японии",
+   "text": "На вторичном рынке появился редкий телевизионный объектив Tochigi Nikon 300mm T2.2 весом 7,5 кг, изначально разработанный для профессионального кинопроизводства и телевещания. Ритейлер Map Camera выставил на продажу экземпляр с серийным номером 200104, прошедший профессиональное обслуживание. Всего было выпущено около 35 таких устройств.\n\n#оптика #Nikon #кино",
+   "orig": "One of Nikon’s Rarest Telephoto Lenses Is Up for Sale in Japan",
+   "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Untitled.jpg",
+   "source": "DIY Photography",
+   "tg_id": 415,
+   "url": "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens/",
+   "plink": null,
+   "ts": "2026-12-31T19:03:41.897358+00:00"
   }
  ],
  "fails": {},
@@ -3132,9 +3144,15 @@
    "src": [
     "CineD"
    ]
+  },
+  "mapcamera.com": {
+   "n": 1,
+   "src": [
+    "DIY Photography"
+   ]
   }
  },
- "last_post_ts": 1798741864.6526976,
+ "last_post_ts": 1798743821.8973463,
  "nav_tg": 106,
  "nav_vk": 97
 }
