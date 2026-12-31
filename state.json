@@ -1031,42 +1031,13 @@
   "https://nofilmschool.com/iconic-opening-lines-in-movies": "2026-12-31T18:01:33.473296+00:00",
   "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149": "2026-12-31T18:01:33.473296+00:00",
   "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens": "2026-12-31T18:01:33.473296+00:00",
-  "https://nofilmschool.com/pixeltools-hot-splice": "2026-12-31T18:01:33.473296+00:00"
+  "https://nofilmschool.com/pixeltools-hot-splice": "2026-12-31T18:01:33.473296+00:00",
+  "https://nofilmschool.com/pelican-1510-protector-carry-on-case": "2026-12-31T21:01:53.491177+00:00",
+  "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels": "2026-12-31T21:01:53.491177+00:00",
+  "https://nofilmschool.com/whats-next-for-nolan": "2026-12-31T21:01:53.491177+00:00",
+  "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle": "2026-12-31T21:01:53.491177+00:00"
  },
  "posted": [
-  {
-   "title": "Анонсирован кейс для транспортировки оборудования PGYTECH Roller Air Camera Case 21",
-   "text": "Компания PGYTECH представила жесткий колесный кейс Roller Air Camera Case 21 объемом 29 литров для перевозки съемочного оборудования в ручной клади. Модель оснащена съемными колесами Hinomoto, телескопической ручкой, отделением для ноутбука и док-станцией для трекера. Новинка поступит в продажу в феврале 2027 года по цене 400 долларов.\n\n#сумки #PGYTECH #съемка",
-   "orig": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
-   "image": "https://petapixel.com/assets/uploads/2026/12/PGYTECH-Roller-Air-Camera-Case-21-29L-PetaPixel-Cover.jpg",
-   "source": "Equipment | PetaPixel",
-   "tg_id": 363,
-   "url": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
-   "plink": null,
-   "ts": "2026-12-24T18:14:37.595647+00:00"
-  },
-  {
-   "title": "Как эффективно скрывать экспозицию внутри конфликта сценария",
-   "text": "Для органичной подачи предыстории и правил мира сценаристам рекомендуется превращать информацию в инструмент давления в спорах между персонажами. Такой подход позволяет избежать скучных монологов и удерживать внимание аудитории во время развития сюжета.\n\n#опыт #фильм #кино",
-   "orig": "Hiding Exposition Inside Conflict",
-   "image": "https://nofilmschool.com/media-library/hiding-exposition-inside-conflict.jpg?id=68954002&width=980",
-   "source": "No Film School",
-   "tg_id": 364,
-   "url": "https://nofilmschool.com/hiding-exposition-inside-conflict",
-   "plink": null,
-   "ts": "2026-12-24T19:16:11.390169+00:00"
-  },
-  {
-   "title": "Структура фильма Эта замечательная жизнь и приемы Фрэнка Капры",
-   "text": "В статье рассматривается сценарная структура классического фильма Фрэнка Капры, в которой значительная часть хронометража отведена под экспозицию и предысторию главного героя. Такой подход позволяет глубоко раскрыть характер Джорджа Бейли и обосновать ставки в финальной части сюжета. Материал анализирует, как режиссер использует ретроспективу и рамку для усиления эмоционального воздействия истории.\n\n#опыт #фильм #кино",
-   "orig": "'It's a Wonderful Life'... and How Capra Makes Us Wait for the Premise",
-   "image": "https://nofilmschool.com/media-library/black-and-white-scene-of-a-man-in-a-number-3-sweater-talking-with-a-woman-in-a-garden.jpg?id=68909172&width=980",
-   "source": "No Film School",
-   "tg_id": 365,
-   "url": "https://nofilmschool.com/frank-capra-wonderful-life-structure",
-   "plink": null,
-   "ts": "2026-12-24T20:22:28.700716+00:00"
-  },
   {
    "title": "Запись звука на шоу Beast Games с помощью рекордеров Deity",
    "text": "На съемках третьего сезона шоу Beast Games звуковая команда использовала карманные рекордеры Deity PR-2 для записи каждого участника: на площадке было 210 единиц, а в ежедневном использовании — в среднем 195. Устройства синхронизировались по тайм-коду с помощью генераторов Deity TC-1 и обеспечивали до 28 часов автономной работы от двух батареек AA Lithium. Рекордеры позволили решить проблему нехватки радиочастотного спектра и сложного радиоокружения на масштабной площадке.\n\n#звук #Deity",
@@ -1601,8 +1572,9 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 1,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 1
+   "https://coreswx.com/blogs/news.atom": 2,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 2,
+   "https://www.diyphotography.net/feed/": 1
   },
   "gemini": 0
  },
