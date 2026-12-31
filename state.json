@@ -1054,7 +1054,8 @@
   "https://www.newsshooter.com/2026/12/30/sennheiser-profile-2-person-clip-on-wireless-microphone-system-recorder-for-camera-smartphone-2-4-ghz-on-sale-for-159-usd": "2026-12-31T09:01:34.407039+00:00",
   "https://www.newsshooter.com/2026/12/30/panterla-an-open-machine-for-developing-film-at-home": "2026-12-31T09:01:34.407039+00:00",
   "https://www.cined.com/lumafold-iphone-duo-foldable-two-color-light-app": "2026-12-31T12:01:27.976993+00:00",
-  "https://deitymic.com/blog/how-deity-makes-solo-sound-mixing-easier": "2026-12-31T12:01:27.976993+00:00"
+  "https://deitymic.com/blog/how-deity-makes-solo-sound-mixing-easier": "2026-12-31T12:01:27.976993+00:00",
+  "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera": "2026-12-31T12:01:27.976993+00:00"
  },
  "posted": [
   {
@@ -1602,6 +1603,17 @@
    "url": "https://www.cined.com/shooting-documentaries-alone-lukas-wunschik-on-sound-risk-and-crew-size/",
    "plink": null,
    "ts": "2026-12-30T16:20:11.665175+00:00"
+  },
+  {
+   "title": "Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera?",
+   "text": "В регистрационных базах Сингапура и Китая появилась новая неанонсированная цифровая камера Nikon под внутренним номером N2528. Документы подтверждают лишь наличие беспроводных модулей связи без указания технических характеристик и даты выхода. Эксперты предполагают, что индекс может относиться к гипотетической кинокамере формата Super 35.\n\n#камеры #Nikon #кино",
+   "orig": "Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera?",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZRc-Could-the-Unidentified-N2528-Be-an-8K-Super-35-Cinema-Camera.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 411,
+   "url": "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/",
+   "plink": null,
+   "ts": "2026-12-31T12:22:30.938596+00:00"
   }
  ],
  "fails": {},
@@ -3146,9 +3158,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "link.amazon": {
+   "n": 1,
+   "src": [
+    "Y.M.Cinema Magazine"
+   ]
   }
  },
- "last_post_ts": 1798647611.665163,
+ "last_post_ts": 1798719750.9385822,
  "nav_tg": 106,
  "nav_vk": 97
 }
