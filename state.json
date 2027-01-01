@@ -1030,7 +1030,8 @@
   "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00",
   "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00",
   "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00",
-  "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera": "2027-01-01T06:01:22.844583+00:00"
+  "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera": "2027-01-01T06:01:22.844583+00:00",
+  "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip": "2027-01-01T06:01:22.844583+00:00"
  },
  "posted": [
   {
@@ -1593,6 +1594,17 @@
    "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
    "plink": null,
    "ts": "2027-01-01T06:02:52.677501+00:00"
+  },
+  {
+   "title": "Эргономичная рукоятка от 3D Film Parts для пульта Tilta Nucleus M2",
+   "text": "Компания 3D Film Parts анонсировала эргономичную накладку ergo grip для контроллера Tilta Nucleus M2, которая крепится на штатные точки крепления устройства. Аксессуар оснащен мягкой текстурированной накладкой и дополнительным посадочным местом для крепления оборудования сверху. Новинка поступит в продажу в ближайшие несколько месяцев.\n\n#аксессуары #Tilta #кино",
+   "orig": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/3D-Film-Parts-Tilta-Nucleus-M2-hand-unit-ergo-grip.jpg",
+   "source": "Newsshooter",
+   "tg_id": 421,
+   "url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
+   "plink": null,
+   "ts": "2027-01-01T07:25:52.805284+00:00"
   }
  ],
  "fails": {},
@@ -3267,7 +3279,7 @@
    ]
   }
  },
- "last_post_ts": 1798783372.6774912,
+ "last_post_ts": 1798788352.8052728,
  "nav_tg": 106,
  "nav_vk": 97
 }
