@@ -1,27 +1,5 @@
 {
  "seen": {
-  "https://www.dpreview.com/news/2026-dpreview-awards-the-eos-r6-v-wins-best-video-camera": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.diyphotography.net/zwos-holiday-sale-begins-10-astrophotography-products-worth-checking-out": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.provideocoalition.com/davinci-resolve-21-2-1-update": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-post-production-upgrades-and-ai-growing-pains": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.provideocoalition.com/fujifilm-x-t6-gets-white-pixels-to-focus-in-light-as-low-as-8ev": "2026-12-02T15:08:50.911911+00:00",
-  "https://ymcinema.com/2026/12/02/these-are-the-four-cameras-sony-recommends-for-hybrid-shooting": "2026-12-02T15:08:50.911911+00:00",
-  "https://www.diyphotography.net/iphone-photos-star-ratings": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.cined.com/feelworld-p7xl-released-7-inch-10-bit-1500-nit-monitor-built-in-battery": "2026-12-02T18:01:12.540530+00:00",
-  "https://nofilmschool.com/qui-gon-words-phantom-menace": "2026-12-02T18:01:12.540530+00:00",
-  "https://nofilmschool.com/fujifilm-x-t6-announcement": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.diyphotography.net/sony-camera-verify-lets-anyone-prove-their-photo-is-real": "2026-12-02T18:01:12.540530+00:00",
-  "https://nofilmschool.com/ai-is-ubiquitous": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.dpreview.com/news/2026-dpreview-awards-canon-eos-r8-mark-ii-earns-honorable-mention-for-best-entry-level-camera": "2026-12-02T18:01:12.540530+00:00",
-  "https://nofilmschool.com/kyle-buchanan-show-directors-debate": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.dpreview.com/articles/fujifilm-x-t6-review-ama-with-richard-butler-on-reddit": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/despite-strong-overall-scores-some-reviewers-are-lukewarm-on-the-fujifilm-x-t6": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/sony-brings-content-authenticity-to-all-photographers-for-a-price": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.diyphotography.net/mitakon-speedmaster-45mm-f-1-4-is-a-599-fast-prime-for-fujifilm-gfx-and-hasselblad-xcd": "2026-12-02T18:01:12.540530+00:00",
-  "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera": "2026-12-02T18:01:12.540530+00:00",
-  "https://www.dpreview.com/news/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription": "2026-12-02T18:01:12.540530+00:00",
   "https://nofilmschool.com/fujifilm-xf-50-140mm-f-2-8-r-lm-ois-wr-ii-lens-2678596634": "2026-12-02T21:01:19.379808+00:00",
   "https://nofilmschool.com/davinci-resolve-update-21-2-1": "2026-12-02T21:01:19.379808+00:00",
   "https://nofilmschool.com/feelworld-p7xl-7-on-camera-field-monitor": "2026-12-02T21:01:19.379808+00:00",
@@ -1019,7 +997,10 @@
   "https://www.provideocoalition.com/why-did-danish-english-speakers-abandon-the-word-internaut-while-several-other-languages-still-use-it-frequently": "2027-01-01T15:01:25.780228+00:00",
   "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted": "2027-01-01T15:01:25.780228+00:00",
   "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7": "2027-01-01T15:01:25.780228+00:00",
-  "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026": "2027-01-01T15:01:25.780228+00:00"
+  "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026": "2027-01-01T15:01:25.780228+00:00",
+  "https://nofilmschool.com/new-years-day-movie-ideas": "2027-01-01T18:01:20.261213+00:00",
+  "https://nofilmschool.com/iconic-final-lines-in-movies": "2027-01-01T18:01:20.261213+00:00",
+  "https://nofilmschool.com/films-that-almost-had-sequels": "2027-01-01T18:01:20.261213+00:00"
  },
  "posted": [
   {
@@ -1634,8 +1615,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 4,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 4
+   "https://coreswx.com/blogs/news.atom": 5,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 5
   },
   "gemini": 0
  },
