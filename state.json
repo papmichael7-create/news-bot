@@ -1027,7 +1027,8 @@
   "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle": "2026-12-31T21:01:53.491177+00:00",
   "https://nofilmschool.com/hunger-games-movies-ranked": "2027-01-01T00:01:38.316216+00:00",
   "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras": "2027-01-01T03:01:27.032271+00:00",
-  "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00"
+  "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00",
+  "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00"
  },
  "posted": [
   {
@@ -1573,6 +1574,20 @@
     "https://osmo.inc/camera"
    ],
    "ts": "2027-01-01T04:17:01.468213+00:00"
+  },
+  {
+   "title": "Уроки независимого кинопроизводства от режиссера фильма Haunted-ish",
+   "text": "Создатель малобюджетной ленты Haunted-ish поделился опытом организации съемочного процесса своего дебютного полнометражного фильма в 2026 году. В материале разбираются ключевые сложности работы на независимой площадке, включая сокращение реквизита, важность предварительных репетиций, проработку мизансцен на этапе сценария и организацию ночных смен. Для управления реквизитом и планирования съемок использовалась платформа Spell Slate.\n\n#опыт #фильм #кино",
+   "orig": "6 Things I Learned as an Ultra Low-Budget Filmmaker in 2026",
+   "image": "https://nofilmschool.com/media-library/wide-eyed-woman-covers-her-mouth-with-a-tissue-seated-on-a-dim-staircase.png?id=68977552&width=980",
+   "source": "No Film School",
+   "tg_id": 418,
+   "url": "https://nofilmschool.com/jo-light-first-indie-feature",
+   "plink": [
+    "Spell Slate",
+    "https://spellslate.com/"
+   ],
+   "ts": "2027-01-01T04:49:37.340111+00:00"
   }
  ],
  "fails": {},
@@ -3151,9 +3166,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "spellslate.com": {
+   "n": 1,
+   "src": [
+    "No Film School"
+   ]
   }
  },
- "last_post_ts": 1798777021.468201,
+ "last_post_ts": 1798778977.3401022,
  "nav_tg": 106,
  "nav_vk": 97
 }
