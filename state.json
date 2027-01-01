@@ -1,22 +1,5 @@
 {
  "seen": {
-  "https://britishcinematographer.co.uk/friends-will-be-friends": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.dpreview.com/news/after-over-a-decade-fujifilms-updating-its-50-140mm-to-make-it-38-lighter": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.dpreview.com/reviews/fujifilm-x-t6-all-polish-but-few-fireworks": "2026-12-02T12:02:37.438425+00:00",
-  "https://petapixel.com/2026/12/02/the-fujifilm-x-t6-features-new-processor-sensor-and-dramatically-improved-autofocus": "2026-12-02T12:02:37.438425+00:00",
-  "https://petapixel.com/2026/12/02/fujifilms-shrunk-down-50-140mm-f-2-8-r-lm-ois-wr-ii-is-all-around-improved": "2026-12-02T12:02:37.438425+00:00",
-  "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/fujifilm-announces-x-t6-mirrorless-digital-camera": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.cined.com/fujifilm-x-t6-first-look-and-sample-footage": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.diyphotography.net/fujifilm-x-t6-8k-video-camera": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/fujifilm-x-t6-updated-xf-50-140mm-f-2-8-lens": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.cined.com/fujinon-xf50-140mm-f2-8-r-lm-ois-wr-ii-announced-38-lighter-internal-zoom-0-5m-close-focus": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/blackmagic-design-davinci-resolve-21-2-1": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/joyce-bente-appointed-president-ceo-of-arri-americas": "2026-12-02T12:02:37.438425+00:00",
-  "https://www.newsshooter.com/2026/12/02/c-tape-mini": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/yinka-edward-daylight-rules": "2026-12-02T12:02:37.438425+00:00",
-  "https://britishcinematographer.co.uk/mark-milsome-foundation-launches-anonymous-reporting-form": "2026-12-02T12:02:37.438425+00:00",
   "https://www.dpreview.com/news/2026-dpreview-awards-the-eos-r6-v-wins-best-video-camera": "2026-12-02T15:08:50.911911+00:00",
   "https://www.diyphotography.net/zwos-holiday-sale-begins-10-astrophotography-products-worth-checking-out": "2026-12-02T15:08:50.911911+00:00",
   "https://www.provideocoalition.com/davinci-resolve-21-2-1-update": "2026-12-02T15:08:50.911911+00:00",
@@ -1031,7 +1014,9 @@
   "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip": "2027-01-01T06:01:22.844583+00:00",
   "https://www.provideocoalition.com/aenew2026": "2027-01-01T09:01:25.144140+00:00",
   "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor": "2027-01-01T12:01:17.471388+00:00",
-  "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro": "2027-01-01T12:01:17.471388+00:00"
+  "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro": "2027-01-01T12:01:17.471388+00:00",
+  "https://www.dpreview.com/articles/photography-new-years-resolutions-2027": "2027-01-01T15:01:25.780228+00:00",
+  "https://www.provideocoalition.com/why-did-danish-english-speakers-abandon-the-word-internaut-while-several-other-languages-still-use-it-frequently": "2027-01-01T15:01:25.780228+00:00"
  },
  "posted": [
   {
@@ -1610,8 +1595,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 3,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 3
+   "https://coreswx.com/blogs/news.atom": 4,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 4
   },
   "gemini": 0
  },
