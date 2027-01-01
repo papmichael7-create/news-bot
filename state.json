@@ -1018,7 +1018,8 @@
   "https://www.dpreview.com/articles/photography-new-years-resolutions-2027": "2027-01-01T15:01:25.780228+00:00",
   "https://www.provideocoalition.com/why-did-danish-english-speakers-abandon-the-word-internaut-while-several-other-languages-still-use-it-frequently": "2027-01-01T15:01:25.780228+00:00",
   "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted": "2027-01-01T15:01:25.780228+00:00",
-  "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7": "2027-01-01T15:01:25.780228+00:00"
+  "https://www.provideocoalition.com/lumafold-iphone-light-app-version-1-7": "2027-01-01T15:01:25.780228+00:00",
+  "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026": "2027-01-01T15:01:25.780228+00:00"
  },
  "posted": [
   {
@@ -1617,6 +1618,17 @@
     "https://apps.apple.com/us/app/lumafold-screen-light/id6811553813"
    ],
    "ts": "2027-01-01T16:18:38.541266+00:00"
+  },
+  {
+   "title": "Итоги продаж оптики 2026 года по версии Map Camera",
+   "text": "Японский ритейлер Map Camera опубликовал статистику продаж объективов за 2026 год, в которой лидируют зум-модели. Первые две позиции заняли флагманские зумы Sony FE 70-200mm f/2.8 GM OSS II и Sony FE 24-70mm f/2.8 GM II. Третье место досталось универсальному зуму Nikon Nikkor Z 24-120mm f/4 S.\n\n#оптика #индустрия #фото",
+   "orig": "Two Sony G Master Zooms Lead the List of Best-Selling Lenses in 2026",
+   "image": "https://petapixel.com/assets/uploads/2026/12/map-best-selling-lenses-2026-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 424,
+   "url": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
+   "plink": null,
+   "ts": "2027-01-01T16:57:34.282189+00:00"
   }
  ],
  "fails": {},
@@ -1951,7 +1963,7 @@
    ]
   },
   "depositphotos.com": {
-   "n": 5,
+   "n": 6,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -3289,9 +3301,15 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "news.mapcamera.com": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1798820318.5412543,
+ "last_post_ts": 1798822654.2821758,
  "nav_tg": 106,
  "nav_vk": 97
 }
