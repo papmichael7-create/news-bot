@@ -1016,7 +1016,8 @@
   "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor": "2027-01-01T12:01:17.471388+00:00",
   "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro": "2027-01-01T12:01:17.471388+00:00",
   "https://www.dpreview.com/articles/photography-new-years-resolutions-2027": "2027-01-01T15:01:25.780228+00:00",
-  "https://www.provideocoalition.com/why-did-danish-english-speakers-abandon-the-word-internaut-while-several-other-languages-still-use-it-frequently": "2027-01-01T15:01:25.780228+00:00"
+  "https://www.provideocoalition.com/why-did-danish-english-speakers-abandon-the-word-internaut-while-several-other-languages-still-use-it-frequently": "2027-01-01T15:01:25.780228+00:00",
+  "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted": "2027-01-01T15:01:25.780228+00:00"
  },
  "posted": [
   {
@@ -1590,6 +1591,17 @@
    "url": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
    "plink": null,
    "ts": "2027-01-01T07:25:52.805284+00:00"
+  },
+  {
+   "title": "Статус FUJIFILM X-T5 и скидки на комплекты с объективами",
+   "text": "Камера FUJIFILM X-T5 постепенно пропадает из продажи в некоторых магазинах в версии без объектива на фоне появления модели X-T6. При этом официальный сайт производителя и американский магазин продолжают упоминать устройство в текущем каталоге. На оставшиеся в наличии комплекты с оптикой действуют временные скидки.\n\n#камеры #Fujifilm #фото",
+   "orig": "Is the FUJIFILM X-T5 Being Discontinued? Body Only Gone at B&H, Lens Kits Discounted",
+   "image": "https://www.cined.com/content/uploads/2027/01/fujifilm-x-t5-body-only-discontinued-featured-light-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 422,
+   "url": "https://www.cined.com/fujifilm-x-t5-discontinued-body-only-kits-discounted/",
+   "plink": null,
+   "ts": "2027-01-01T15:37:22.606729+00:00"
   }
  ],
  "fails": {},
@@ -1675,7 +1687,7 @@
    ]
   },
   "cvp.com": {
-   "n": 13,
+   "n": 14,
    "src": [
     "CineD"
    ]
@@ -3264,7 +3276,7 @@
    ]
   }
  },
- "last_post_ts": 1798788352.8052728,
+ "last_post_ts": 1798817842.6067183,
  "nav_tg": 106,
  "nav_vk": 97
 }
