@@ -1028,7 +1028,8 @@
   "https://nofilmschool.com/hunger-games-movies-ranked": "2027-01-01T00:01:38.316216+00:00",
   "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras": "2027-01-01T03:01:27.032271+00:00",
   "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00",
-  "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00"
+  "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00",
+  "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00"
  },
  "posted": [
   {
@@ -1588,6 +1589,20 @@
     "https://spellslate.com/"
    ],
    "ts": "2027-01-01T04:49:37.340111+00:00"
+  },
+  {
+   "title": "Создание независимого научно-фантастического фильма с использованием ИИ",
+   "text": "Автор статьи разрабатывает короткометражный научно-фантастический фильм в домашних условиях без студийного финансирования. В процессе производства применяются программы Blender и DaVinci Resolve, а также инструменты на базе искусственного интеллекта. Для генерации сцен и трехмерных моделей используются подписки Claude Max стоимостью 100 долларов в месяц и Meshy от 56 канадских долларов в месяц.\n\n#ПО #Claude #видео",
+   "orig": "One guy, one AI, one Sci-Fi war short film",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/Thumbnail-20.jpg",
+   "source": "ProVideo Coalition",
+   "tg_id": 419,
+   "url": "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film/",
+   "plink": [
+    "Claude Max",
+    "https://claude.com/pricing"
+   ],
+   "ts": "2027-01-01T05:20:37.359395+00:00"
   }
  ],
  "fails": {},
@@ -1632,10 +1647,11 @@
    ]
   },
   "variety.com": {
-   "n": 4,
+   "n": 5,
    "src": [
     "CineD",
-    "No Film School"
+    "No Film School",
+    "ProVideo Coalition"
    ]
   },
   "mzed.com": {
@@ -1645,7 +1661,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 39,
+   "n": 40,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3172,9 +3188,93 @@
    "src": [
     "No Film School"
    ]
+  },
+  "runway.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "chatcut.io": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "claude.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "meshy.ai": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "filmstories.co.uk": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "massivesoftware.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "petapixel.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "thewrap.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "help.meshy.ai": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "privacy.claude.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "cgchannel.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "cgtrader.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "sketchfab.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
+  },
+  "forums.unrealengine.com": {
+   "n": 1,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1798778977.3401022,
+ "last_post_ts": 1798780837.3593864,
  "nav_tg": 106,
  "nav_vk": 97
 }
