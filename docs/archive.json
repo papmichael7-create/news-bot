@@ -1,5 +1,20 @@
 [
  {
+  "title": "Анонсирована открытая кинокамера Osmocam за 79 долларов",
+  "text": "Компания Osmo разрабатывает открытую миниатюрную кинокамеру Osmocam стоимостью 79 долларов. Устройство оснащено сенсором типа 1/4 с разрешением 1280x720 и объективом 35mm-equivalent f/2.4, поддерживает съемку видео до 180 кадров в секунду (при разрешении 192 x 104) и имеет встроенные пленочные эмуляции. Дата выхода пока не объявлена, в комплект поставки войдут камера, карта памяти microSD на 32GB, кабель USB-C, брелок и руководство пользователя.\n\n#камеры #Osmo #видео",
+  "orig": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
+  "source": "Equipment | PetaPixel",
+  "ts": "2027-01-01T04:17:01.468213+00:00",
+  "image": "https://petapixel.com/assets/uploads/2026/12/osmocam-1.jpg",
+  "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
+  "plink": [
+   "Osmocam",
+   "https://osmo.inc/camera"
+  ],
+  "tg_id": 417,
+  "slug": "2027-01-01-anonsirovana-otkrytaya-kinokamera-osmocam-za-79-dollarov-3c812"
+ },
+ {
   "title": "Инструмент Hot/Splice для быстрого исправления готовых мастер-файлов",
   "text": "Компания PixelTools выпустила бесплатный инструмент Hot/Splice для точечного внесения правок в видео или PCM аудио готового мастер-файла без рендеринга всего проекта. Программа работает с мастерами ProRes, DNxHD и DNxHR в контейнерах MOV и MXF, оставляя исходный файл неизменным. Решение доступно для операционных систем Mac, Windows и Linux.\n\n#ПО #PixelTools #видео",
   "orig": "Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix",

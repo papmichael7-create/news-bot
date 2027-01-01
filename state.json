@@ -1026,7 +1026,8 @@
   "https://nofilmschool.com/whats-next-for-nolan": "2026-12-31T21:01:53.491177+00:00",
   "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle": "2026-12-31T21:01:53.491177+00:00",
   "https://nofilmschool.com/hunger-games-movies-ranked": "2027-01-01T00:01:38.316216+00:00",
-  "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras": "2027-01-01T03:01:27.032271+00:00"
+  "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras": "2027-01-01T03:01:27.032271+00:00",
+  "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00"
  },
  "posted": [
   {
@@ -1558,6 +1559,20 @@
     "https://pixeltoolspost.com/products/hotsplice"
    ],
    "ts": "2026-12-31T19:51:38.376924+00:00"
+  },
+  {
+   "title": "Анонсирована открытая кинокамера Osmocam за 79 долларов",
+   "text": "Компания Osmo разрабатывает открытую миниатюрную кинокамеру Osmocam стоимостью 79 долларов. Устройство оснащено сенсором типа 1/4 с разрешением 1280x720 и объективом 35mm-equivalent f/2.4, поддерживает съемку видео до 180 кадров в секунду (при разрешении 192 x 104) и имеет встроенные пленочные эмуляции. Дата выхода пока не объявлена, в комплект поставки войдут камера, карта памяти microSD на 32GB, кабель USB-C, брелок и руководство пользователя.\n\n#камеры #Osmo #видео",
+   "orig": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
+   "image": "https://petapixel.com/assets/uploads/2026/12/osmocam-1.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 417,
+   "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
+   "plink": [
+    "Osmocam",
+    "https://osmo.inc/camera"
+   ],
+   "ts": "2027-01-01T04:17:01.468213+00:00"
   }
  ],
  "fails": {},
@@ -3130,9 +3145,15 @@
    "src": [
     "No Film School"
    ]
+  },
+  "osmo.inc": {
+   "n": 1,
+   "src": [
+    "Equipment | PetaPixel"
+   ]
   }
  },
- "last_post_ts": 1798746698.37691,
+ "last_post_ts": 1798777021.468201,
  "nav_tg": 106,
  "nav_vk": 97
 }
