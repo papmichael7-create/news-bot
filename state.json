@@ -1000,7 +1000,8 @@
   "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026": "2027-01-01T15:01:25.780228+00:00",
   "https://nofilmschool.com/new-years-day-movie-ideas": "2027-01-01T18:01:20.261213+00:00",
   "https://nofilmschool.com/iconic-final-lines-in-movies": "2027-01-01T18:01:20.261213+00:00",
-  "https://nofilmschool.com/films-that-almost-had-sequels": "2027-01-01T18:01:20.261213+00:00"
+  "https://nofilmschool.com/films-that-almost-had-sequels": "2027-01-01T18:01:20.261213+00:00",
+  "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027": "2027-01-01T18:01:20.261213+00:00"
  },
  "posted": [
   {
@@ -1610,6 +1611,17 @@
    "url": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
    "plink": null,
    "ts": "2027-01-01T16:57:34.282189+00:00"
+  },
+  {
+   "title": "Ожидания индустрии от новых камер различных производителей на 2027 год",
+   "text": "В материале профильного издания собраны главные пожелания к производителям фототехники на 2027 год. Автор статьи рассуждает о возможных релизах новых моделей от ключевых брендов рынка. Обзор охватывает камеры различных форматов без привязки к конкретным анонсам и ценам.\n\n#индустрия #PetaPixel #фото",
+   "orig": "One Camera I Want Every Brand to Launch in 2027",
+   "image": "https://petapixel.com/assets/uploads/2027/01/camera-wishes-2027-featured.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 425,
+   "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+   "plink": null,
+   "ts": "2027-01-01T18:57:51.278811+00:00"
   }
  ],
  "fails": {},
@@ -1944,7 +1956,7 @@
    ]
   },
   "depositphotos.com": {
-   "n": 6,
+   "n": 7,
    "src": [
     "Equipment | PetaPixel"
    ]
@@ -3290,7 +3302,7 @@
    ]
   }
  },
- "last_post_ts": 1798822654.2821758,
+ "last_post_ts": 1798829871.2788026,
  "nav_tg": 106,
  "nav_vk": 97
 }
