@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion": "2026-12-02T06:06:17.588562+00:00",
-  "https://www.dpreview.com/news/godox-it32r-announcement": "2026-12-02T09:01:17.952964+00:00",
-  "https://britishcinematographer.co.uk/from-the-silver-screen-unveils-limited-edition-werwulf-necklace": "2026-12-02T09:01:17.952964+00:00",
   "https://britishcinematographer.co.uk/friends-will-be-friends": "2026-12-02T12:02:37.438425+00:00",
   "https://www.dpreview.com/news/after-over-a-decade-fujifilms-updating-its-50-140mm-to-make-it-38-lighter": "2026-12-02T12:02:37.438425+00:00",
   "https://www.dpreview.com/reviews/fujifilm-x-t6-all-polish-but-few-fireworks": "2026-12-02T12:02:37.438425+00:00",
@@ -1031,7 +1028,8 @@
   "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00",
   "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00",
   "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera": "2027-01-01T06:01:22.844583+00:00",
-  "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip": "2027-01-01T06:01:22.844583+00:00"
+  "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip": "2027-01-01T06:01:22.844583+00:00",
+  "https://www.provideocoalition.com/aenew2026": "2027-01-01T09:01:25.144140+00:00"
  },
  "posted": [
   {
@@ -1610,8 +1608,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 1,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 1
+   "https://coreswx.com/blogs/news.atom": 2,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 2
   },
   "gemini": 0
  },
