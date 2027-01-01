@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.diyphotography.net/leica-m-ev1-35mm-50mm-kits": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/thypoch-voyager-24-50mm-f-2-8-lens-nikon-z": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/best-michael-caine-movies": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/instead-of-writing-what-you-know-write-what-you-feel": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/john-waters-best-movies-2026": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/desktop-video-update-16-6": "2026-12-01T21:04:22.665665+00:00",
-  "https://nofilmschool.com/ruko-f11pro-2-plus-rc4": "2026-12-02T00:01:16.460862+00:00",
-  "https://nofilmschool.com/sony-fx5-netflix-approved": "2026-12-02T00:01:16.460862+00:00",
-  "https://www.newsshooter.com/2026/12/01/blackmagic-design-desktop-video-16-6-update": "2026-12-02T00:01:16.460862+00:00",
   "https://www.diyphotography.net/nasa-astronaut-uses-an-iphone-to-photograph-the-himalayas-from-the-iss": "2026-12-02T03:01:20.083288+00:00",
   "https://www.newsshooter.com/2026/12/01/feelworld-p7xl-7-on-camera-monitor-with-built-in-battery": "2026-12-02T03:01:20.083288+00:00",
   "https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion": "2026-12-02T06:06:17.588562+00:00",
@@ -1035,7 +1026,8 @@
   "https://nofilmschool.com/pelican-1510-protector-carry-on-case": "2026-12-31T21:01:53.491177+00:00",
   "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels": "2026-12-31T21:01:53.491177+00:00",
   "https://nofilmschool.com/whats-next-for-nolan": "2026-12-31T21:01:53.491177+00:00",
-  "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle": "2026-12-31T21:01:53.491177+00:00"
+  "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle": "2026-12-31T21:01:53.491177+00:00",
+  "https://nofilmschool.com/hunger-games-movies-ranked": "2027-01-01T00:01:38.316216+00:00"
  },
  "posted": [
   {
@@ -1571,11 +1563,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://coreswx.com/blogs/news.atom": 2,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 2,
-   "https://www.diyphotography.net/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
