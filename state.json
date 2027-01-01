@@ -1029,7 +1029,8 @@
   "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras": "2027-01-01T03:01:27.032271+00:00",
   "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera": "2027-01-01T03:01:27.032271+00:00",
   "https://nofilmschool.com/jo-light-first-indie-feature": "2027-01-01T03:01:27.032271+00:00",
-  "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00"
+  "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00",
+  "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera": "2027-01-01T06:01:22.844583+00:00"
  },
  "posted": [
   {
@@ -1581,6 +1582,17 @@
     "https://claude.com/pricing"
    ],
    "ts": "2027-01-01T05:20:37.359395+00:00"
+  },
+  {
+   "title": "Представлена кинокамера TYPHOON на базе Raspberry Pi 5",
+   "text": "Итальянская продакшн-компания Disgrazia показала проект цифровой кинокамеры TYPHOON в корпусе, напечатанном на 3D-принтере. Устройство построено на базе Raspberry Pi 5 и сенсора Sony IMX585 с поддержкой C-mount оптики. Камера способна записывать 4K 12-bit CinemaDNG в сжатом RAW формате до 25 кадров в секунду на внутренний NVMe SSD.\n\n#камеры #TYPHOON #кино",
+   "orig": "TYPHOON DIY digital cinema camera",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/TYPHOON-DIY-digital-cinema-camera.jpg",
+   "source": "Newsshooter",
+   "tg_id": 420,
+   "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
+   "plink": null,
+   "ts": "2027-01-01T06:02:52.677501+00:00"
   }
  ],
  "fails": {},
@@ -3255,7 +3267,7 @@
    ]
   }
  },
- "last_post_ts": 1798780837.3593864,
+ "last_post_ts": 1798783372.6774912,
  "nav_tg": 106,
  "nav_vk": 97
 }

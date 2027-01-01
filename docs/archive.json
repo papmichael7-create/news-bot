@@ -1,5 +1,17 @@
 [
  {
+  "title": "Представлена кинокамера TYPHOON на базе Raspberry Pi 5",
+  "text": "Итальянская продакшн-компания Disgrazia показала проект цифровой кинокамеры TYPHOON в корпусе, напечатанном на 3D-принтере. Устройство построено на базе Raspberry Pi 5 и сенсора Sony IMX585 с поддержкой C-mount оптики. Камера способна записывать 4K 12-bit CinemaDNG в сжатом RAW формате до 25 кадров в секунду на внутренний NVMe SSD.\n\n#камеры #TYPHOON #кино",
+  "orig": "TYPHOON DIY digital cinema camera",
+  "source": "Newsshooter",
+  "ts": "2027-01-01T06:02:52.677501+00:00",
+  "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/TYPHOON-DIY-digital-cinema-camera.jpg",
+  "url": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
+  "plink": null,
+  "tg_id": 420,
+  "slug": "2027-01-01-predstavlena-kinokamera-typhoon-na-baze-raspberry-pi-5-18936"
+ },
+ {
   "title": "Создание независимого научно-фантастического фильма с использованием ИИ",
   "text": "Автор статьи разрабатывает короткометражный научно-фантастический фильм в домашних условиях без студийного финансирования. В процессе производства применяются программы Blender и DaVinci Resolve, а также инструменты на базе искусственного интеллекта. Для генерации сцен и трехмерных моделей используются подписки Claude Max стоимостью 100 долларов в месяц и Meshy от 56 канадских долларов в месяц.\n\n#ПО #Claude #видео",
   "orig": "One guy, one AI, one Sci-Fi war short film",
