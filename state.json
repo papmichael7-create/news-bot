@@ -1029,7 +1029,9 @@
   "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film": "2027-01-01T03:01:27.032271+00:00",
   "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera": "2027-01-01T06:01:22.844583+00:00",
   "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip": "2027-01-01T06:01:22.844583+00:00",
-  "https://www.provideocoalition.com/aenew2026": "2027-01-01T09:01:25.144140+00:00"
+  "https://www.provideocoalition.com/aenew2026": "2027-01-01T09:01:25.144140+00:00",
+  "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor": "2027-01-01T12:01:17.471388+00:00",
+  "https://www.cined.com/edit-room-vs-editroom-free-video-editors-premiere-final-cut-pro": "2027-01-01T12:01:17.471388+00:00"
  },
  "posted": [
   {
@@ -1608,8 +1610,8 @@
  "fails": {},
  "health": {
   "feeds": {
-   "https://coreswx.com/blogs/news.atom": 2,
-   "https://www.thinktankphoto.com/blogs/news-events.atom": 2
+   "https://coreswx.com/blogs/news.atom": 3,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 3
   },
   "gemini": 0
  },
