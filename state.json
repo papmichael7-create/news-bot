@@ -971,31 +971,6 @@
  },
  "posted": [
   {
-   "title": "Вышло обновление Adobe Camera Raw 19.1 с инструментами конвертации негативов",
-   "text": "Компания Adobe выпустила обновление Camera Raw 19.1, в которое добавили функцию Analog Film для конвертации пленочных негативов и маски освещения для точечной коррекции света. Также в новой версии появились адаптивные настройки, функция удаления отражений на очках и расширенная поддержка новых камер и объективов. Получить плагин можно через обновление приложений Photoshop и Bridge в Creative Cloud или с помощью автономного установщика.\n\n#ПО #Adobe #фото",
-   "orig": "Adobe Camera Raw 19.1 Adds Analog Film Negative Conversion and Lighting Masks",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2a3a3.jpg",
-   "source": "ProVideo Coalition",
-   "tg_id": 373,
-   "url": "https://www.provideocoalition.com/adobe-camera-raw-19-1-update/",
-   "plink": [
-    "автономного установщика",
-    "https://helpx.adobe.com/camera-raw/desktop/troubleshoot/camera-raw-plug-in-installer.html"
-   ],
-   "ts": "2026-12-26T15:39:56.754249+00:00"
-  },
-  {
-   "title": "Fujifilm анонсировала гибридную камеру Instax с функцией записи видео",
-   "text": "Компания Fujifilm представила новую гибридную камеру Instax, способную снимать как фотографии, так и видео, но она доступна только в Японии.\n\n#камеры #Fujifilm #фото",
-   "orig": "The camera stories that defined 2026, from a “Cinema” Instax to the OM System PEN",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/gi-year-in-stories-2026-Lead.jpg",
-   "source": "DPReview",
-   "tg_id": 374,
-   "url": "https://www.dpreview.com/photography/the-gear-stories-that-defined-the-photography-world-in-2026/",
-   "plink": null,
-   "ts": "2026-12-26T17:06:34.822296+00:00"
-  },
-  {
    "title": "ARRI проводит масштабную распродажу склада в преддверии новинок 2027 года",
    "text": "Компания ARRI запустила распродажу складских остатков со скидками на объективы, системы управления и аксессуары, освобождая место для новых продуктов 2027 года. В каталог вошли линейки Master Prime, Ultra Prime, Master Anamorphic и Alura, при этом цифровые кинокамеры в список не попали. Все позиции являются новыми и реализуются до окончания запасов.\n\n#индустрия #ARRI #кино",
    "orig": "ARRI Clears Inventory Ahead of New Products in 2027",
@@ -1589,7 +1564,11 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {},
+  "feeds": {
+   "https://coreswx.com/blogs/news.atom": 1,
+   "https://www.litepanels.com/en/feed/": 1,
+   "https://www.thinktankphoto.com/blogs/news-events.atom": 1
+  },
   "gemini": 0
  },
  "digest_week": "2026-W52",
