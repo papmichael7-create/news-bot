@@ -964,7 +964,8 @@
   "https://nofilmschool.com/best-filmmaking-advice-2026": "2027-01-02T00:01:44.574705+00:00",
   "https://nofilmschool.com/pny-internal-ssds": "2027-01-02T00:01:44.574705+00:00",
   "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00",
-  "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00"
+  "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00",
+  "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027": "2027-01-02T15:02:05.851875+00:00"
  },
  "posted": [
   {
@@ -1546,6 +1547,20 @@
    "url": "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps/",
    "plink": null,
    "ts": "2027-01-02T09:57:03.108179+00:00"
+  },
+  {
+   "title": "Lindong Bionics представит подводного робота Finlo на CES 2027",
+   "text": "Компания Lindong Bionics анонсировала автономного подводного робота Finlo для съемки дайверов с использованием искусственного интеллекта и жестового управления. Устройство весом около 1,5 кг способно работать до двух часов на глубине до 100 метров и оснащено встроенной камерой с поддержкой совместимых внешних экшн-камер. Предварительные заказы на Finlo планируют начать принимать в мае 2027 года по розничной цене около 1000 долларов при ранней цене 699 долларов.\n\n#роботы #Lindong #видео",
+   "orig": "Lindong Bionics to debut Finlo underwater camera robot at CES 2027",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2d1a6.png",
+   "source": "ProVideo Coalition",
+   "tg_id": 428,
+   "url": "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027/",
+   "plink": [
+    "Finlo",
+    "https://lindong-tech.cn/products/finlo"
+   ],
+   "ts": "2027-01-02T15:44:04.739999+00:00"
   }
  ],
  "fails": {},
@@ -1604,7 +1619,7 @@
    ]
   },
   "filmtools.com": {
-   "n": 41,
+   "n": 42,
    "src": [
     "ProVideo Coalition"
    ]
@@ -3221,9 +3236,15 @@
    "src": [
     "Equipment | PetaPixel"
    ]
+  },
+  "lindong-tech.cn": {
+   "n": 2,
+   "src": [
+    "ProVideo Coalition"
+   ]
   }
  },
- "last_post_ts": 1798883823.1081707,
+ "last_post_ts": 1798904644.7399893,
  "nav_tg": 106,
  "nav_vk": 97
 }
