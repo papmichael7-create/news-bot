@@ -967,7 +967,8 @@
   "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00",
   "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027": "2027-01-02T15:02:05.851875+00:00",
   "https://petapixel.com/2027/01/02/anamophic-study": "2027-01-02T15:02:05.851875+00:00",
-  "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera": "2027-01-02T15:02:05.851875+00:00"
+  "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera": "2027-01-02T15:02:05.851875+00:00",
+  "https://www.cined.com/new-california-ai-laws-filmmakers": "2027-01-02T18:01:18.732361+00:00"
  },
  "posted": [
   {
@@ -1560,6 +1561,17 @@
    "url": "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera/",
    "plink": null,
    "ts": "2027-01-02T17:38:29.017241+00:00"
+  },
+  {
+   "title": "В Калифорнии вступили в силу новые законы, регулирующие использование ИИ в видео",
+   "text": "В Калифорнии начали действовать три новых закона, затрагивающих производство видеоконтента и рекламы с использованием искусственного интеллекта. Документы требуют маркировать синтетических исполнителей в роликах, защищают цифровые копии реальных людей и обязывают крупные онлайн-платформы отслеживать данные о происхождении файлов. Новые правила вступили в силу с 1 января 2027 года.\n\n#индустрия #законодательство #видео",
+   "orig": "New California AI Laws – What Changes for Filmmakers",
+   "image": "https://www.cined.com/content/uploads/2027/01/california-ai-laws-filmmakers-digital-replica-featured-300x169.jpg",
+   "source": "CineD",
+   "tg_id": 431,
+   "url": "https://www.cined.com/new-california-ai-laws-filmmakers/",
+   "plink": null,
+   "ts": "2027-01-02T19:29:37.277859+00:00"
   }
  ],
  "fails": {},
@@ -3245,9 +3257,39 @@
    "src": [
     "ProVideo Coalition"
    ]
+  },
+  "leginfo.legislature.ca.gov": {
+   "n": 10,
+   "src": [
+    "CineD"
+   ]
+  },
+  "gov.ca.gov": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "nysenate.gov": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "whitehouse.gov": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
+  },
+  "artificialintelligenceact.eu": {
+   "n": 1,
+   "src": [
+    "CineD"
+   ]
   }
  },
- "last_post_ts": 1798911509.0172307,
+ "last_post_ts": 1798918177.2778502,
  "nav_tg": 106,
  "nav_vk": 97
 }
