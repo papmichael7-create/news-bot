@@ -966,7 +966,8 @@
   "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00",
   "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00",
   "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027": "2027-01-02T15:02:05.851875+00:00",
-  "https://petapixel.com/2027/01/02/anamophic-study": "2027-01-02T15:02:05.851875+00:00"
+  "https://petapixel.com/2027/01/02/anamophic-study": "2027-01-02T15:02:05.851875+00:00",
+  "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera": "2027-01-02T15:02:05.851875+00:00"
  },
  "posted": [
   {
@@ -1573,6 +1574,17 @@
    "url": "https://petapixel.com/2027/01/02/anamophic-study/",
    "plink": null,
    "ts": "2027-01-02T16:48:36.291932+00:00"
+  },
+  {
+   "title": "Опыт работы с камерой и восприятие визуального мира",
+   "text": "Издание DPReview опубликовало подборку историй читателей о том, как съемочный процесс и оптика меняют восприятие окружающего мира. Авторы писем поделились личным опытом использования различных камер и фокусных расстояний для поиска неожиданных кадров. В материале представлены примеры макро- и телесъемки, а также архивные кадры с пленочных и цифровых аппаратов.\n\n#опыт #документалка #съемка",
+   "orig": "Through the lens: what you don’t notice until you pick up a camera",
+   "image": "https://www.dpreview.com/wp-content/uploads/2027/01/DSC-1942-16x9-Lead-1.jpg",
+   "source": "DPReview",
+   "tg_id": 430,
+   "url": "https://www.dpreview.com/photography/through-the-lens-what-you-dont-notice-until-you-pick-up-a-camera/",
+   "plink": null,
+   "ts": "2027-01-02T17:38:29.017241+00:00"
   }
  ],
  "fails": {},
@@ -1788,7 +1800,7 @@
    ]
   },
   "go.skimresources.com": {
-   "n": 63,
+   "n": 66,
    "src": [
     "DPReview"
    ]
@@ -3256,7 +3268,7 @@
    ]
   }
  },
- "last_post_ts": 1798908516.2919226,
+ "last_post_ts": 1798911509.0172307,
  "nav_tg": 106,
  "nav_vk": 97
 }
