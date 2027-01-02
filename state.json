@@ -965,7 +965,8 @@
   "https://nofilmschool.com/pny-internal-ssds": "2027-01-02T00:01:44.574705+00:00",
   "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00",
   "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00",
-  "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027": "2027-01-02T15:02:05.851875+00:00"
+  "https://www.provideocoalition.com/finlo-underwater-camera-robot-ces-2027": "2027-01-02T15:02:05.851875+00:00",
+  "https://petapixel.com/2027/01/02/anamophic-study": "2027-01-02T15:02:05.851875+00:00"
  },
  "posted": [
   {
@@ -1561,6 +1562,17 @@
     "https://lindong-tech.cn/products/finlo"
    ],
    "ts": "2027-01-02T15:44:04.739999+00:00"
+  },
+  {
+   "title": "Особенности работы с анаморфотной оптикой",
+   "text": "Статья разбирает ключевые характеристики анаморфотных объективов на примере съемок с Fujifilm GFX ETERNA 55 и оптики Atlas Lens Co. Kaizen. Автор описывает поведение оптики при съемке на открытой диафрагме, специфику геометрических искажений, характер горизонтальных бликов и особенности искривленной фокальной плоскости. Материал помогает учитывать эти оптические свойства при построении кадров и наведении резкости.\n\n#опыт #документалка #кино",
+   "orig": "A Crash Course on Anamorphic Lenses: What They Are and How to Use Them",
+   "image": "https://petapixel.com/assets/uploads/2027/01/anamorphic.jpg",
+   "source": "Equipment | PetaPixel",
+   "tg_id": 429,
+   "url": "https://petapixel.com/2027/01/02/anamophic-study/",
+   "plink": null,
+   "ts": "2027-01-02T16:48:36.291932+00:00"
   }
  ],
  "fails": {},
@@ -3244,7 +3256,7 @@
    ]
   }
  },
- "last_post_ts": 1798904644.7399893,
+ "last_post_ts": 1798908516.2919226,
  "nav_tg": 106,
  "nav_vk": 97
 }
