@@ -978,7 +978,8 @@
   "https://nofilmschool.com/every-movie-beat-gone-with-the-wind-for-oscars": "2027-01-01T21:01:19.342113+00:00",
   "https://nofilmschool.com/smallrig-rm-06b-mini-macro-photography-led-light": "2027-01-02T00:01:44.574705+00:00",
   "https://nofilmschool.com/best-filmmaking-advice-2026": "2027-01-02T00:01:44.574705+00:00",
-  "https://nofilmschool.com/pny-internal-ssds": "2027-01-02T00:01:44.574705+00:00"
+  "https://nofilmschool.com/pny-internal-ssds": "2027-01-02T00:01:44.574705+00:00",
+  "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00"
  },
  "posted": [
   {
@@ -1549,6 +1550,17 @@
    "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
    "plink": null,
    "ts": "2027-01-01T18:57:51.278811+00:00"
+  },
+  {
+   "title": "Vision Research анонсировала высокоскоростную камеру Phantom C980",
+   "text": "Компания Vision Research представила компактную камеру Phantom C980 с Four Thirds BSI сензором и глобальным затвором. Устройство способно снимать видео в разрешении 4K с частотой до 1180 кадров в секунду. Новинка оснащена байонетом Canon RF, имеет встроенную память объемом 28 ГБ и весит около 600 граммов.\n\n#камеры #Phantom #кино",
+   "orig": "Phantom C980: A Tiny 4K Global Shutter Camera That Shoots at 1,180 FPS",
+   "image": "https://ymcinema.com/wp-content/uploads/2027/01/Phantom-C980-A-Tiny-4K-Global-Shutter-Camera-That-Shoots-at-1180-FPS.001.webp",
+   "source": "Y.M.Cinema Magazine",
+   "tg_id": 426,
+   "url": "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps/",
+   "plink": null,
+   "ts": "2027-01-02T09:57:03.108179+00:00"
   }
  ],
  "fails": {},
@@ -3228,7 +3240,7 @@
    ]
   }
  },
- "last_post_ts": 1798829871.2788026,
+ "last_post_ts": 1798883823.1081707,
  "nav_tg": 106,
  "nav_vk": 97
 }
