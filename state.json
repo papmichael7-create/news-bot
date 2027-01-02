@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis": "2026-12-03T12:01:23.665871+00:00",
-  "https://www.cined.com/cipa-october-2026-camera-shipments-77-percent-mirrorless-china-half": "2026-12-03T12:01:23.665871+00:00",
   "https://www.cined.com/nikon-nikkor-z-dx-8-16mm-f-2-8-vr-in-development-constant-f-2-8-ultra-wide-zoom-for-aps-c": "2026-12-03T15:01:20.869662+00:00",
   "https://petapixel.com/2026/12/03/insta360-x6-harry-potter-edition-has-spell-voice-controls-a-sorting-hat-and-wand-selfie-stick": "2026-12-03T15:01:20.869662+00:00",
   "https://www.cined.com/timelapse-field-guide-drew-geraci": "2026-12-03T15:01:20.869662+00:00",
@@ -979,7 +977,8 @@
   "https://nofilmschool.com/smallrig-rm-06b-mini-macro-photography-led-light": "2027-01-02T00:01:44.574705+00:00",
   "https://nofilmschool.com/best-filmmaking-advice-2026": "2027-01-02T00:01:44.574705+00:00",
   "https://nofilmschool.com/pny-internal-ssds": "2027-01-02T00:01:44.574705+00:00",
-  "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00"
+  "https://ymcinema.com/2027/01/02/phantom-c980-4k-global-shutter-1180-fps": "2027-01-02T09:01:53.815859+00:00",
+  "https://www.provideocoalition.com/ces-2027-samsung-lg-and-hisense-promise-a-new-era-for-tv": "2027-01-02T12:01:28.066464+00:00"
  },
  "posted": [
   {
@@ -1565,9 +1564,7 @@
  ],
  "fails": {},
  "health": {
-  "feeds": {
-   "https://www.diyphotography.net/feed/": 1
-  },
+  "feeds": {},
   "gemini": 0
  },
  "digest_week": "2026-W52",
